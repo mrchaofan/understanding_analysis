@@ -1,0 +1,13 @@
+<svg class="diagram" viewBox="0 0 240 236" aria-hidden="true" fill="none">
+ <g stroke="currentColor" stroke-width="1.4">
+  <path d="M31 195H221M42 212V21M42 195H158V79H42" />
+  <path d="M42 195L158 79" stroke-width="2.7" stroke="var(--rust)"/>
+  <path d="M158 79A164.05 164.05 0 0 1 206.05 195" stroke-dasharray="4 3" stroke="var(--rust)"/>
+  <path d="M42 79L158 79L158 195Z" fill="currentColor" fill-opacity=".05"/>
+  <path d="M42 195L158 79H42Z" fill="currentColor" fill-opacity=".05"/>
+  <path d="M158 79L158 195M42 195V79H158M53 195V184H42M158 190v10M36 79h11"/>
+ </g>
+ <g fill="currentColor"><circle cx="42" cy="195" r="3"/><circle cx="158" cy="79" r="3"/><circle cx="206.05" cy="195" r="3.8" fill="var(--rust)"/></g>
+ <g fill="currentColor" font-size="18" font-family="Georgia,serif" text-anchor="middle"><text x="41" y="229">0</text><text x="158" y="222">1</text><text x="22" y="85">1</text>
+ <g fill="var(--rust)" stroke="var(--rust)" stroke-width="1.1"><path d="M193 215l3-2 4 8 5-19h13" fill="none"/><text stroke="none" x="211" y="221">2</text></g></g>
+</svg>

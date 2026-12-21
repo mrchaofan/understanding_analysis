@@ -1,0 +1,158 @@
+[
+  {
+    "page": 313,
+    "kind": "h1",
+    "id": "bibliography",
+    "html": "参考文献"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref1",
+    "html": "<strong>[1]</strong> Robert G. Bartle，《实分析基础》（<cite lang=\"en\">The Elements of Real Analysis</cite>）。第 2 版，John Wiley and Sons，纽约，1964 年。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref2",
+    "html": "<strong>[2]</strong> Robert G. Bartle，《重返黎曼积分》（<cite lang=\"en\">Return to the Riemann Integral</cite>）。《美国数学月刊》（American Mathematical Monthly），1996 年 10 月。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref3",
+    "html": "<strong>[3]</strong> Robert G. Bartle，《现代积分理论》（<cite lang=\"en\">A Modern Theory of Integration</cite>）。《研究生数学丛书》（Graduate Studies in Mathematics）第 2 卷，美国数学学会（American Mathematical Society），罗得岛州普罗维登斯，2001 年。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref4",
+    "html": "<strong>[4]</strong> R. P. Boas，《洛必达法则的反例》（<cite lang=\"en\">Counterexamples to L’Hôpital’s Rule</cite>）。《美国数学月刊》（American Mathematical Monthly），1986 年 10 月。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref5",
+    "html": "<strong>[5]</strong> Carl B. Boyer，《数学史》（<cite lang=\"en\">A History of Mathematics</cite>）。普林斯顿大学出版社（Princeton University Press），新泽西州普林斯顿，1969 年。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref6",
+    "html": "<strong>[6]</strong> David Bressoud，《勒贝格积分理论新探》（<cite lang=\"en\">A Radical Approach to Lebesgue’s Theory of Integration</cite>）。美国数学协会（Mathematical Association of America），华盛顿特区，2008 年。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref7",
+    "html": "<strong>[7]</strong> David Bressoud，《实分析新探》（<cite lang=\"en\">A Radical Approach to Real Analysis</cite>）。美国数学协会（Mathematical Association of America），华盛顿特区，1994 年。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref8",
+    "html": "<strong>[8]</strong> Soo Bong Cha，《勒贝格积分》（<cite lang=\"en\">Lebesgue Integration</cite>）。《纯粹数学与应用数学专著及教材》（Monographs and Textbooks in Pure and Applied Mathematics），Marcel Dekker，纽约，1980 年。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref9",
+    "html": "<strong>[9]</strong> W. A. Coppel，《纪念 J. B. 傅里叶诞辰二百周年》（<cite lang=\"en\">J. B. Fourier—On the Occasion of his Two Hundredth Birthday</cite>）。《美国数学月刊》（American Mathematical Monthly）第 76 卷，1969 年。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref10",
+    "html": "<strong>[10]</strong> Roger Cooke，《三角级数的唯一性与描述集合论》（<cite lang=\"en\">Uniqueness of Trigonometric Series and Descriptive Set Theory</cite>）。《精密科学史档案》（Archive for History of Exact Sciences）第 45 卷第 4 期抽印本，Springer–Verlag，纽约，1993 年。"
+  },
+  {
+    "page": 313,
+    "kind": "p",
+    "id": "ref11",
+    "html": "<strong>[11]</strong> Philip Davis，《莱昂哈德·欧拉的积分——伽马函数史略》（<cite lang=\"en\">Leonard Euler’s Integral: A Historical Profile of the Gamma Function</cite>）。《美国数学月刊》（American Mathematical Monthly），1959 年 12 月。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref12",
+    "html": "<strong>[12]</strong> William Dunham，《我们所有人的老师》（<cite lang=\"en\">The Master of Us All</cite>）。《多恰尼数学讲丛》（Dociani Mathematical Expositions）第 22 册，美国数学协会（Mathematical Association of America），华盛顿特区，1999 年。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref13",
+    "html": "<strong>[13]</strong> Peter Duren，《走进经典分析》（<cite lang=\"en\">Invitation to Classical Analysis</cite>）。John Wiley and Sons，纽约，2012 年。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref14",
+    "html": "<strong>[14]</strong> H. Dym、H. P. McKean，《傅里叶级数与积分》（<cite lang=\"en\">Fourier Series and Integrals</cite>）。Academic Press, Inc.，纽约，1972 年。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref15",
+    "html": "<strong>[15]</strong> David Fowler，《阶乘函数简明入门》（<cite lang=\"en\">A Simple Approach to the Factorial Function</cite>）。《数学公报》（The Mathematical Gazette）第 80 卷，1996 年 7 月。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref16",
+    "html": "<strong>[16]</strong> David Fowler，《阶乘函数简明入门续篇》（<cite lang=\"en\">A Simple Approach to the Factorial Function: The Next Step</cite>）。《数学公报》（The Mathematical Gazette）第 83 卷，1999 年 3 月。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref17",
+    "html": "<strong>[17]</strong> David Fowler，《阶乘函数——凸函数、玻尔–莫勒鲁普–阿廷定理及若干公式》（<cite lang=\"en\">The Factorial Function: Convex Functions, the Bohr–Mollerup–Artin Theorem, and Some Formulae</cite>）。《数学公报》（The Mathematical Gazette）第 84 卷，2000 年 11 月。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref18",
+    "html": "<strong>[18]</strong> E. Hairer、G. Wanner，《循历史学分析》（<cite lang=\"en\">Analysis by Its History</cite>）。《大学数学本科教材丛书》（Undergraduate Texts in Mathematics），Springer–Verlag，纽约，1996 年。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref19",
+    "html": "<strong>[19]</strong> Paul R. Halmos，《朴素集合论》（<cite lang=\"en\">Naive Set Theory</cite>）。《大学数学本科教材丛书》（Undergraduate Texts in Mathematics），Springer–Verlag，纽约，1974 年。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref20",
+    "html": "<strong>[20]</strong> G. H. Hardy，《一个数学家的辩白》（<cite lang=\"en\">A Mathematician’s Apology</cite>）。剑桥大学出版社（Cambridge University Press），Canto 版，剑桥，1992 年。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref21",
+    "html": "<strong>[21]</strong> E. W. Hobson，《实变函数论与傅里叶级数论》（<cite lang=\"en\">The Theory of Functions of a Real Variable and the Theory of Fourier’s Series</cite>）。第 1 卷，第 3 版，Harren Press，华盛顿特区，1950 年。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref22",
+    "html": "<strong>[22]</strong> T. W. Körner，《分析指南——重温初级分析，初探进阶分析》（<cite lang=\"en\">A Companion to Analysis. A Second First and First Second Course in Analysis</cite>）。《研究生数学丛书》（Graduate Studies in Mathematics）第 62 卷，美国数学学会（American Mathematical Society），罗得岛州普罗维登斯，2004 年。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref23",
+    "html": "<strong>[23]</strong> James Propp，《逆向实分析》（<cite lang=\"en\">Real Analysis in Reverse</cite>）。《美国数学月刊》（American Mathematical Monthly）第 120 卷，2013 年 5 月，第 392–408 页。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref24",
+    "html": "<strong>[24]</strong> Walter Rudin，《数学分析原理》（<cite lang=\"en\">Principles of Mathematical Analysis</cite>）。《国际纯粹数学与应用数学丛书》（International Series in Pure and Applied Mathematics），McGraw–Hill，纽约，1964 年。"
+  },
+  {
+    "page": 314,
+    "kind": "p",
+    "id": "ref25",
+    "html": "<strong>[25]</strong> George Simmons，《微积分瑰宝——数学家小传与难忘的数学》（<cite lang=\"en\">Calculus Gems: Brief Lives and Memorable Mathematics</cite>）。McGraw–Hill，纽约，1992 年。"
+  }
+]

@@ -1,0 +1,2154 @@
+[
+  {
+    "page": 315,
+    "kind": "h1",
+    "id": "index",
+    "html": "索引"
+  },
+  {
+    "page": 315,
+    "kind": "h2",
+    "id": "index-a",
+    "html": "A"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>尼尔斯·亨里克·阿贝尔</strong> <small lang=\"en\">Abel, Niels Henrik</small>　<a href=\"#p14\">14</a>、<a href=\"#p192\">192</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>阿贝尔引理</strong> <small lang=\"en\">Abel’s Lemma</small>　<a href=\"#p193\">193</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>阿贝尔判别法</strong> <small lang=\"en\">Abel’s Test</small>　<a href=\"#p79\">79</a>、<a href=\"#p193\">193</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>阿贝尔定理</strong> <small lang=\"en\">Abel’s Theorem</small>　<a href=\"#p193\">193</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>阿贝尔可求和</strong> <small lang=\"en\">Abel-summable</small>　<a href=\"#p197\">197</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>绝对收敛</strong> <small lang=\"en\">absolute convergence</small>　<a href=\"#p74\">74</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　幂级数的绝对收敛</span> <small lang=\"en\">of power series</small>　<a href=\"#p191\">191</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>绝对收敛判别法</strong> <small lang=\"en\">Absolute Convergence Test</small>　<a href=\"#p73\">73</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　反常积分的绝对收敛判别法</span> <small lang=\"en\">for improper integrals</small>　<a href=\"#p274\">274</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>聚点</strong> <small lang=\"en\">accumulation point</small>　<a href=\"#p89\">89</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>加法逆元</strong> <small lang=\"en\">additive inverse</small>　<a href=\"#p299\">299</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>极限的代数运算定理</strong> <small lang=\"en\">Algebraic Limit Theorem</small>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　连续函数的四则运算</span> <small lang=\"en\">for continuous functions</small>　<a href=\"#p123\">123</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　导数的四则运算</span> <small lang=\"en\">for derivatives</small>　<a href=\"#p149\">149</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　函数极限的四则运算</span> <small lang=\"en\">for functional limits</small>　<a href=\"#p119\">119</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　数列极限的四则运算</span> <small lang=\"en\">for sequences</small>　<a href=\"#p50\">50</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　级数的代数运算</span> <small lang=\"en\">for series</small>　<a href=\"#p71\">71</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>代数数</strong> <small lang=\"en\">algebraic number</small>　<a href=\"#p31\">31</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>交错级数判别法</strong> <small lang=\"en\">Alternating Series Test</small>　<a href=\"#p74\">74</a>、<a href=\"#p79\">79</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>反链</strong> <small lang=\"en\">antichain</small>　<a href=\"#p35\">35</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>阿基米德性质</strong> <small lang=\"en\">Archimedean property</small>　<a href=\"#p21\">21</a>、<a href=\"#p60\">60</a>、<a href=\"#p69\">69</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>阿尔泽拉–阿斯科利定理</strong> <small lang=\"en\">Arzela–Ascoli Theorem</small>　<a href=\"#p37\">37</a>、<a href=\"#p183\">183</a>、<a href=\"#p261\">261</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>完备性公理</strong> <small lang=\"en\">Axiom of Completeness</small>　<a href=\"#p15\">15</a>、<a href=\"#p16\">16</a>、<a href=\"#p18\">18</a>、<a href=\"#p68\">68</a>、<a href=\"#p71\">71</a>、<a href=\"#p138\">138</a>、<a href=\"#p297\">297</a>"
+  },
+  {
+    "page": 315,
+    "kind": "h2",
+    "id": "index-b",
+    "html": "B"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>勒内·路易·贝尔</strong> <small lang=\"en\">Baire, René Louis</small>　<a href=\"#p107\">107</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>贝尔纲定理</strong> <small lang=\"en\">Baire Category Theorem</small>　<a href=\"#p109\">109</a>、<a href=\"#p144\">144</a>、<a href=\"#p166\">166</a>、<a href=\"#p263\">263</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>贝尔定理</strong> <small lang=\"en\">Baire’s Theorem</small>　<a href=\"#p108\">108</a>、<a href=\"#p144\">144</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>丹尼尔·伯努利</strong> <small lang=\"en\">Bernoulli, Daniel</small>　<a href=\"#p283\">283</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>雅各布·伯努利</strong> <small lang=\"en\">Bernoulli, Jakob</small>　<a href=\"#p169\">169</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>约翰·伯努利</strong> <small lang=\"en\">Bernoulli, Johann</small>　<a href=\"#p158\">158</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>伯恩斯坦多项式</strong> <small lang=\"en\">Bernstein polynomials</small>　<a href=\"#p211\">211</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>费利克斯·伯恩斯坦</strong> <small lang=\"en\">Bernstein, Felix</small>　<a href=\"#p36\">36</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>谢尔盖·伯恩斯坦</strong> <small lang=\"en\">Bernstein, Sergei</small>　<a href=\"#p211\">211</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>二项式公式</strong> <small lang=\"en\">binomial formula</small>　<a href=\"#p171\">171</a>、<a href=\"#p272\">272</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>玻尔–莫勒鲁普定理</strong> <small lang=\"en\">Bohr–Mollerup Theorem</small>　<a href=\"#p279\">279</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>伯恩哈德·波尔查诺</strong> <small lang=\"en\">Bolzano, Bernhard</small>　<a href=\"#p14\">14</a>、<a href=\"#p68\">68</a>、<a href=\"#p111\">111</a>、<a href=\"#p136\">136</a>、<a href=\"#p163\">163</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>波尔查诺–魏尔斯特拉斯定理</strong> <small lang=\"en\">Bolzano–Weierstrass Theorem</small>　<a href=\"#p64\">64</a>、<a href=\"#p68\">68</a>、<a href=\"#p71\">71</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>有界性</strong> <small lang=\"en\">bounded</small>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　有界数列</span> <small lang=\"en\">sequence</small>　<a href=\"#p49\">49</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　有界集</span> <small lang=\"en\">set</small>　<a href=\"#p96\">96</a>、<a href=\"#p261\">261</a>"
+  },
+  {
+    "page": 315,
+    "kind": "h2",
+    "id": "index-c",
+    "html": "C"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>格奥尔格·康托尔</strong> <small lang=\"en\">Cantor, Georg</small>　<a href=\"#p25\">25</a>、<a href=\"#p85\">85</a>、<a href=\"#p297\">297</a>、<a href=\"#p302\">302</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>康托尔对角线法</strong> <small lang=\"en\">Cantor diagonalization method</small>　<a href=\"#p32\">32</a>、<a href=\"#p37\">37</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>康托尔函数</strong> <small lang=\"en\">Cantor function</small>　<a href=\"#p182\">182</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>康托尔集</strong> <small lang=\"en\">Cantor set</small>　<a href=\"#p85\">85</a>、<a href=\"#p100\">100</a>、<a href=\"#p102\">102</a>、<a href=\"#p167\">167</a>、<a href=\"#p239\">239</a>、<a href=\"#p240\">240</a>、<a href=\"#p243\">243</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>康托尔定理</strong> <small lang=\"en\">Cantor’s Theorem</small>　<a href=\"#p34\">34</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>基数</strong> <small lang=\"en\">cardinal number</small>　<a href=\"#p36\">36</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>基数（势）</strong> <small lang=\"en\">cardinality</small>　<a href=\"#p25\">25</a>、<a href=\"#p36\">36</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>伦纳特·卡莱松</strong> <small lang=\"en\">Carleson, Lennart</small>　<a href=\"#p290\">290</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>第一纲或第二纲</strong> <small lang=\"en\">category, first or second</small>　<a href=\"#p109\">109</a>、<a href=\"#p263\">263</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>奥古斯丁·路易·柯西</strong> <small lang=\"en\">Cauchy, Augustin Louis</small>　<a href=\"#p14\">14</a>、<a href=\"#p68\">68</a>、<a href=\"#p111\">111</a>、<a href=\"#p212\">212</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>柯西凝聚判别法</strong> <small lang=\"en\">Cauchy Condensation Test</small>　<a href=\"#p59\">59</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<strong>柯西准则</strong> <small lang=\"en\">Cauchy Criterion</small>　<a href=\"#p67\">67</a>、<a href=\"#p69\">69</a>、<a href=\"#p71\">71</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　反常积分的柯西准则</span> <small lang=\"en\">for improper integrals</small>　<a href=\"#p274\">274</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　级数的柯西准则</span> <small lang=\"en\">for series</small>　<a href=\"#p72\">72</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　一致收敛的柯西准则</span> <small lang=\"en\">for uniform convergence</small>　<a href=\"#p178\">178</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　级数一致收敛的柯西准则</span> <small lang=\"en\">for uniform convergence of series</small>　<a href=\"#p189\">189</a>"
+  },
+  {
+    "page": 315,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的柯西准则</span> <small lang=\"en\">in a metric space</small>　<a href=\"#p259\">259</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>柯西乘积</strong> <small lang=\"en\">Cauchy product</small>　<a href=\"#p82\">82</a>、<a href=\"#p83\">83</a>、<a href=\"#p197\">197</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>柯西列</strong> <small lang=\"en\">Cauchy sequence</small>　<a href=\"#p66\">66</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　用柯西列表示实数</span> <small lang=\"en\">as a real number</small>　<a href=\"#p302\">302</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　柯西列的收敛性</span> <small lang=\"en\">converges</small>　<a href=\"#p67\">67</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的柯西列</span> <small lang=\"en\">in a metric space</small>　<a href=\"#p259\">259</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>切萨罗平均</strong> <small lang=\"en\">Cesaro means</small>　<a href=\"#p55\">55</a>、<a href=\"#p294\">294</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>链式法则</strong> <small lang=\"en\">chain rule</small>　<a href=\"#p150\">150</a>、<a href=\"#p153\">153</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>闭集</strong> <small lang=\"en\">closed set</small>　<a href=\"#p90\">90</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的闭集</span> <small lang=\"en\">in a metric space</small>　<a href=\"#p260\">260</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>闭包</strong> <small lang=\"en\">closure</small>　<a href=\"#p91\">91</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的闭包</span> <small lang=\"en\">in a metric space</small>　<a href=\"#p261\">261</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>聚点</strong> <small lang=\"en\">cluster point</small>　<a href=\"#p89\">89</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>保罗·科恩</strong> <small lang=\"en\">Cohen, Paul</small>　<a href=\"#p37\">37</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>紧性</strong> <small lang=\"en\">compact</small>　<a href=\"#p96\">96</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的紧性</span> <small lang=\"en\">in a metric space</small>　<a href=\"#p261\">261</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　<i>C</i>[0, 1] 的紧子集</span> <small lang=\"en\">subsets of <i>C</i>[0, 1]</small>　<a href=\"#p261\">261</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>比较判别法</strong> <small lang=\"en\">Comparison Test</small>　<a href=\"#p72\">72</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　反常积分的比较判别法</span> <small lang=\"en\">for improper integrals</small>　<a href=\"#p274\">274</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>补集</strong> <small lang=\"en\">complement</small>　<a href=\"#p6\">6</a>、<a href=\"#p92\">92</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>完备度量空间</strong> <small lang=\"en\">complete metric space</small>　<a href=\"#p259\">259</a>、<a href=\"#p262\">262</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>条件收敛</strong> <small lang=\"en\">conditional convergence</small>　<a href=\"#p74\">74</a>、<a href=\"#p192\">192</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>连通集</strong> <small lang=\"en\">connected set</small>　<a href=\"#p104\">104</a>、<a href=\"#p136\">136</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>连续性</strong> <small lang=\"en\">continuity</small>　<a href=\"#p122\">122</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　α-连续性</span> <small lang=\"en\">α</small>　<a href=\"#p143\">143</a>、<a href=\"#p240\">240</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　连续性与可积性</span> <small lang=\"en\">and integrability</small>　<a href=\"#p217\">217</a>、<a href=\"#p222\">222</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　连续性与一致收敛</span> <small lang=\"en\">and uniform convergence</small>　<a href=\"#p178\">178</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　连续性的刻画</span> <small lang=\"en\">characterizations of</small>　<a href=\"#p123\">123</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的连续性</span> <small lang=\"en\">in a metric space</small>　<a href=\"#p260\">260</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　处处不连续</span> <small lang=\"en\">nowhere</small>　<a href=\"#p113\">113</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　复合函数的连续性</span> <small lang=\"en\">of compositions</small>　<a href=\"#p126\">126</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　ℝ² 上函数的连续性</span> <small lang=\"en\">of functions on ℝ²</small>　<a href=\"#p275\">275</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　在集合上的连续性</span> <small lang=\"en\">on a set</small>　<a href=\"#p122\">122</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　紧集上的连续性</span> <small lang=\"en\">on compact sets</small>　<a href=\"#p129\">129</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　一致连续性</span> <small lang=\"en\">uniform</small>　<a href=\"#p132\">132</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>连续延拓定理</strong> <small lang=\"en\">Continuous Extension Theorem</small>　<a href=\"#p135\">135</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>连续统假设</strong> <small lang=\"en\">continuum hypothesis</small>　<a href=\"#p37\">37</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>压缩映射定理</strong> <small lang=\"en\">Contraction Mapping Theorem</small>　<a href=\"#p128\">128</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>收敛</strong> <small lang=\"en\">convergence</small>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　<i>L</i>² 收敛</span> <small lang=\"en\"><i>L</i>²</small>　<a href=\"#p285\">285</a>、<a href=\"#p290\">290</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　绝对收敛</span> <small lang=\"en\">absolute</small>　<a href=\"#p74\">74</a>、<a href=\"#p80\">80</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　切萨罗平均收敛</span> <small lang=\"en\">Cesaro mean</small>　<a href=\"#p285\">285</a>、<a href=\"#p294\">294</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　条件收敛</span> <small lang=\"en\">conditional</small>　<a href=\"#p74\">74</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的收敛</span> <small lang=\"en\">metric space</small>　<a href=\"#p259\">259</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　柯西列的收敛</span> <small lang=\"en\">of a Cauchy sequence</small>　<a href=\"#p67\">67</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　数列的收敛</span> <small lang=\"en\">of a sequence</small>　<a href=\"#p43\">43</a>、<a href=\"#p66\">66</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　子列的收敛</span> <small lang=\"en\">of a subsequence</small>　<a href=\"#p63\">63</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　<i>p</i> 级数的收敛</span> <small lang=\"en\">of p–series</small>　<a href=\"#p59\">59</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　级数的收敛</span> <small lang=\"en\">of series</small>　<a href=\"#p57\">57</a>、<a href=\"#p71\">71</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　逐点收敛</span> <small lang=\"en\">pointwise</small>　<a href=\"#p174\">174</a>、<a href=\"#p177\">177</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　级数的逐点收敛</span> <small lang=\"en\">pointwise for series</small>　<a href=\"#p188\">188</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　一致收敛</span> <small lang=\"en\">uniform</small>　<a href=\"#p177\">177</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　级数的一致收敛</span> <small lang=\"en\">uniform for series</small>　<a href=\"#p188\">188</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>凸函数</strong> <small lang=\"en\">convex function</small>　<a href=\"#p278\">278</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>可数性</strong> <small lang=\"en\">countable</small>　<a href=\"#p26\">26</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　ℚ 可数</span> <small lang=\"en\">ℚ is</small>　<a href=\"#p27\">27</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　ℝ 不可数</span> <small lang=\"en\">ℝ is not</small>　<a href=\"#p27\">27</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　康托尔集不可数</span> <small lang=\"en\">Cantor set is not</small>　<a href=\"#p87\">87</a>、<a href=\"#p102\">102</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　可数集的子集</span> <small lang=\"en\">subsets</small>　<a href=\"#p29\">29</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　可数集的并</span> <small lang=\"en\">unions</small>　<a href=\"#p29\">29</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>分割</strong> <small lang=\"en\">cut</small>　<a href=\"#p298\">298</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　分割性质</span> <small lang=\"en\">property</small>　<a href=\"#p19\">19</a>"
+  },
+  {
+    "page": 316,
+    "kind": "h2",
+    "id": "index-d",
+    "html": "D"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>让·勒朗·达朗贝尔</strong> <small lang=\"en\">d’Alembert, Jean Le Rond</small>　<a href=\"#p282\">282</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>加斯东·达布</strong> <small lang=\"en\">Darboux, Gaston</small>　<a href=\"#p152\">152</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>达布定理</strong> <small lang=\"en\">Darboux’s Theorem</small>　<a href=\"#p152\">152</a>、<a href=\"#p167\">167</a>、<a href=\"#p215\">215</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>德摩根律</strong> <small lang=\"en\">De Morgan’s Laws</small>　<a href=\"#p7\">7</a>、<a href=\"#p11\">11</a>、<a href=\"#p94\">94</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>十进制展开</strong> <small lang=\"en\">decimal expansion</small>　<a href=\"#p32\">32</a>、<a href=\"#p303\">303</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>递减</strong> <small lang=\"en\">decreasing</small>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　递减函数</span> <small lang=\"en\">function</small>　<a href=\"#p141\">141</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　递减数列</span> <small lang=\"en\">sequence</small>　<a href=\"#p56\">56</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>理查德·戴德金</strong> <small lang=\"en\">Dedekind, Richard</small>　<a href=\"#p298\">298</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>戴德金分割</strong> <small lang=\"en\">Dedekind cut</small>　<a href=\"#p298\">298</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>稠密性</strong> <small lang=\"en\">density</small>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的稠密性</span> <small lang=\"en\">in a metric space</small>　<a href=\"#p262\">262</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　无处稠密</span> <small lang=\"en\">nowhere</small>　<a href=\"#p108\">108</a>、<a href=\"#p262\">262</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　ℚ 的稠密性</span> <small lang=\"en\">of ℚ</small>　<a href=\"#p22\">22</a>、<a href=\"#p91\">91</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>导数</strong> <small lang=\"en\">derivative</small>　<a href=\"#p145\">145</a>、<a href=\"#p148\">148</a>、<a href=\"#p234\">234</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>求导</strong> <small lang=\"en\">differentiation</small>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　级数的逐项求导</span> <small lang=\"en\">of series</small>　<a href=\"#p173\">173</a>、<a href=\"#p184\">184</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　在积分号下求导</span> <small lang=\"en\">under the integral</small>　<a href=\"#p275\">275</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>康托尔集的维数</strong> <small lang=\"en\">dimension, of Cantor set</small>　<a href=\"#p87\">87</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>彼得·勒热纳·狄利克雷</strong> <small lang=\"en\">Dirichlet, Peter Lejeune</small>　<a href=\"#p7\">7</a>、<a href=\"#p14\">14</a>、<a href=\"#p112\">112</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>狄利克雷核</strong> <small lang=\"en\">Dirichlet kernel</small>　<a href=\"#p291\">291</a>、<a href=\"#p292\">292</a>、<a href=\"#p295\">295</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>狄利克雷函数</strong> <small lang=\"en\">Dirichlet’s function</small>　<a href=\"#p7\">7</a>、<a href=\"#p112\">112</a>、<a href=\"#p141\">141</a>、<a href=\"#p216\">216</a>、<a href=\"#p225\">225</a>、<a href=\"#p246\">246</a>、<a href=\"#p254\">254</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>狄利克雷判别法</strong> <small lang=\"en\">Dirichlet’s Test</small>　<a href=\"#p79\">79</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<strong>不连通</strong> <small lang=\"en\">disconnected</small>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　不连通集</span> <small lang=\"en\">set</small>　<a href=\"#p104\">104</a>"
+  },
+  {
+    "page": 316,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　完全不连通</span> <small lang=\"en\">totally</small>　<a href=\"#p106\">106</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>间断性</strong> <small lang=\"en\">discontinuity</small>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　各类间断点</span> <small lang=\"en\">all types</small>　<a href=\"#p142\">142</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　本性间断点</span> <small lang=\"en\">essential</small>　<a href=\"#p147\">147</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>发散</strong> <small lang=\"en\">divergence</small>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　数列发散</span> <small lang=\"en\">of a sequence</small>　<a href=\"#p46\">46</a>、<a href=\"#p63\">63</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　函数极限不存在</span> <small lang=\"en\">of functional limits</small>　<a href=\"#p119\">119</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>定义域</strong> <small lang=\"en\">domain</small>　<a href=\"#p7\">7</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>二重求和</strong> <small lang=\"en\">double summation</small>　<a href=\"#p41\">41</a>、<a href=\"#p79\">79</a>、<a href=\"#p240\">240</a>"
+  },
+  {
+    "page": 317,
+    "kind": "h2",
+    "id": "index-e",
+    "html": "E"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>空集</strong> <small lang=\"en\">empty set</small>　<a href=\"#p5\">5</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>等价类</strong> <small lang=\"en\">equivalence classes</small>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　柯西列的等价类</span> <small lang=\"en\">of Cauchy sequences</small>　<a href=\"#p302\">302</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　集合的等价类</span> <small lang=\"en\">of sets</small>　<a href=\"#p36\">36</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>等价关系</strong> <small lang=\"en\">equivalence relation</small>　<a href=\"#p30\">30</a>、<a href=\"#p36\">36</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>莱昂哈德·欧拉</strong> <small lang=\"en\">Euler, Leonard</small>　<a href=\"#p171\">171</a>、<a href=\"#p270\">270</a>、<a href=\"#p271\">271</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>欧拉常数</strong> <small lang=\"en\">Euler’s constant</small>　<a href=\"#p237\">237</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>欧拉求和</strong> <small lang=\"en\">Euler’s sum</small>　<a href=\"#p264\">264</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>最终成立</strong> <small lang=\"en\">eventually</small>　<a href=\"#p48\">48</a>、<a href=\"#p54\">54</a>、<a href=\"#p73\">73</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>指数函数</strong> <small lang=\"en\">exponential function</small>　<a href=\"#p271\">271</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>最值定理</strong> <small lang=\"en\">Extreme Value Theorem</small>　<a href=\"#p130\">130</a>"
+  },
+  {
+    "page": 317,
+    "kind": "h2",
+    "id": "index-f",
+    "html": "F"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>阶乘函数</strong> <small lang=\"en\">factorial function</small>　<a href=\"#p270\">270</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>利波特·费耶尔</strong> <small lang=\"en\">Fejér, Lipót</small>　<a href=\"#p294\">294</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>费耶尔核</strong> <small lang=\"en\">Fejér kernel</small>　<a href=\"#p295\">295</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>费耶尔定理</strong> <small lang=\"en\">Fejér’s Theorem</small>　<a href=\"#p211\">211</a>、<a href=\"#p294\">294</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>皮埃尔·德·费马</strong> <small lang=\"en\">Fermat, Pierre de</small>　<a href=\"#p111\">111</a>、<a href=\"#p152\">152</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>域</strong> <small lang=\"en\">field</small>　<a href=\"#p3\">3</a>、<a href=\"#p14\">14</a>、<a href=\"#p299\">299</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>不动点</strong> <small lang=\"en\">fixed point</small>　<a href=\"#p161\">161</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>约瑟夫·傅里叶</strong> <small lang=\"en\">Fourier, Joseph</small>　<a href=\"#p281\">281</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>傅里叶系数</strong> <small lang=\"en\">Fourier coefficients</small>　<a href=\"#p285\">285</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　傅里叶系数趋于零</span> <small lang=\"en\">converge to zero</small>　<a href=\"#p289\">289</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>傅里叶级数</strong> <small lang=\"en\">Fourier series</small>　<a href=\"#p111\">111</a>、<a href=\"#p163\">163</a>、<a href=\"#p212\">212</a>、<a href=\"#p216\">216</a>、<a href=\"#p281\">281</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　傅里叶级数的切萨罗平均收敛</span> <small lang=\"en\">Cesaro mean convergence of</small>　<a href=\"#p294\">294</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　傅里叶级数的逐点收敛</span> <small lang=\"en\">pointwise convergence of</small>　<a href=\"#p291\">291</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>分形</strong> <small lang=\"en\">fractal</small>　<a href=\"#p88\">88</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>无穷多次成立</strong> <small lang=\"en\">frequently</small>　<a href=\"#p48\">48</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>函数</strong> <small lang=\"en\">function</small>　<a href=\"#p7\">7</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>函数极限</strong> <small lang=\"en\">functional limit</small>　<a href=\"#p116\">116</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>微积分基本定理</strong> <small lang=\"en\">Fundamental Theorem of Calculus</small>　<a href=\"#p156\">156</a>、<a href=\"#p167\">167</a>、<a href=\"#p215\">215</a>、<a href=\"#p234\">234</a>、<a href=\"#p237\">237</a>、<a href=\"#p249\">249</a>、<a href=\"#p255\">255</a>"
+  },
+  {
+    "page": 317,
+    "kind": "h2",
+    "id": "index-g",
+    "html": "G"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>伽马函数</strong> <small lang=\"en\">Gamma function</small>　<a href=\"#p280\">280</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>尺度函数</strong> <small lang=\"en\">gauge</small>　<a href=\"#p253\">253</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>高斯乘积公式</strong> <small lang=\"en\">Gauss product formula</small>　<a href=\"#p280\">280</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>广义中值定理</strong> <small lang=\"en\">Generalized Mean Value Theorem</small>　<a href=\"#p158\">158</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>广义黎曼积分</strong> <small lang=\"en\">generalized Riemann integral</small>　<a href=\"#p254\">254</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>库尔特·哥德尔</strong> <small lang=\"en\">Gödel, Kurt</small>　<a href=\"#p37\">37</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>克里斯蒂安·哥德巴赫</strong> <small lang=\"en\">Goldbach, Christian</small>　<a href=\"#p271\">271</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>最大下界</strong> <small lang=\"en\">greatest lower bound</small>　<a href=\"#p15\">15</a>、<a href=\"#p18\">18</a>"
+  },
+  {
+    "page": 317,
+    "kind": "h2",
+    "id": "index-h",
+    "html": "H"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>停机问题</strong> <small lang=\"en\">halting problem</small>　<a href=\"#p37\">37</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>戈弗雷·哈罗德·哈代</strong> <small lang=\"en\">Hardy, Godfrey Harold</small>　<a href=\"#p1\">1</a>、<a href=\"#p166\">166</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>调和级数</strong> <small lang=\"en\">harmonic series</small>　<a href=\"#p58\">58</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　交错调和级数</span> <small lang=\"en\">alternating</small>　<a href=\"#p83\">83</a>、<a href=\"#p237\">237</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>爱德华·海涅</strong> <small lang=\"en\">Heine, Eduard</small>　<a href=\"#p298\">298</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>海涅–博雷尔定理</strong> <small lang=\"en\">Heine–Borel Theorem</small>　<a href=\"#p98\">98</a>"
+  },
+  {
+    "page": 317,
+    "kind": "h2",
+    "id": "index-i",
+    "html": "I"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>递增</strong> <small lang=\"en\">increasing</small>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　递增函数</span> <small lang=\"en\">function</small>　<a href=\"#p141\">141</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　递增数列</span> <small lang=\"en\">sequence</small>　<a href=\"#p56\">56</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>下确界</strong> <small lang=\"en\">infimum</small>　<a href=\"#p15\">15</a>、<a href=\"#p18\">18</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>无穷乘积</strong> <small lang=\"en\">infinite products</small>　<a href=\"#p61\">61</a>、<a href=\"#p78\">78</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>无穷级数</strong> <small lang=\"en\">infinite series</small>　<a href=\"#p57\">57</a>、<a href=\"#p71\">71</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　无穷级数的结合律</span> <small lang=\"en\">associative property</small>　<a href=\"#p65\">65</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　比较判别法</span> <small lang=\"en\">comparison test</small>　<a href=\"#p72\">72</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　无穷级数的收敛</span> <small lang=\"en\">converges</small>　<a href=\"#p71\">71</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　二重求和</span> <small lang=\"en\">double summations</small>　<a href=\"#p79\">79</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　函数项级数</span> <small lang=\"en\">of functions</small>　<a href=\"#p188\">188</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　部分和</span> <small lang=\"en\">partial sum</small>　<a href=\"#p71\">71</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　无穷级数的乘积</span> <small lang=\"en\">products of</small>　<a href=\"#p72\">72</a>、<a href=\"#p82\">82</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　比值判别法</span> <small lang=\"en\">ratio test</small>　<a href=\"#p78\">78</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>整数</strong> <small lang=\"en\">integer</small>　<a href=\"#p3\">3</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　整数集的可数性</span> <small lang=\"en\">countable</small>　<a href=\"#p27\">27</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<strong>积分</strong> <small lang=\"en\">integral</small>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　广义黎曼积分</span> <small lang=\"en\">generalized Riemann</small>　<a href=\"#p248\">248</a>、<a href=\"#p249\">249</a>、<a href=\"#p254\">254</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　反常积分</span> <small lang=\"en\">improper</small>　<a href=\"#p257\">257</a>、<a href=\"#p276\">276</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　勒贝格积分</span> <small lang=\"en\">Lebesgue</small>　<a href=\"#p247\">247</a>、<a href=\"#p250\">250</a>、<a href=\"#p290\">290</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　下积分</span> <small lang=\"en\">lower</small>　<a href=\"#p220\">220</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　黎曼积分</span> <small lang=\"en\">Riemann</small>　<a href=\"#p220\">220</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　换元公式</span> <small lang=\"en\">substitution formula</small>　<a href=\"#p238\">238</a>、<a href=\"#p257\">257</a>"
+  },
+  {
+    "page": 317,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　上积分</span> <small lang=\"en\">upper</small>　<a href=\"#p220\">220</a>、<a href=\"#p234\">234</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>积分余项定理</strong> <small lang=\"en\">Integral Remainder Theorem</small>　<a href=\"#p267\">267</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>分部积分法</strong> <small lang=\"en\">integration-by-parts</small>　<a href=\"#p237\">237</a>、<a href=\"#p266\">266</a>、<a href=\"#p275\">275</a>、<a href=\"#p278\">278</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>内部</strong> <small lang=\"en\">interior</small>　<a href=\"#p95\">95</a>、<a href=\"#p261\">261</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>内点极值定理</strong> <small lang=\"en\">Interior Extremum Theorem</small>　<a href=\"#p151\">151</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>介值性</strong> <small lang=\"en\">intermediate value property</small>　<a href=\"#p139\">139</a>、<a href=\"#p147\">147</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　导数的介值性</span> <small lang=\"en\">of derivatives</small>　<a href=\"#p152\">152</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>介值定理</strong> <small lang=\"en\">Intermediate Value Theorem</small>　<a href=\"#p136\">136</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>插值</strong> <small lang=\"en\">interpolation</small>　<a href=\"#p206\">206</a>、<a href=\"#p270\">270</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>反函数</strong> <small lang=\"en\">inverse function</small>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　反函数的连续性</span> <small lang=\"en\">continuity</small>　<a href=\"#p140\">140</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　反函数的可导性</span> <small lang=\"en\">differentiability</small>　<a href=\"#p155\">155</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>无理数</strong> <small lang=\"en\">irrational number</small>　<a href=\"#p1\">1</a>、<a href=\"#p4\">4</a>、<a href=\"#p11\">11</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>孤立点</strong> <small lang=\"en\">isolated point</small>　<a href=\"#p90\">90</a>"
+  },
+  {
+    "page": 318,
+    "kind": "h2",
+    "id": "index-k",
+    "html": "K"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>安德烈·柯尔莫哥洛夫</strong> <small lang=\"en\">Kolmogorov, Andrey</small>　<a href=\"#p291\">291</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>利奥波德·克罗内克</strong> <small lang=\"en\">Kronecker, Leopold</small>　<a href=\"#p3\">3</a>、<a href=\"#p11\">11</a>"
+  },
+  {
+    "page": 318,
+    "kind": "h2",
+    "id": "index-l",
+    "html": "L"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>约瑟夫·路易·拉格朗日</strong> <small lang=\"en\">Lagrange, Joseph Louis</small>　<a href=\"#p200\">200</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>拉格朗日余项定理</strong> <small lang=\"en\">Lagrange’s Remainder Theorem</small>　<a href=\"#p200\">200</a>、<a href=\"#p209\">209</a>、<a href=\"#p267\">267</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>最小上界</strong> <small lang=\"en\">least upper bound</small>　<a href=\"#p15\">15</a>、<a href=\"#p17\">17</a>、<a href=\"#p297\">297</a>、<a href=\"#p302\">302</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>亨利·勒贝格</strong> <small lang=\"en\">Lebesgue, Henri</small>　<a href=\"#p167\">167</a>、<a href=\"#p211\">211</a>、<a href=\"#p226\">226</a>、<a href=\"#p249\">249</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>勒贝格积分</strong> <small lang=\"en\">Lebesgue integral</small>　<a href=\"#p247\">247</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>勒贝格定理</strong> <small lang=\"en\">Lebesgue’s Theorem</small>　<a href=\"#p242\">242</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>阿德里安·马里·勒让德</strong> <small lang=\"en\">Legendre, Adrien Marie</small>　<a href=\"#p280\">280</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>康托尔集的长度</strong> <small lang=\"en\">length, of Cantor set</small>　<a href=\"#p86\">86</a>、<a href=\"#p239\">239</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>纪尧姆·弗朗索瓦·安托万·德·洛必达</strong> <small lang=\"en\">L’Hospital, Guillaume François Antoine de</small>　<a href=\"#p158\">158</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>洛必达法则</strong> <small lang=\"en\">L’Hospital’s rule</small>　<a href=\"#p159\">159</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>下极限</strong> <small lang=\"en\">lim inf</small>　<a href=\"#p61\">61</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>上极限</strong> <small lang=\"en\">lim sup</small>　<a href=\"#p61\">61</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>极限</strong> <small lang=\"en\">limit</small>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　函数极限</span> <small lang=\"en\">functional</small>　<a href=\"#p116\">116</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　数列极限</span> <small lang=\"en\">of a sequence</small>　<a href=\"#p43\">43</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　黎曼和的极限</span> <small lang=\"en\">of Riemann sums</small>　<a href=\"#p217\">217</a>、<a href=\"#p251\">251</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　右极限</span> <small lang=\"en\">right-hand</small>　<a href=\"#p141\">141</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　上极限</span> <small lang=\"en\">superior</small>　<a href=\"#p61\">61</a>、<a href=\"#p196\">196</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>极限点</strong> <small lang=\"en\">limit point</small>　<a href=\"#p89\">89</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的极限点</span> <small lang=\"en\">in metric space</small>　<a href=\"#p260\">260</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>利普希茨函数</strong> <small lang=\"en\">Lipschitz function</small>　<a href=\"#p135\">135</a>、<a href=\"#p160\">160</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>下积分</strong> <small lang=\"en\">lower integral</small>　<a href=\"#p220\">220</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>下和</strong> <small lang=\"en\">lower sum</small>　<a href=\"#p218\">218</a>"
+  },
+  {
+    "page": 318,
+    "kind": "h2",
+    "id": "index-m",
+    "html": "M"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>伯努瓦·曼德勃罗</strong> <small lang=\"en\">Mandelbrot, Benoît</small>　<a href=\"#p88\">88</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>最大值</strong> <small lang=\"en\">maximum</small>　<a href=\"#p16\">16</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　在紧集上取得最大值</span> <small lang=\"en\">attained on compact sets</small>　<a href=\"#p130\">130</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>中值定理</strong> <small lang=\"en\">Mean Value Theorem</small>　<a href=\"#p155\">155</a>、<a href=\"#p156\">156</a>、<a href=\"#p255\">255</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　广义中值定理</span> <small lang=\"en\">generalized</small>　<a href=\"#p158\">158</a>、<a href=\"#p201\">201</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>测度为零</strong> <small lang=\"en\">measure zero</small>　<a href=\"#p240\">240</a>、<a href=\"#p249\">249</a>、<a href=\"#p290\">290</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>夏尔·梅雷</strong> <small lang=\"en\">Meray, Charles</small>　<a href=\"#p298\">298</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>度量</strong> <small lang=\"en\">metric</small>　<a href=\"#p258\">258</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　离散度量</span> <small lang=\"en\">discrete</small>　<a href=\"#p259\">259</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>度量空间</strong> <small lang=\"en\">metric space</small>　<a href=\"#p109\">109</a>、<a href=\"#p258\">258</a>、<a href=\"#p275\">275</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　完备度量空间</span> <small lang=\"en\">complete</small>　<a href=\"#p259\">259</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>最小值</strong> <small lang=\"en\">minimum</small>　<a href=\"#p16\">16</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>单调性</strong> <small lang=\"en\">monotone</small>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　单调函数</span> <small lang=\"en\">function</small>　<a href=\"#p115\">115</a>、<a href=\"#p141\">141</a>、<a href=\"#p144\">144</a>、<a href=\"#p167\">167</a>、<a href=\"#p223\">223</a>、<a href=\"#p227\">227</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　单调数列</span> <small lang=\"en\">sequence</small>　<a href=\"#p56\">56</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>单调收敛定理</strong> <small lang=\"en\">Monotone Convergence Theorem</small>　<a href=\"#p56\">56</a>、<a href=\"#p68\">68</a>、<a href=\"#p71\">71</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>乘法逆元</strong> <small lang=\"en\">multiplicative inverse</small>　<a href=\"#p299\">299</a>"
+  },
+  {
+    "page": 318,
+    "kind": "h2",
+    "id": "index-n",
+    "html": "N"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>自然对数</strong> <small lang=\"en\">natural logarithm</small>　<a href=\"#p61\">61</a>、<a href=\"#p237\">237</a>、<a href=\"#p272\">272</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>自然数</strong> <small lang=\"en\">natural number</small>　<a href=\"#p2\">2</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>邻域</strong> <small lang=\"en\">neighborhood</small>　<a href=\"#p43\">43</a>、<a href=\"#p88\">88</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的邻域</span> <small lang=\"en\">in a metric space</small>　<a href=\"#p260\">260</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>紧集套性质</strong> <small lang=\"en\">Nested Compact Set Property</small>　<a href=\"#p97\">97</a>、<a href=\"#p103\">103</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>闭区间套性质</strong> <small lang=\"en\">Nested Interval Property</small>　<a href=\"#p20\">20</a>、<a href=\"#p60\">60</a>、<a href=\"#p68\">68</a>、<a href=\"#p138\">138</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>艾萨克·牛顿</strong> <small lang=\"en\">Newton, Isaac</small>　<a href=\"#p171\">171</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>处处不成立</strong> <small lang=\"en\">nowhere</small>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　处处不连续</span> <small lang=\"en\">continuous</small>　<a href=\"#p113\">113</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　无处稠密</span> <small lang=\"en\">dense</small>　<a href=\"#p108\">108</a>、<a href=\"#p262\">262</a>、<a href=\"#p263\">263</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　处处不可导</span> <small lang=\"en\">differentiable</small>　<a href=\"#p163\">163</a>、<a href=\"#p262\">262</a>、<a href=\"#p263\">263</a>"
+  },
+  {
+    "page": 318,
+    "kind": "h2",
+    "id": "index-o",
+    "html": "O"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>单射</strong> <small lang=\"en\">one-to-one</small>　<a href=\"#p12\">12</a>、<a href=\"#p25\">25</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>满射</strong> <small lang=\"en\">onto</small>　<a href=\"#p12\">12</a>、<a href=\"#p25\">25</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>开覆盖</strong> <small lang=\"en\">open cover</small>　<a href=\"#p98\">98</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>开集</strong> <small lang=\"en\">open set</small>　<a href=\"#p88\">88</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　度量空间中的开集</span> <small lang=\"en\">in a metric space</small>　<a href=\"#p260\">260</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>极限的保序定理</strong> <small lang=\"en\">Order Limit Theorem</small>　<a href=\"#p53\">53</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>有序域</strong> <small lang=\"en\">ordered field</small>　<a href=\"#p3\">3</a>、<a href=\"#p15\">15</a>、<a href=\"#p299\">299</a>"
+  },
+  {
+    "page": 318,
+    "kind": "entry",
+    "html": "<strong>序关系</strong> <small lang=\"en\">ordering</small>　<a href=\"#p299\">299</a>"
+  },
+  {
+    "page": 319,
+    "kind": "h2",
+    "id": "index-p",
+    "html": "P"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>部分和</strong> <small lang=\"en\">partial sum</small>　<a href=\"#p57\">57</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>分割</strong> <small lang=\"en\">partition</small>　<a href=\"#p218\">218</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　δ-细分割</span> <small lang=\"en\">δ-fine</small>　<a href=\"#p251\">251</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　δ(<i>x</i>)-细分割</span> <small lang=\"en\">δ(<i>x</i>)-fine</small>　<a href=\"#p253\">253</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　分割的加细</span> <small lang=\"en\">refinement</small>　<a href=\"#p218\">218</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　带标记的分割</span> <small lang=\"en\">tagged</small>　<a href=\"#p223\">223</a>、<a href=\"#p250\">250</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>完全集</strong> <small lang=\"en\">perfect set</small>　<a href=\"#p102\">102</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>逐点收敛</strong> <small lang=\"en\">pointwise convergence</small>　<a href=\"#p174\">174</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　级数的逐点收敛</span> <small lang=\"en\">for series</small>　<a href=\"#p188\">188</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　傅里叶级数的逐点收敛</span> <small lang=\"en\">of Fourier series</small>　<a href=\"#p290\">290</a>、<a href=\"#p291\">291</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>折线函数</strong> <small lang=\"en\">polygonal function</small>　<a href=\"#p207\">207</a>、<a href=\"#p264\">264</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>幂级数</strong> <small lang=\"en\">power series</small>　<a href=\"#p84\">84</a>、<a href=\"#p111\">111</a>、<a href=\"#p169\">169</a>、<a href=\"#p171\">171</a>、<a href=\"#p191\">191</a>、<a href=\"#p282\">282</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　幂级数的逐项求导</span> <small lang=\"en\">differentiation of</small>　<a href=\"#p194\">194</a>、<a href=\"#p195\">195</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　幂级数的一致收敛</span> <small lang=\"en\">uniform convergence of</small>　<a href=\"#p194\">194</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>幂集</strong> <small lang=\"en\">power set</small>　<a href=\"#p34\">34</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>原像</strong> <small lang=\"en\">preimage</small>　<a href=\"#p12\">12</a>、<a href=\"#p137\">137</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>证明</strong> <small lang=\"en\">proof</small>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　反证法</span> <small lang=\"en\">by contradiction</small>　<a href=\"#p9\">9</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　归纳法</span> <small lang=\"en\">by induction</small>　<a href=\"#p10\">10</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　证明逆否命题</span> <small lang=\"en\">contrapositive</small>　<a href=\"#p9\">9</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　收敛性的证明</span> <small lang=\"en\">of convergence</small>　<a href=\"#p45\">45</a>"
+  },
+  {
+    "page": 319,
+    "kind": "h2",
+    "id": "index-q",
+    "html": "Q"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>量词</strong> <small lang=\"en\">quantifiers</small>　<a href=\"#p45\">45</a>、<a href=\"#p47\">47</a>、<a href=\"#p48\">48</a>"
+  },
+  {
+    "page": 319,
+    "kind": "h2",
+    "id": "index-r",
+    "html": "R"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>收敛半径</strong> <small lang=\"en\">radius of convergence</small>　<a href=\"#p192\">192</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>值域</strong> <small lang=\"en\">range</small>　<a href=\"#p7\">7</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>比值判别法</strong> <small lang=\"en\">Ratio Test</small>　<a href=\"#p78\">78</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>有理数</strong> <small lang=\"en\">rational number</small>　<a href=\"#p1\">1</a>、<a href=\"#p3\">3</a>、<a href=\"#p302\">302</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　有理数集的可数性</span> <small lang=\"en\">countable</small>　<a href=\"#p27\">27</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>实数</strong> <small lang=\"en\">real number</small>　<a href=\"#p4\">4</a>、<a href=\"#p14\">14</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　用柯西列表示实数</span> <small lang=\"en\">as a Cauchy sequence</small>　<a href=\"#p302\">302</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　用分割表示实数</span> <small lang=\"en\">as a cut</small>　<a href=\"#p298\">298</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　实数集的不可数性</span> <small lang=\"en\">uncountable</small>　<a href=\"#p27\">27</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>重排</strong> <small lang=\"en\">rearrangement</small>　<a href=\"#p40\">40</a>、<a href=\"#p75\">75</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>加细</strong> <small lang=\"en\">refinement</small>　<a href=\"#p218\">218</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　公共加细</span> <small lang=\"en\">common</small>　<a href=\"#p219\">219</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>伯恩哈德·黎曼</strong> <small lang=\"en\">Riemann, Bernhard</small>　<a href=\"#p14\">14</a>、<a href=\"#p216\">216</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>黎曼积分</strong> <small lang=\"en\">Riemann integral</small>　<a href=\"#p216\">216</a>、<a href=\"#p220\">220</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　黎曼积分与连续性</span> <small lang=\"en\">and continuity</small>　<a href=\"#p222\">222</a>、<a href=\"#p246\">246</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　黎曼积分与间断性</span> <small lang=\"en\">and discontinuity</small>　<a href=\"#p224\">224</a>、<a href=\"#p225\">225</a>、<a href=\"#p238\">238</a>、<a href=\"#p242\">242</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　黎曼可积性判别准则</span> <small lang=\"en\">criterion for existence</small>　<a href=\"#p221\">221</a>、<a href=\"#p223\">223</a>、<a href=\"#p251\">251</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　反常黎曼积分</span> <small lang=\"en\">improper</small>　<a href=\"#p248\">248</a>、<a href=\"#p274\">274</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　黎曼积分的性质</span> <small lang=\"en\">properties of</small>　<a href=\"#p228\">228</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>黎曼和</strong> <small lang=\"en\">Riemann sum</small>　<a href=\"#p216\">216</a>、<a href=\"#p223\">223</a>、<a href=\"#p250\">250</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>黎曼–勒贝格引理</strong> <small lang=\"en\">Riemann–Lebesgue Lemma</small>　<a href=\"#p289\">289</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>黎曼 ζ 函数</strong> <small lang=\"en\">Riemann-zeta function</small>　<a href=\"#p270\">270</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>米歇尔·罗尔</strong> <small lang=\"en\">Rolle, Michel</small>　<a href=\"#p156\">156</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>罗尔定理</strong> <small lang=\"en\">Rolle’s Theorem</small>　<a href=\"#p156\">156</a>"
+  },
+  {
+    "page": 319,
+    "kind": "h2",
+    "id": "index-s",
+    "html": "S"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>恩斯特·施罗德</strong> <small lang=\"en\">Schröder, Ernst</small>　<a href=\"#p36\">36</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>施罗德–伯恩斯坦定理</strong> <small lang=\"en\">Schröder–Bernstein Theorem</small>　<a href=\"#p32\">32</a>、<a href=\"#p36\">36</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>分离集</strong> <small lang=\"en\">separated sets</small>　<a href=\"#p104\">104</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>数列</strong> <small lang=\"en\">sequence</small>　<a href=\"#p42\">42</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>序列判别法</strong> <small lang=\"en\">sequential criterion</small>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　连续性的序列判别法</span> <small lang=\"en\">for continuity</small>　<a href=\"#p114\">114</a>、<a href=\"#p123\">123</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　函数极限的序列判别法</span> <small lang=\"en\">for functional limits</small>　<a href=\"#p118\">118</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　可积性的序列判别法</span> <small lang=\"en\">for integrability</small>　<a href=\"#p223\">223</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>集合</strong> <small lang=\"en\">set</small>　<a href=\"#p5\">5</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　<i>F</i><sub>σ</sub> 集</span> <small lang=\"en\"><i>F</i><sub>σ</sub></small>　<a href=\"#p107\">107</a>、<a href=\"#p142\">142</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　<i>G</i><sub>δ</sub> 集</span> <small lang=\"en\"><i>G</i><sub>δ</sub></small>　<a href=\"#p107\">107</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　闭集</span> <small lang=\"en\">closed</small>　<a href=\"#p90\">90</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　紧集</span> <small lang=\"en\">compact</small>　<a href=\"#p96\">96</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　补集</span> <small lang=\"en\">complement of</small>　<a href=\"#p6\">6</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　连通集</span> <small lang=\"en\">connected</small>　<a href=\"#p104\">104</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　不相交的集合</span> <small lang=\"en\">disjoint</small>　<a href=\"#p5\">5</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　空集</span> <small lang=\"en\">empty</small>　<a href=\"#p5\">5</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　“肥”集</span> <small lang=\"en\">fat</small>　<a href=\"#p109\">109</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　第一纲集或第二纲集</span> <small lang=\"en\">first or second category</small>　<a href=\"#p109\">109</a>、<a href=\"#p263\">263</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　包含关系</span> <small lang=\"en\">inclusion</small>　<a href=\"#p6\">6</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　贫集</span> <small lang=\"en\">meager</small>　<a href=\"#p109\">109</a>、<a href=\"#p263\">263</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　零测集</span> <small lang=\"en\">of measure zero</small>　<a href=\"#p240\">240</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　开集</span> <small lang=\"en\">open</small>　<a href=\"#p88\">88</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　完全集</span> <small lang=\"en\">perfect</small>　<a href=\"#p102\">102</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　子集</span> <small lang=\"en\">subset</small>　<a href=\"#p6\">6</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>平方根</strong> <small lang=\"en\">square roots</small>　<a href=\"#p1\">1</a>、<a href=\"#p60\">60</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>夹逼定理</strong> <small lang=\"en\">Squeeze Theorem</small>　<a href=\"#p54\">54</a>、<a href=\"#p122\">122</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>马歇尔·斯通</strong> <small lang=\"en\">Stone, Marshall</small>　<a href=\"#p211\">211</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>斯通–魏尔斯特拉斯定理</strong> <small lang=\"en\">Stone–Weierstrass Theorem</small>　<a href=\"#p212\">212</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>子列</strong> <small lang=\"en\">subsequence</small>　<a href=\"#p62\">62</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>换元公式</strong> <small lang=\"en\">substitution formula</small>　<a href=\"#p238\">238</a>、<a href=\"#p257\">257</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>分部求和法</strong> <small lang=\"en\">summation-by-parts</small>　<a href=\"#p78\">78</a>、<a href=\"#p193\">193</a>"
+  },
+  {
+    "page": 319,
+    "kind": "entry",
+    "html": "<strong>上确界</strong> <small lang=\"en\">supremum</small>　<a href=\"#p15\">15</a>"
+  },
+  {
+    "page": 320,
+    "kind": "h2",
+    "id": "index-t",
+    "html": "T"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>布鲁克·泰勒</strong> <small lang=\"en\">Taylor, Brook</small>　<a href=\"#p199\">199</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>泰勒级数</strong> <small lang=\"en\">Taylor series</small>　<a href=\"#p197\">197</a>、<a href=\"#p266\">266</a>、<a href=\"#p284\">284</a>、<a href=\"#p295\">295</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　泰勒系数公式</span> <small lang=\"en\">formula for coefficients</small>　<a href=\"#p199\">199</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　泰勒余项公式</span> <small lang=\"en\">remainder formula</small>　<a href=\"#p200\">200</a>、<a href=\"#p205\">205</a>、<a href=\"#p208\">208</a>、<a href=\"#p267\">267</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>K. J. 托梅</strong> <small lang=\"en\">Thomae, K.J.</small>　<a href=\"#p114\">114</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>托梅函数</strong> <small lang=\"en\">Thomae’s function</small>　<a href=\"#p114\">114</a>、<a href=\"#p141\">141</a>、<a href=\"#p226\">226</a>、<a href=\"#p239\">239</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>全变差</strong> <small lang=\"en\">total variation</small>　<a href=\"#p238\">238</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>超越数</strong> <small lang=\"en\">transcendental number</small>　<a href=\"#p31\">31</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>三角不等式</strong> <small lang=\"en\">triangle inequality</small>　<a href=\"#p8\">8</a>、<a href=\"#p12\">12</a>、<a href=\"#p51\">51</a>、<a href=\"#p258\">258</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>三角级数</strong> <small lang=\"en\">trigonometric series</small>　<a href=\"#p282\">282</a>"
+  },
+  {
+    "page": 320,
+    "kind": "h2",
+    "id": "index-u",
+    "html": "U"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>一致收敛</strong> <small lang=\"en\">uniform convergence</small>　<a href=\"#p177\">177</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　一致收敛与连续性</span> <small lang=\"en\">and continuity</small>　<a href=\"#p178\">178</a>、<a href=\"#p188\">188</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　一致收敛与求导</span> <small lang=\"en\">and differentiation</small>　<a href=\"#p184\">184</a>、<a href=\"#p186\">186</a>、<a href=\"#p188\">188</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　一致收敛与积分</span> <small lang=\"en\">and integration</small>　<a href=\"#p231\">231</a>、<a href=\"#p248\">248</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　反常积分的一致收敛</span> <small lang=\"en\">of improper integrals</small>　<a href=\"#p277\">277</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　幂级数的一致收敛</span> <small lang=\"en\">of power series</small>　<a href=\"#p192\">192</a>、<a href=\"#p194\">194</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　级数的一致收敛</span> <small lang=\"en\">of series</small>　<a href=\"#p188\">188</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>一致性</strong> <small lang=\"en\">uniformly</small>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　一致 α-连续</span> <small lang=\"en\">α-continuous</small>　<a href=\"#p241\">241</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　一致连续</span> <small lang=\"en\">continuous</small>　<a href=\"#p132\">132</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　在 ℝ² 上一致连续</span> <small lang=\"en\">continuous in ℝ²</small>　<a href=\"#p276\">276</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>唯一性</strong> <small lang=\"en\">uniqueness</small>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　广义黎曼积分的唯一性</span> <small lang=\"en\">of generalized Riemann integral</small>　<a href=\"#p254\">254</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<span class=\"index-sub\">　极限的唯一性</span> <small lang=\"en\">of limits</small>　<a href=\"#p46\">46</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>上界</strong> <small lang=\"en\">upper bound</small>　<a href=\"#p15\">15</a>、<a href=\"#p302\">302</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>上积分</strong> <small lang=\"en\">upper integral</small>　<a href=\"#p220\">220</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>上和</strong> <small lang=\"en\">upper sum</small>　<a href=\"#p218\">218</a>"
+  },
+  {
+    "page": 320,
+    "kind": "h2",
+    "id": "index-w",
+    "html": "W"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>沃利斯乘积</strong> <small lang=\"en\">Wallis’s product</small>　<a href=\"#p78\">78</a>、<a href=\"#p265\">265</a>、<a href=\"#p281\">281</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>约翰·沃利斯</strong> <small lang=\"en\">Wallis, John</small>　<a href=\"#p78\">78</a>、<a href=\"#p265\">265</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>波动方程</strong> <small lang=\"en\">wave equation</small>　<a href=\"#p283\">283</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>卡尔·魏尔斯特拉斯</strong> <small lang=\"en\">Weierstrass, Karl</small>　<a href=\"#p14\">14</a>、<a href=\"#p68\">68</a>、<a href=\"#p111\">111</a>、<a href=\"#p162\">162</a>、<a href=\"#p166\">166</a>、<a href=\"#p205\">205</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>魏尔斯特拉斯逼近定理</strong> <small lang=\"en\">Weierstrass Approximation Theorem</small>　<a href=\"#p205\">205</a>、<a href=\"#p295\">295</a>"
+  },
+  {
+    "page": 320,
+    "kind": "entry",
+    "html": "<strong>魏尔斯特拉斯 <i>M</i> 判别法</strong> <small lang=\"en\">Weierstrass M-Test</small>　<a href=\"#p189\">189</a>、<a href=\"#p277\">277</a>"
+  }
+]

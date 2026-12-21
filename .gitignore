@@ -1,0 +1,9 @@
+.DS_Store
+.work/
+pipeline/
+review/previous.json
+__pycache__/
+*.pyc
+node_modules/
+*.pdf
+*.epub

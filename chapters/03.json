@@ -1,0 +1,8265 @@
+[
+  {
+    "kind": "h1",
+    "id": "ch3",
+    "zh": "实数集 ℝ 的基本拓扑",
+    "page": 97
+  },
+  {
+    "uid": "3-0001",
+    "kind": "h2",
+    "en": "3.1 Discussion: The Cantor Set",
+    "id": "s3.1",
+    "source_id": "Sec1",
+    "page": 97,
+    "zh": "讨论：康托尔集"
+  },
+  {
+    "uid": "3-0002",
+    "kind": "p",
+    "en": "What follows is a fascinating mathematical construction, due to Georg Cantor, which is extremely useful for extending the horizons of our intuition about the nature of subsets of the real line. Cantor’s name has already appeared in the first chapter in our discussion of uncountable sets. Indeed, Cantor’s proof that 【1】 is uncountable occupies another spot on the short list of the most significant contributions toward understanding the mathematical infinite. In the words of the mathematician David Hilbert, “No one shall expel us from the paradise that Cantor has created for us.”",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 97,
+    "zh": "下面要介绍格奥尔格·康托尔的一个精妙构造。它能极大地拓宽我们的直觉，让我们重新认识实数轴上的子集。第 1 章讨论不可数集时，我们已经遇见过康托尔的名字。在帮助人们理解数学中的无穷这一点上，最重要的成就屈指可数，康托尔关于【1】不可数的证明也名列其中。用数学家戴维·希尔伯特的话说，“谁也不能把我们从康托尔为我们创造的乐园里赶出去。”"
+  },
+  {
+    "uid": "3-0003",
+    "kind": "p",
+    "en": "Let 【1】 be the closed interval 【2】, and define 【3】 to be the set that results when the open middle third is removed; that is, 【4】 Now, construct 【5】 in a similar way by removing the open middle third of each of the two components of 【14】. 【6】 If we continue this process inductively, then for each 【7】 we get a set 【8】 consisting of 【9】 closed intervals each having length 【10】. Finally, we define the Cantor set 【11】 (Fig. 【12】) to be the intersection 【13】",
+    "math": [
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>0</sub>"
+      ],
+      [
+        "[0, 1]"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{C_{1} = C_{0}\\setminus \\left (\\frac{1} {3}, \\frac{2} {3}\\right ) = \\left [0, \\frac{1} {3}\\right ] \\cup \\left [\\frac{2} {3},1\\right ].}",
+          "id": "c3-Equa",
+          "num": ""
+        }
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{C_{2} = \\left (\\left [0, \\frac{1} {9}\\right ] \\cup \\left [\\frac{2} {9}, \\frac{1} {3}\\right ]\\right ) \\cup \\left (\\left [\\frac{2} {3}, \\frac{7} {9}\\right ] \\cup \\left [\\frac{8} {9},1\\right ]\\right ).}",
+          "id": "c3-Equb",
+          "num": ""
+        }
+      ],
+      [
+        "<i>n</i>",
+        " = 0, 1, 2, …"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "2",
+        "<sup><i>n</i></sup>"
+      ],
+      [
+        "1∕3",
+        "<sup><i>n</i></sup>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<a href=\"#c3-Fig1\">3.1</a>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{C =\\bigcap _{ n=0}^{\\infty }C_{ n}.}",
+          "id": "c3-Equc",
+          "num": ""
+        }
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>1</sub>"
+      ]
+    ],
+    "page": 97,
+    "zh": "令【1】为闭区间【2】。从中去掉正中间三分之一的开区间，所得集合记为【3】，即【4】再用同样的方法构造【5】。从【14】的两个分支中分别去掉居中的三分之一开区间，得到【6】如此递推下去，对每个【7】都得到一个集合【8】，它由【9】个长度均为【10】的闭区间组成。最后，我们定义康托尔集【11】（图【12】）为交集【13】"
+  },
+  {
+    "uid": "3-0004",
+    "kind": "figure",
+    "en": "Figure 3.1 Defining the Cantor set; 【$$C =\\bigcap _{ n=0}^{\\infty }C_{n}.$$】",
+    "key": "3_Fig1",
+    "id": "c3-Fig1",
+    "page": 98,
+    "figure": {
+      "page": 98,
+      "box": [
+        35,
+        55,
+        405,
+        188
+      ],
+      "src": "assets/figures/fig-3-1.png",
+      "html": "图 3.1　康托尔集的定义，<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>C</mi><mo>=</mo><msubsup><mo>⋂</mo><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><mi>∞</mi></msubsup><msub><mi>C</mi><mi>n</mi></msub></math>。",
+      "epub": "3_Fig1",
+      "width": 308.0
+    }
+  },
+  {
+    "uid": "3-0005",
+    "kind": "p",
+    "en": "It may be useful to understand 【1】 as the remainder of the interval 【2】 after the iterative process of removing open middle thirds is taken to infinity: 【3】",
+    "math": [
+      [
+        "<i>C</i>"
+      ],
+      [
+        "[0, 1]"
+      ],
+      [
+        {
+          "display": "\\displaystyle{C = [0,1]\\setminus \\left [\\left (\\frac{1} {3}, \\frac{2} {3}\\right ) \\cup \\left (\\frac{1} {9}, \\frac{2} {9}\\right ) \\cup \\left (\\frac{7} {9}, \\frac{8} {9}\\right ) \\cup \\cdots \\,\\right ].}",
+          "id": "c3-Equd",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 98,
+    "zh": "不妨把【1】看成从区间【2】中反复去掉“中间三分之一”后剩下的部分，即【3】"
+  },
+  {
+    "uid": "3-0006",
+    "kind": "p",
+    "en": "There is some initial doubt whether anything remains at all, but notice that because we are always removing open middle thirds, then for every 【1】, 【11】 and hence 【2】. The same argument shows 【3】. In fact, if 【4】 is the endpoint of some closed interval of some particular set 【5】, then it is also an endpoint of one of the intervals of 【6】. Because, at each stage, endpoints are never removed, it follows that 【7】 for all 【8】. Thus, 【9】 at least contains the endpoints of all of the intervals that make up each of the sets 【10】.",
+    "math": [
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        "0 ∈ ",
+        "<i>C</i>"
+      ],
+      [
+        "1 ∈ ",
+        "<i>C</i>"
+      ],
+      [
+        "<i>y</i>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i>+1</sub>"
+      ],
+      [
+        "<i>y</i>",
+        " ∈ ",
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>n</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "0 ∈ ",
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ]
+    ],
+    "page": 98,
+    "zh": "乍看之下，人们难免怀疑，最后还会剩下什么吗？不过请注意，我们每次去掉的都是中间三分之一的开区间。因此，对每个 【1】 都有 【11】，从而 【2】。同理可知 【3】。事实上，如果 【4】 是某个集合 【5】 中某个闭区间的端点，那么它也是 【6】 中某个区间的端点。由于每一步都保留所有端点，因而对一切 【8】 都有 【7】。由此可见，【9】 至少包含组成各个 【10】 的所有区间的端点。"
+  },
+  {
+    "uid": "3-0007",
+    "kind": "p",
+    "en": "Is there anything else? Is 【1】 countable? Does 【2】 contain any intervals? Any irrational numbers? These are difficult questions at the moment. All of the endpoints mentioned earlier are rational numbers (they have the form 【3】), which means that if it is true that 【4】 consists of only these endpoints, then 【5】 would be a subset of 【6】 and hence countable. We shall see about this. There is some strong evidence that not much is left in 【7】 if we consider the total length of the intervals removed. To form 【8】, an open interval of length 【9】 was taken out. In the second step, we removed two intervals of length 【10】, and to construct 【11】 we removed 【12】 middle thirds of length 【13】. There is some logic, then, to defining the “length” of 【14】 to be 【15】 minus the total 【16】 The Cantor set has zero length.",
+    "math": [
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>m</i>",
+        "∕3",
+        "<sup><i>n</i></sup>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "1∕3"
+      ],
+      [
+        "1∕9"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "2",
+        "<sup><i>n</i>−1</sup>"
+      ],
+      [
+        "1∕3",
+        "<sup><i>n</i></sup>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "1"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\frac{1} {3} + 2\\left (\\frac{1} {9}\\right ) + 4\\left ( \\frac{1} {27}\\right ) + \\cdots + 2^{n-1}\\left ( \\frac{1} {3^{n}}\\right ) + \\cdots = \\frac{\\frac{1} {3}} {1 -\\frac{2} {3}} = 1.}",
+          "id": "c3-Eque",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 98,
+    "zh": "除了端点，还有别的点吗？【1】可数吗？【2】包含区间吗？有没有无理数？眼下这些问题都不易解答。刚才提到的端点全是有理数（形如【3】），所以如果【4】真的只有这些端点，那么【5】就是【6】的子集，因而可数。且看事实如何。把去掉的区间长度全加起来，似乎就有了很强的证据，表明【7】里所剩无几。构造【8】时，我们去掉了一个长为【9】的开区间。第二步去掉了两个长为【10】的区间。构造【11】时，则去掉了【12】个长为【13】的中间三分之一开区间。因此，把【14】的“长度”定义为【15】减去所有被去掉的区间的总长度，颇有道理。这个总长度是【16】所以康托尔集的长度为零。"
+  },
+  {
+    "uid": "3-0008",
+    "kind": "p",
+    "en": "To this point, the information we have collected suggests a mental picture of 【1】 as a relatively small, thin set. For these reasons, the set 【2】 is often referred to as Cantor “dust.” But there are some strong counterarguments that imply a very different picture. First, 【3】 is actually uncountable, with cardinality equal to the cardinality of 【4】. One slightly intuitive but convincing way to see this is to create a 【5】 correspondence between 【6】 and sequences of the form 【7】, where 【8】 or 【9】. For each 【10】, set 【11】 if 【12】 falls in the left-hand component of 【13】 and set 【14】 if 【15】 falls in the right-hand component. Having established where in 【16】 the point 【17】 is located, there are now two possible components of 【18】 that might contain 【19】. This time, we set 【20】 or 【21】 depending on whether 【22】 falls in the left or right half of these two components of 【23】. Continuing in this way, we come to see that every element 【24】 yields a sequence 【25】 of zeros and ones that acts as a set of directions for how to locate 【26】 within 【27】. Likewise, every such sequence corresponds to a point in the Cantor set. Because the set of sequences of zeros and ones is uncountable (Exercise 【28】), we must conclude that 【29】 is uncountable as well.",
+    "math": [
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "1–1"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")",
+        "<sub><i>n</i>=1</sub>",
+        " ",
+        "<sup>∞</sup>"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " = 0"
+      ],
+      [
+        "1"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>C</i>"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub>1</sub>",
+        " = 0"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub>1</sub>",
+        " = 1"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub>2</sub>",
+        " = 0"
+      ],
+      [
+        "1"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>C</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        " ",
+        "<sub>1</sub>",
+        ", ",
+        "<i>a</i>",
+        " ",
+        "<sub>2</sub>",
+        ", ",
+        "<i>a</i>",
+        " ",
+        "<sub>3</sub>",
+        ", …)"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<a href=\"#c1-FPar77\">1.6.4</a>"
+      ],
+      [
+        "<i>C</i>"
+      ]
+    ],
+    "page": 98,
+    "zh": "到目前为止，我们得到的印象是，【1】是一个相当小、相当“薄”的集合。因此，【2】常被称为康托尔“尘埃”。可是，另一些有力的论据却描绘出一幅截然不同的图景。首先，【3】其实不可数，它的基数与【4】相同。下面的论证虽略带直观色彩，却颇有说服力。我们在【6】与形如【7】的数列之间建立【5】对应，其中【8】或【9】。对每个【10】，若【12】落在【13】左边的分支中，就令【11】，若【15】落在右边的分支中，就令【14】。确定了【17】在【16】中的位置后，【18】中就只有两个分支可能包含【19】。这一次，根据【22】落在【23】这两个分支中靠左还是靠右的那一个，分别取【20】或【21】。如此继续下去，每个元素【24】都给出一个由零和一组成的数列【25】。这个数列就像一串路标，指明怎样在【27】中找到【26】。反过来，每个这样的数列也都对应于康托尔集中的一点。由于全体零一数列组成的集合不可数（习题【28】），可知【29】也不可数。"
+  },
+  {
+    "uid": "3-0009",
+    "kind": "p",
+    "en": "What does this imply? In the first place, because the endpoints of the approximating sets 【1】 form a countable set, we are forced to accept the fact that not only are there other points in 【2】 but there are uncountably many of them. From the point of view of cardinality, 【3】 is quite large—as large as 【4】, in fact. This should be contrasted with the fact that from the point of view of length, 【5】 measures the same size as a single point. We conclude this discussion with a demonstration that from the point of view of dimension, 【6】 strangely falls somewhere in between.",
+    "math": [
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>"
+      ]
+    ],
+    "page": 99,
+    "zh": "这意味着什么？首先，逐步逼近的各集合【1】的端点合起来只有可数多个，因而【2】里除了端点必然还有别的点，而且这样的点有不可数多个。论基数，【3】很大，事实上与【4】一样大。论长度，【5】却和一个点一样大。结束这段讨论之前，我们再来看看一个奇特的现象。若论维数，【6】竟然介于两者之间。"
+  },
+  {
+    "uid": "3-0010",
+    "kind": "p",
+    "en": "There is a sensible agreement that a point has dimension zero, a line segment has dimension one, a square has dimension two, and a cube has dimension three. Without attempting a formal definition of dimension (of which there are several), we can nevertheless get a sense of how one might be defined by observing how the dimension affects the result of magnifying each particular set by a factor of 【1】 (Fig. 【2】). (The reason for the choice of 【3】 will become clear when we turn our attention back to the Cantor set). A single point undergoes no change at all, whereas a line segment triples in length. For the square, magnifying each length by a factor of 【4】 results in a larger square that contains 【5】 copies of the original square. Finally, the magnified cube yields a cube that contains 【6】 copies of the original cube within its volume. Notice that, in each case, to compute the “size” of the new set, the dimension appears as the exponent of the magnification factor.",
+    "math": [
+      [
+        "3"
+      ],
+      [
+        "<a href=\"#c3-Fig2\">3.2</a>"
+      ],
+      [
+        "3"
+      ],
+      [
+        "3"
+      ],
+      [
+        "9"
+      ],
+      [
+        "27"
+      ]
+    ],
+    "page": 99,
+    "zh": "大家都同意，点的维数是零，线段是一维的，正方形是二维的，立方体是三维的。维数有好几种正式定义，这里暂不细究。不过，我们可以把这些集合各放大到原来的【1】倍，看看维数怎样影响放大的结果，从而揣摩该怎样给维数下定义（图【2】）。（等我们回过头来考察康托尔集，就会明白为什么选取【3】这个数。）一个点放大后毫无变化，线段的长度则变为原来的三倍。把正方形的边长放大到原来的【4】倍，所得的大正方形恰能容纳【5】个原来的正方形。最后，放大后的立方体恰能容纳【6】个原来的立方体。请注意，每次计算新集合的“大小”时，放大倍数的指数恰好就是集合的维数。"
+  },
+  {
+    "uid": "3-0011",
+    "kind": "figure",
+    "en": "Figure 3.2 Magnifying sets by a factor of 3.",
+    "key": "3_Fig2",
+    "id": "c3-Fig2",
+    "page": 99,
+    "figure": {
+      "page": 99,
+      "box": [
+        35,
+        55,
+        405,
+        217
+      ],
+      "src": "assets/figures/fig-3-2.png",
+      "html": "图 3.2　将集合放大到原来的 3 倍。",
+      "epub": "3_Fig2",
+      "width": 340.0
+    }
+  },
+  {
+    "uid": "3-0012",
+    "kind": "p",
+    "en": "Now, apply this transformation to the Cantor set. The set 【1】 becomes the interval 【2】. Deleting the middle third leaves 【3】, which is where we started in the original construction except that we now stand to produce an additional copy of 【4】 in the interval 【5】. Magnifying the Cantor set by a factor of 【6】 yields two copies of the original set. Thus, if 【7】 is the dimension of 【8】, then 【9】 should satisfy 【10】, or 【11】 (Fig. 【12】).",
+    "math": [
+      [
+        "<i>C</i>",
+        " ",
+        "<sub>0</sub>",
+        " = [0, 1]"
+      ],
+      [
+        "[0, 3]"
+      ],
+      [
+        "[0, 1] ∪ [2, 3]"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "[2, 3]"
+      ],
+      [
+        "3"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "2 = 3",
+        "<sup><i>x</i></sup>"
+      ],
+      [
+        {
+          "tex": "x =\\log 2/\\log 3 \\approx 0.631"
+        }
+      ],
+      [
+        "<a href=\"#c3-Fig3\">3.3</a>"
+      ]
+    ],
+    "page": 100,
+    "zh": "现在把这种变换用于康托尔集。集合【1】变成了区间【2】。删去中间三分之一，就剩下【3】。这就回到了原来构造的起点，只是现在还会在区间【5】里多得到一份【4】。原来，把康托尔集放大到原来的【6】倍，恰好得到原集合的两份副本。因此，若【7】是【8】的维数，【9】就应满足【10】，即【11】（图【12】）。"
+  },
+  {
+    "uid": "3-0013",
+    "kind": "figure",
+    "en": "Figure 3.3 Dimension of C; 【$$2 = 3^{x} \\Rightarrow x =\\log 2/\\log 3.$$】",
+    "key": "3_Fig3",
+    "id": "c3-Fig3",
+    "page": 100,
+    "figure": {
+      "page": 100,
+      "box": [
+        35,
+        55,
+        405,
+        202
+      ],
+      "src": "assets/figures/fig-3-3.png",
+      "html": "图 3.3　康托尔集 <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>C</mi></math> 的维数。由 <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn><mo>=</mo><msup><mn>3</mn><mi>x</mi></msup></math> 得 <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi><mo>=</mo><mi>log</mi><mn>2</mn><mo>/</mo><mi>log</mi><mn>3</mn></math>。表中依次列出点、线段、正方形、立方体和康托尔集的维数，以及放大到 3 倍后所含的原集合副本数。",
+      "epub": "3_Fig3",
+      "width": 178.17
+    }
+  },
+  {
+    "uid": "3-0014",
+    "kind": "p",
+    "en": "The notion of a noninteger or fractional dimension is the impetus behind the term “fractal,” coined in 1975 by Benoit Mandlebrot to describe a class of sets whose intricate structures have much in common with the Cantor set. Cantor’s construction, however, is over a hundred years old and for us represents an invaluable testing ground for the upcoming theorems and conjectures about the often elusive nature of subsets of the real line.",
+    "math": [],
+    "page": 100,
+    "zh": "“分形”（fractal）一词的灵感就来自非整数维数（或称分数维数）这个概念。1975 年，伯努瓦·曼德勃罗创造了这个词，用来描述一类结构复杂、与康托尔集有许多共同之处的集合。康托尔的构造却已有一百多年的历史。实数轴上的子集往往有着难以捉摸的性质。对于接下来要讨论的有关这些性质的定理和猜想，康托尔的构造是一块极为宝贵的试金石。"
+  },
+  {
+    "uid": "3-0015",
+    "kind": "h2",
+    "en": "3.2 Open and Closed Sets",
+    "id": "s3.2",
+    "source_id": "Sec2",
+    "page": 100,
+    "zh": "开集与闭集"
+  },
+  {
+    "uid": "3-0016",
+    "kind": "p",
+    "en": "Given 【1】 and 【2】, recall that the 【3】 -neighborhood of 【4】 is the set 【5】 In other words, 【6】 is the open interval 【7】, centered at 【8】 with radius 【9】.",
+    "math": [
+      [
+        {
+          "tex": "a \\in \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\epsilon > 0"
+        }
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{V _{\\epsilon }(a) =\\{ x \\in \\mathbf{R}: \\vert x - a\\vert <\\epsilon \\}.}",
+          "id": "c3-Equf",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(a)"
+        }
+      ],
+      [
+        {
+          "tex": "(a-\\epsilon,a+\\epsilon )"
+        }
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ]
+    ],
+    "page": 100,
+    "zh": "回忆一下，给定【1】和【2】，【4】的【3】邻域就是集合【5】换句话说，【6】是以【8】为中心、以【9】为半径的开区间【7】。"
+  },
+  {
+    "uid": "3-0017",
+    "kind": "head",
+    "en": "Definition 3.2.1.",
+    "id": "c3-FPar1",
+    "page": 100,
+    "zh": "定义 3.2.1"
+  },
+  {
+    "uid": "3-0018",
+    "kind": "p",
+    "en": "A set 【1】 is open if for all points 【2】 there exists an 【3】-neighborhood 【4】.",
+    "math": [
+      [
+        {
+          "tex": "O \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>a</i>",
+        " ∈ ",
+        "<i>O</i>"
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(a) \\subseteq O"
+        }
+      ]
+    ],
+    "page": 100,
+    "zh": "若对每个点【2】都存在一个【3】邻域满足【4】，就称集合【1】为开集。"
+  },
+  {
+    "uid": "3-0019",
+    "kind": "head",
+    "en": "Example 3.2.2.",
+    "id": "c3-FPar2",
+    "page": 100,
+    "zh": "例 3.2.2"
+  },
+  {
+    "uid": "3-0020",
+    "kind": "p",
+    "en": "Perhaps the simplest example of an open set is 【1】 itself. Given an arbitrary element 【2】, we are free to pick any 【3】-neighborhood we like and it will always be true that 【4】. It is also the case that the logical structure of Definition 【5】 requires us to classify the empty set 【6】 as an open subset of the real line.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "a \\in \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(a) \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar1\">3.2.1</a>"
+      ],
+      [
+        "∅"
+      ]
+    ],
+    "label": "(i)",
+    "page": 100,
+    "zh": "最简单的开集例子或许就是【1】本身。任取元素【2】，不论选取怎样的【3】邻域，总有【4】。此外，按照定义【5】的逻辑结构，我们还必须把空集【6】也看成实数轴上的开集。"
+  },
+  {
+    "uid": "3-0021",
+    "kind": "p",
+    "en": "For a more useful collection of examples, consider the open interval 【1】 To see that 【2】 is open in the sense just defined, let 【3】 be arbitrary. If we take 【4】, then it follows that 【5】. It is important to see where this argument breaks down if the interval includes either one of its endpoints.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{(c,d) =\\{ x \\in \\mathbf{R}: c < x < d\\}.}",
+          "id": "c3-Equg",
+          "num": ""
+        }
+      ],
+      [
+        "(",
+        "<i>c</i>",
+        ", ",
+        "<i>d</i>",
+        ")"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ (",
+        "<i>c</i>",
+        ", ",
+        "<i>d</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "\\epsilon =\\min \\{ x - c,d - x\\}"
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(x) \\subseteq (c,d)"
+        }
+      ]
+    ],
+    "label": "(ii)",
+    "page": 100,
+    "zh": "再来看一类更有用的例子，即开区间【1】为验证【2】是刚才定义的开集，任取【3】。令【4】，便有【5】。请仔细看清，如果区间包含了它的任一端点，这个论证会在哪一步失效。"
+  },
+  {
+    "uid": "3-0022",
+    "kind": "p",
+    "en": "The union of open intervals is another example of an open set. This observation leads to the next result.",
+    "math": [],
+    "page": 101,
+    "zh": "开区间的并又给出了开集的例子。这个观察引出了下一个结论。"
+  },
+  {
+    "uid": "3-0023",
+    "kind": "head",
+    "en": "Theorem 3.2.3.",
+    "id": "c3-FPar3",
+    "page": 101,
+    "zh": "定理 3.2.3"
+  },
+  {
+    "uid": "3-0024",
+    "kind": "p",
+    "en": "The union of an arbitrary collection of open sets is open.",
+    "math": [],
+    "label": "(i)",
+    "page": 101,
+    "zh": "任意一族开集的并是开集。"
+  },
+  {
+    "uid": "3-0025",
+    "kind": "p",
+    "en": "The intersection of a finite collection of open sets is open.",
+    "math": [],
+    "label": "(ii)",
+    "page": 101,
+    "zh": "有限多个开集的交是开集。"
+  },
+  {
+    "uid": "3-0026",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-25",
+    "page": 101,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0027",
+    "kind": "p",
+    "en": "To prove 【1】, we let 【2】 be a collection of open sets and let 【3】. Let 【4】 be an arbitrary element of 【5】. In order to show that 【6】 is open, Definition 【7】 insists that we produce an 【8】-neighborhood of 【9】 completely contained in 【10】. But 【11】 implies that 【12】 is an element of at least one particular 【13】. Because we are assuming 【14】 is open, we can use Definition 【15】 to assert that there exists 【16】. The fact that 【17】 allows us to conclude that 【18】. This completes the proof of 【19】.",
+    "math": [
+      [
+        "(i)"
+      ],
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub><i>λ</i></sub>",
+        ": ",
+        "<i>λ</i>",
+        " ∈ ",
+        "<i>Λ</i>",
+        "}"
+      ],
+      [
+        {
+          "tex": "O =\\bigcup _{\\lambda \\in \\varLambda }O_{\\lambda }"
+        }
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>O</i>"
+      ],
+      [
+        "<i>O</i>"
+      ],
+      [
+        "<a href=\"#c3-FPar1\">3.2.1</a>"
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>O</i>"
+      ],
+      [
+        "<i>a</i>",
+        " ∈ ",
+        "<i>O</i>"
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sub><i>λ</i>′</sub>"
+      ],
+      [
+        {
+          "tex": "O_{\\lambda ^{{\\prime}}}"
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar1\">3.2.1</a>"
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(a) \\subseteq O_{\\lambda ^{{\\prime}}}"
+        }
+      ],
+      [
+        {
+          "tex": "O_{\\lambda ^{{\\prime}}} \\subseteq O"
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(a) \\subseteq O"
+        }
+      ],
+      [
+        "(i)"
+      ]
+    ],
+    "page": 101,
+    "zh": "为证【1】，设【2】为一族开集，令【3】。任取【5】中的元素【4】。要证明【6】是开集，按照定义【7】，须找出【9】的一个【8】邻域，使它完全包含在【10】中。由【11】可知，【12】至少属于其中一个开集【13】。由于【14】是开集，按定义【15】，存在邻域满足【16】。又因为【17】，所以【18】。这就证明了【19】。"
+  },
+  {
+    "uid": "3-0028",
+    "kind": "p",
+    "en": "For (ii), let 【1】 be a finite collection of open sets. Now, if 【2】, then 【3】 is an element of each of the open sets. By the definition of an open set, we know that, for each 【4】, there exists 【5】. We are in search of a single 【6】-neighborhood of 【7】 that is contained in every 【8】, so the trick is to take the smallest one. Letting 【9】, it follows that 【10】 for all 【11】, and hence 【12】, as desired.",
+    "math": [
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub>1</sub>",
+        ", ",
+        "<i>O</i>",
+        " ",
+        "<sub>2</sub>",
+        ", …, ",
+        "<i>O</i>",
+        " ",
+        "<sub><i>N</i></sub>",
+        "}"
+      ],
+      [
+        {
+          "tex": "a \\in \\bigcap _{k=1}^{N}O_{k}"
+        }
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "1 ≤ ",
+        "<i>k</i>",
+        " ≤ ",
+        "<i>N</i>"
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon _{k}}(a) \\subseteq O_{k}"
+        }
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sub><i>k</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\epsilon =\\min \\{\\epsilon _{1},\\epsilon _{2},\\ldots,\\epsilon _{N}\\}"
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(a) \\subseteq V _{\\epsilon _{k}}(a)"
+        }
+      ],
+      [
+        "<i>k</i>"
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(a) \\subseteq \\bigcap _{k=1}^{N}O_{k}"
+        }
+      ]
+    ],
+    "page": 101,
+    "zh": "为证 (ii)，设【1】为有限多个开集组成的集族。若【2】，则【3】属于其中每一个开集。由开集的定义，对每个【4】，都存在邻域满足【5】。我们要找的是【7】的一个【6】邻域，使它同时包含在每一个【8】中，所以诀窍就在于选取其中最小的那个邻域。令【9】，则对所有【11】都有【10】，所以【12】，正如所要证明的。"
+  },
+  {
+    "uid": "3-0029",
+    "kind": "h3",
+    "en": "Closed Sets",
+    "id": "c3-Sec3",
+    "page": 101,
+    "zh": "闭集"
+  },
+  {
+    "uid": "3-0030",
+    "kind": "head",
+    "en": "Definition 3.2.4.",
+    "id": "c3-FPar4",
+    "page": 101,
+    "zh": "定义 3.2.4"
+  },
+  {
+    "uid": "3-0031",
+    "kind": "p",
+    "en": "A point 【1】 is a limit point of a set 【2】 if every 【3】-neighborhood 【4】 of 【5】 intersects the set 【6】 at some point other than 【7】.",
+    "math": [
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(x)"
+        }
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>x</i>"
+      ]
+    ],
+    "page": 101,
+    "zh": "称点【1】为集合【2】的极限点，是指【5】的每个【3】邻域【4】都与集合【6】有异于【7】的公共点。"
+  },
+  {
+    "uid": "3-0032",
+    "kind": "p",
+    "en": "Limit points are also often referred to as “cluster points” or “accumulation points,” but the phrase “【1】 is a limit point of 【2】” has the advantage of explicitly reminding us that 【3】 is quite literally the limit of a sequence in 【4】.",
+    "math": [
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "page": 101,
+    "zh": "极限点也常称为“聚点”（cluster point 或 accumulation point）。不过，“【1】是【2】的极限点”这种说法有一个好处，它明白地提醒我们，【3】确实是【4】中某个数列的极限。"
+  },
+  {
+    "uid": "3-0033",
+    "kind": "head",
+    "en": "Theorem 3.2.5.",
+    "id": "c3-FPar5",
+    "page": 101,
+    "zh": "定理 3.2.5"
+  },
+  {
+    "uid": "3-0034",
+    "kind": "p",
+    "en": "A point 【1】 is a limit point of a set A if and only if 【2】 for some sequence 【3】 contained in A satisfying 【4】 for all 【5】.",
+    "math": [
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>x</i>",
+        " = lim ",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        {
+          "tex": "(a_n)"
+        }
+      ],
+      [
+        {
+          "tex": "a_n\\ne x"
+        }
+      ],
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ]
+    ],
+    "page": 101,
+    "zh": "点【1】是集合 A 的极限点，当且仅当 A 中存在数列【3】，使得【2】，且对所有【5】都有 【4】。"
+  },
+  {
+    "uid": "3-0035",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-34",
+    "page": 101,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0036",
+    "kind": "p",
+    "en": "( ⇒ ) Assume 【1】 is a limit point of 【2】. In order to produce a sequence 【3】 converging to 【4】, we are going to consider the particular 【5】-neighborhoods obtained using 【6】. By Definition 【7】, every neighborhood of 【8】 intersects 【9】 in some point other than 【10】. This means that, for each 【11】, we are justified in picking a point 【12】 with the stipulation that 【13】. It should not be too difficult to see why 【14】. Given an arbitrary 【15】, choose 【16】 such that 【17】. It follows that 【18】 for all 【19】.",
+    "math": [
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ],
+      [
+        {
+          "tex": "\\epsilon = 1/n"
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar4\">3.2.4</a>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{a_{n} \\in V _{1/n}(x) \\cap A}",
+          "id": "c3-Equh",
+          "num": ""
+        }
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ≠ ",
+        "<i>x</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ") → ",
+        "<i>x</i>"
+      ],
+      [
+        {
+          "tex": "\\epsilon > 0"
+        }
+      ],
+      [
+        "<i>N</i>"
+      ],
+      [
+        {
+          "tex": "1/N <\\epsilon"
+        }
+      ],
+      [
+        {
+          "tex": "\\vert a_{n} - x\\vert <\\epsilon"
+        }
+      ],
+      [
+        "<i>n</i>",
+        " ≥ ",
+        "<i>N</i>"
+      ]
+    ],
+    "page": 101,
+    "zh": "（⇒）设【1】是【2】的极限点。为了构造收敛于【4】的数列【3】，考虑取【6】时得到的那些特殊的【5】邻域。由定义【7】，【8】的每个邻域都与【9】有异于【10】的公共点。因此，对每个【11】，我们都可以选取一点【12】并要求【13】。不难看出【14】。事实上，任给【15】，选取【16】使得【17】，则对所有【19】都有【18】。"
+  },
+  {
+    "uid": "3-0037",
+    "kind": "p",
+    "en": "( ⇐ ) For the reverse implication we assume 【1】 where 【2】 but 【3】, and let 【4】 be an arbitrary 【5】-neighborhood. The definition of convergence assures us that there exists a term 【6】 in the sequence satisfying 【7】, and the proof is complete.",
+    "math": [
+      [
+        "lim ",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " = ",
+        "<i>x</i>"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ≠ ",
+        "<i>x</i>"
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(x)"
+        }
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub><i>N</i></sub>"
+      ],
+      [
+        {
+          "tex": "a_{N} \\in V _{\\epsilon }(x)"
+        }
+      ]
+    ],
+    "page": 102,
+    "zh": "（⇐）反过来，设【1】，其中【2】，且【3】。任取【5】邻域【4】。由收敛的定义，数列中必有一项【6】满足【7】。这就完成了证明。"
+  },
+  {
+    "uid": "3-0038",
+    "kind": "p",
+    "en": "The restriction that 【1】 in Theorem 【2】 deserves a comment. Given a point 【3】, it is always the case that 【4】 is the limit of a sequence in 【5】 if we are allowed to consider the constant sequence 【6】. There will be occasions where we will want to avoid this somewhat uninteresting situation, so it is important to have a vocabulary that can distinguish limit points of a set from isolated points.",
+    "math": [
+      [
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ≠ ",
+        "<i>x</i>"
+      ],
+      [
+        "<a href=\"#c3-FPar5\">3.2.5</a>"
+      ],
+      [
+        "<i>a</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "(a,a,a,\\ldots )"
+        }
+      ]
+    ],
+    "page": 102,
+    "zh": "定理【2】中【1】这一限制值得说明一下。给定一点【3】，如果容许考虑常数列【6】，那么【4】总是【5】中某个数列的极限。有时我们想排除这种平凡的情形，因而需要有适当的术语来区分集合的极限点和孤立点。"
+  },
+  {
+    "uid": "3-0039",
+    "kind": "head",
+    "en": "Definition 3.2.6.",
+    "id": "c3-FPar6",
+    "page": 102,
+    "zh": "定义 3.2.6"
+  },
+  {
+    "uid": "3-0040",
+    "kind": "p",
+    "en": "A point 【1】 is an isolated point of A if it is not a limit point of 【2】.",
+    "math": [
+      [
+        "<i>a</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "page": 102,
+    "zh": "若点【1】不是【2】的极限点，就称它为 A 的孤立点。"
+  },
+  {
+    "uid": "3-0041",
+    "kind": "p",
+    "en": "As a word of caution, we need to be a little careful about how we understand the relationship between these concepts. Whereas an isolated point is always an element of the relevant set 【1】, it is quite possible for a limit point of 【2】 not to belong to 【3】. As an example, consider the endpoint of an open interval. This situation is the subject of the next important definition.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "page": 102,
+    "zh": "这里要特别注意这几个概念之间的关系。孤立点一定属于所讨论的集合【1】，但【2】的极限点未必属于【3】。想一想开区间的端点就明白了。下一个重要定义所关心的正是这个问题。"
+  },
+  {
+    "uid": "3-0042",
+    "kind": "head",
+    "en": "Definition 3.2.7.",
+    "id": "c3-FPar7",
+    "page": 102,
+    "zh": "定义 3.2.7"
+  },
+  {
+    "uid": "3-0043",
+    "kind": "p",
+    "en": "A set 【1】 is closed if it contains its limit points.",
+    "math": [
+      [
+        {
+          "tex": "F \\subseteq \\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 102,
+    "zh": "若集合【1】包含它的所有极限点，就称它为闭集。"
+  },
+  {
+    "uid": "3-0044",
+    "kind": "p",
+    "en": "The adjective “closed” appears in several other mathematical contexts and is usually employed to mean that an operation on the elements of a given set does not take us out of the set. In linear algebra, for example, a vector space is a set that is “closed” under addition and scalar multiplication. In analysis, the operation we are concerned with is the limiting operation. Topologically speaking, a closed set is one where convergent sequences within the set have limits that are also in the set.",
+    "math": [],
+    "page": 102,
+    "zh": "数学的其他分支里也有“闭”这个形容词，通常表示对某个集合中的元素施行某种运算后，结果仍在该集合中。比如在线性代数里，向量空间是对加法和数乘“封闭”的集合。在分析学中，我们关心的运算是取极限。从拓扑的角度看，闭集就是这样一种集合，其中每个收敛数列的极限仍在集合中。"
+  },
+  {
+    "uid": "3-0045",
+    "kind": "head",
+    "en": "Theorem 3.2.8.",
+    "id": "c3-FPar8",
+    "page": 102,
+    "zh": "定理 3.2.8"
+  },
+  {
+    "uid": "3-0046",
+    "kind": "p",
+    "en": "A set 【1】 is closed if and only if every Cauchy sequence contained in 【2】 has a limit that is also an element of 【3】.",
+    "math": [
+      [
+        {
+          "tex": "F \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>F</i>"
+      ],
+      [
+        "<i>F</i>"
+      ]
+    ],
+    "page": 102,
+    "zh": "集合【1】是闭集，当且仅当【2】中的每个柯西列都有极限，且极限也属于【3】。"
+  },
+  {
+    "uid": "3-0047",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-46",
+    "page": 102,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0048",
+    "kind": "p",
+    "en": "Exercise 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar19\">3.2.5</a>"
+      ]
+    ],
+    "page": 102,
+    "zh": "习题【1】。"
+  },
+  {
+    "uid": "3-0049",
+    "kind": "head",
+    "en": "Example 3.2.9.",
+    "id": "c3-FPar9",
+    "page": 102,
+    "zh": "例 3.2.9"
+  },
+  {
+    "uid": "3-0050",
+    "kind": "p",
+    "en": "Consider 【1】 Let’s show that each point of 【2】 is isolated. Given 【3】, choose【4】. Then, 【5】 It follows from Definition 【6】 that 【7】 is not a limit point and so is isolated. Although all of the points of 【8】 are isolated, the set does have one limit point, namely 【9】. This is because every neighborhood centered at zero, no matter how small, is going to contain points of 【10】. Because 【11】, 【13】 is not closed. The set 【12】 is an example of a closed set and is called the closure of A. (The closure of a set is discussed in a moment.)",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{A = \\left \\{ \\frac{1} {n}: n \\in \\mathbf{N}\\right \\}.}",
+          "id": "c3-Equi",
+          "num": ""
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "1∕",
+        "<i>n</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "\\epsilon = 1/n - 1/(n + 1)"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{V _{\\epsilon }(1/n) \\cap A = \\left \\{ \\frac{1} {n}\\right \\}.}",
+          "id": "c3-Equj",
+          "num": ""
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar4\">3.2.4</a>"
+      ],
+      [
+        "1∕",
+        "<i>n</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "0"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "0 ∉ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>F</i>",
+        " = ",
+        "<i>A</i>",
+        " ∪{ 0}"
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "label": "(i)",
+    "page": 102,
+    "zh": "考虑 【1】 我们来证明 【2】 中的每一点都是孤立点。给定 【3】，取 【4】。于是 【5】 根据定义 【6】，【7】 不是极限点，因而是孤立点。尽管 【8】 中所有的点都是孤立点，这个集合却有一个极限点，即 【9】。这是因为，以零为中心的每个邻域，无论多小，都包含 【10】 中的点。由于 【11】，【13】 不是闭集。集合 【12】 是闭集的一个例子，称为 A 的闭包。（稍后我们将讨论集合的闭包。）"
+  },
+  {
+    "uid": "3-0051",
+    "kind": "p",
+    "en": "Let’s prove that a closed interval 【1】 is a closed set using Definition 【2】. If 【3】 is a limit point of 【4】, then by Theorem 【5】 there exists 【6】 with 【7】. We need to prove that 【8】.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{[c,d] =\\{ x \\in \\mathbf{R}: c \\leq x \\leq d\\}}",
+          "id": "c3-Equk",
+          "num": ""
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar7\">3.2.7</a>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "[",
+        "<i>c</i>",
+        ", ",
+        "<i>d</i>",
+        "]"
+      ],
+      [
+        "<a href=\"#c3-FPar5\">3.2.5</a>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ") ⊆ [",
+        "<i>c</i>",
+        ", ",
+        "<i>d</i>",
+        "]"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ") → ",
+        "<i>x</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ [",
+        "<i>c</i>",
+        ", ",
+        "<i>d</i>",
+        "]"
+      ]
+    ],
+    "label": "(ii)",
+    "page": 103,
+    "zh": "我们用定义【2】来证明闭区间【1】是闭集。若【3】是【4】的极限点，由定理【5】，存在数列【6】，使得【7】。我们要证明的是【8】。"
+  },
+  {
+    "uid": "3-0052",
+    "kind": "p",
+    "en": "The key to this argument is contained in the Order Limit Theorem (Theorem 【1】), which summarizes the relationship between inequalities and the limiting process. Because 【2】, it follows from Theorem 【3】 (iii) that 【4】 as well. Thus, 【5】 is closed.",
+    "math": [
+      [
+        "<a href=\"#c2-FPar22\">2.3.4</a>"
+      ],
+      [
+        "<i>c</i>",
+        " ≤ ",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ≤ ",
+        "<i>d</i>"
+      ],
+      [
+        "<a href=\"#c2-FPar22\">2.3.4</a>"
+      ],
+      [
+        "<i>c</i>",
+        " ≤ ",
+        "<i>x</i>",
+        " ≤ ",
+        "<i>d</i>"
+      ],
+      [
+        "[",
+        "<i>c</i>",
+        ", ",
+        "<i>d</i>",
+        "]"
+      ]
+    ],
+    "page": 103,
+    "zh": "这一论证的关键在于极限的保序定理（定理【1】），该定理概括了不等式与取极限过程之间的关系。因为【2】，所以由定理【3】的第 (iii) 条可知，【4】也成立。于是【5】是闭集。"
+  },
+  {
+    "uid": "3-0053",
+    "kind": "p",
+    "en": "Consider the set 【1】 of rational numbers. An extremely important property of 【2】 is that its set of limit points is actually all of 【3】. To see why this is so, recall Theorem 【4】 from Chapter 【5】, which is referred to as the density property of 【6】 in 【7】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{Q} \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<a href=\"#c1-FPar43\">1.4.3</a>"
+      ],
+      [
+        "<a href=\"#ch1\">1</a>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "label": "(iii)",
+    "page": 103,
+    "zh": "考察有理数集【1】。【2】有一个极其重要的性质，它的极限点恰好构成整个【3】。要弄清其中的道理，可以回顾第【5】章的定理【4】，即【6】在【7】中的稠密性定理。"
+  },
+  {
+    "uid": "3-0054",
+    "kind": "p",
+    "en": "Let 【1】 be arbitrary, and consider any neighborhood 【2】. Theorem 【3】 allows us to conclude that there exists a rational number 【4】 that falls in this neighborhood. Thus, 【5】 is a limit point of 【6】.",
+    "math": [
+      [
+        {
+          "tex": "y \\in \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(y) = (y-\\epsilon,y+\\epsilon )"
+        }
+      ],
+      [
+        "<a href=\"#c1-FPar43\">1.4.3</a>"
+      ],
+      [
+        "<i>r</i>",
+        " ≠ ",
+        "<i>y</i>"
+      ],
+      [
+        "<i>y</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ]
+    ],
+    "page": 103,
+    "zh": "任取【1】，再任取它的一个邻域【2】。由定理【3】，这个邻域里一定有一个有理数【4】。因此，【5】是【6】的极限点。"
+  },
+  {
+    "uid": "3-0055",
+    "kind": "p",
+    "en": "The density property of 【1】 can now be reformulated in the following way.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ]
+    ],
+    "page": 103,
+    "zh": "现在可以把【1】的稠密性换一种说法。"
+  },
+  {
+    "uid": "3-0056",
+    "kind": "head",
+    "en": "Theorem 3.2.10 (Density of 【$$\\mathbf{Q}$$】 in 【$$\\mathbf{R}$$】 ).",
+    "id": "c3-FPar10",
+    "page": 103,
+    "zh": "定理 3.2.10（ℚ 在 ℝ 中的稠密性）"
+  },
+  {
+    "uid": "3-0057",
+    "kind": "p",
+    "en": "For every 【1】, there exists a sequence of rational numbers that converges to 【2】.",
+    "math": [
+      [
+        {
+          "tex": "y \\in \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>y</i>"
+      ]
+    ],
+    "page": 103,
+    "zh": "对任意【1】，都存在一个收敛于【2】的有理数列。"
+  },
+  {
+    "uid": "3-0058",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-57",
+    "page": 103,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0059",
+    "kind": "p",
+    "en": "Combine the preceding discussion with Theorem 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar5\">3.2.5</a>"
+      ]
+    ],
+    "page": 103,
+    "zh": "将前面的讨论与定理【1】结合起来。"
+  },
+  {
+    "uid": "3-0060",
+    "kind": "p",
+    "en": "The same argument can also be used to show that every real number is the limit of a sequence of irrational numbers. Although interesting, part of the allure of the rational numbers is that, in addition to being dense in 【1】, they are countable. As we will see, this tangible aspect of 【2】 makes it an extremely useful set, both for proving theorems and for producing interesting counterexamples.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ]
+    ],
+    "page": 103,
+    "zh": "同样的论证可以说明，每个实数也都是某个无理数列的极限。这固然有趣，有理数更吸引人的一点在于，它们既在【1】中稠密，又只有可数多个。我们将会看到，【2】兼有这两个特点，在证明定理和构造有趣的反例时都极为有用。"
+  },
+  {
+    "uid": "3-0061",
+    "kind": "h3",
+    "en": "Closure",
+    "id": "c3-Sec4",
+    "page": 103,
+    "zh": "闭包"
+  },
+  {
+    "uid": "3-0062",
+    "kind": "head",
+    "en": "Definition 3.2.11.",
+    "id": "c3-FPar11",
+    "page": 103,
+    "zh": "定义 3.2.11"
+  },
+  {
+    "uid": "3-0063",
+    "kind": "p",
+    "en": "Given a set 【1】, let 【2】 be the set of all limit points of 【3】. The closure of 【4】 is defined to be 【5】.",
+    "math": [
+      [
+        {
+          "tex": "A \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>L</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "\\overline{A} = A \\cup L"
+        }
+      ]
+    ],
+    "page": 103,
+    "zh": "给定集合【1】，设【2】为【3】的所有极限点组成的集合。把【4】的闭包定义为【5】。"
+  },
+  {
+    "uid": "3-0064",
+    "kind": "p",
+    "en": "In Example 【1】, we saw that if 【2】, then the closure of 【3】 is 【4】. Example 【5】 (iii) verifies that 【6】. If 【7】 is an open interval 【8】, then 【9】. If 【10】 is a closed interval, then 【11】. It is not for lack of imagination that in each of these examples 【12】 is always a closed set.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar9\">3.2.9</a>",
+        " (i)"
+      ],
+      [
+        {
+          "tex": "A =\\{ 1/n: n \\in \\mathbf{N}\\}"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "\\overline{A} = A \\cup \\{ 0\\}"
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar9\">3.2.9</a>"
+      ],
+      [
+        {
+          "tex": "\\overline{\\mathbf{Q}} = \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "\\overline{A} = [a,b]"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "\\overline{A} = A"
+        }
+      ],
+      [
+        {
+          "tex": "\\overline{A}"
+        }
+      ]
+    ],
+    "page": 103,
+    "zh": "在例【1】中我们看到，若【2】，则【3】的闭包为【4】。例【5】的第 (iii) 小题说明【6】。若【7】是开区间【8】，则【9】。若【10】是闭区间，则【11】。在这些例子里，【12】总是闭集，这可不是因为我们缺乏想象力。"
+  },
+  {
+    "uid": "3-0065",
+    "kind": "head",
+    "en": "Theorem 3.2.12.",
+    "id": "c3-FPar12",
+    "page": 104,
+    "zh": "定理 3.2.12"
+  },
+  {
+    "uid": "3-0066",
+    "kind": "p",
+    "en": "For any 【1】, the closure 【2】 is a closed set and is the smallest closed set containing A.",
+    "math": [
+      [
+        {
+          "tex": "A \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\overline{A}"
+        }
+      ]
+    ],
+    "page": 104,
+    "zh": "对任意【1】，其闭包【2】是闭集，并且是包含 A 的最小闭集。"
+  },
+  {
+    "uid": "3-0067",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-66",
+    "page": 104,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0068",
+    "kind": "p",
+    "en": "If 【1】 is the set of limit points of 【2】, then it is immediately clear that 【3】 contains the limit points of 【4】. There is still something more to prove, however, because taking the union of 【5】 with 【6】 could potentially produce some new limit points of 【7】. In Exercise 【8】, we outline the argument that this does not happen.",
+    "math": [
+      [
+        "<i>L</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "\\overline{A}"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>L</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "\\overline{A}"
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar21\">3.2.7</a>"
+      ]
+    ],
+    "page": 104,
+    "zh": "设【1】是【2】的所有极限点组成的集合。显然，【3】包含【4】的全部极限点。不过，证明还没有结束，因为把【5】并入【6】之后，【7】说不定会多出新的极限点。习题【8】给出了一条论证思路，说明这种情形不会发生。"
+  },
+  {
+    "uid": "3-0069",
+    "kind": "p",
+    "en": "Now, any closed set containing 【1】 must contain 【2】 as well. This shows that 【3】 is the smallest closed set containing 【4】.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>L</i>"
+      ],
+      [
+        {
+          "tex": "\\overline{A} = A \\cup L"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "page": 104,
+    "zh": "现在，任何包含【1】的闭集必然也包含【2】。这表明【3】是包含【4】的最小闭集。"
+  },
+  {
+    "uid": "3-0070",
+    "kind": "h3",
+    "en": "Complements",
+    "id": "c3-Sec5",
+    "page": 104,
+    "zh": "补集"
+  },
+  {
+    "uid": "3-0071",
+    "kind": "p",
+    "en": "The mathematical notions of open and closed are not antonyms the way they are in standard English. If a set is not open, that does not imply it must be closed. Many sets such as the half-open interval 【1】 are neither open nor closed. The sets 【2】 and 【3】 are both simultaneously open and closed although, thankfully, these are the only ones with this disorienting property (Exercise 【4】). There is, however, an important relationship between open and closed sets. Recall that the complement of a set 【5】 is defined to be the set 【6】",
+    "math": [
+      [
+        {
+          "tex": "(c,d] =\\{ x \\in \\mathbf{R}: c < x \\leq d\\}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "∅"
+      ],
+      [
+        "<a href=\"#c3-FPar27\">3.2.13</a>"
+      ],
+      [
+        {
+          "tex": "A \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{A^{c} =\\{ x \\in \\mathbf{R}: x\\notin A\\}.}",
+          "id": "c3-Equl",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 104,
+    "zh": "数学里的“开”和“闭”不像日常用语那样互为反义词。一个集合不是开集，并不意味着它一定是闭集。许多集合，例如半开区间【1】，既不开也不闭。【2】和【3】则既开又闭。好在只有这两个集合具有这种奇特的性质（习题【4】）。不过，开集和闭集之间确实有重要联系。回忆一下，集合【5】的补集定义为【6】"
+  },
+  {
+    "uid": "3-0072",
+    "kind": "head",
+    "en": "Theorem 3.2.13.",
+    "id": "c3-FPar13",
+    "page": 104,
+    "zh": "定理 3.2.13"
+  },
+  {
+    "uid": "3-0073",
+    "kind": "p",
+    "en": "A set 【1】 is open if and only if 【2】 is closed. Likewise, a set 【3】 is closed if and only if 【4】 is open.",
+    "math": [
+      [
+        "<i>O</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ],
+      [
+        "<i>F</i>"
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ]
+    ],
+    "page": 104,
+    "zh": "集合【1】是开集当且仅当【2】是闭集。同样，集合【3】是闭集当且仅当【4】是开集。"
+  },
+  {
+    "uid": "3-0074",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-73",
+    "page": 104,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0075",
+    "kind": "p",
+    "en": "Given an open set 【1】, let’s first prove that 【2】 is a closed set. To prove 【3】 is closed, we need to show that it contains all of its limit points. If 【4】 is a limit point of 【5】, then every neighborhood of 【6】 contains some point of 【7】. But that is enough to conclude that 【8】 cannot be in the open set 【9】 because 【10】 would imply that there exists a neighborhood 【11】. Thus, 【12】, as desired.",
+    "math": [
+      [
+        {
+          "tex": "O \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>O</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>O</i>"
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(x) \\subseteq O"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ]
+    ],
+    "page": 104,
+    "zh": "给定开集【1】，先证明【2】是闭集。为此须证明【3】包含它的所有极限点。若【4】是【5】的极限点，则【6】的每个邻域都包含【7】中的某个点。这就足以断定【8】不可能属于开集【9】，因为若【10】，便存在邻域满足【11】。所以【12】，正如所要证明的。"
+  },
+  {
+    "uid": "3-0076",
+    "kind": "p",
+    "en": "For the converse statement, we assume 【1】 is closed and argue that 【2】 is open. Thus, given an arbitrary point 【3】, we must produce an 【4】-neighborhood 【5】. Because 【6】 is closed, we can be sure that 【7】 is not a limit point of 【8】. Looking at the definition of limit point, we see that this implies that there must be some neighborhood 【9】 of 【10】 that does not intersect the set 【11】. But this means 【12】, which is precisely what we needed to show.",
+    "math": [
+      [
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ],
+      [
+        "<i>O</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>O</i>"
+      ],
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(x) \\subseteq O"
+        }
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(x)"
+        }
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ],
+      [
+        {
+          "tex": "V _{\\epsilon }(x) \\subseteq O"
+        }
+      ]
+    ],
+    "page": 104,
+    "zh": "反过来，设【1】是闭集，来证明【2】是开集。任取一点【3】，我们须找出一个【4】邻域使得【5】。由于【6】是闭集，【7】一定不是【8】的极限点。对照极限点的定义就可以看出，【10】必有某个邻域【9】与集合【11】不相交。可这就意味着【12】，恰好是我们需要证明的结论。"
+  },
+  {
+    "uid": "3-0077",
+    "kind": "p",
+    "en": "The second statement in Theorem 【1】 follows quickly from the first using the observation that 【2】 for any set 【3】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar13\">3.2.13</a>"
+      ],
+      [
+        "(",
+        "<i>E</i>",
+        " ",
+        "<sup><i>c</i></sup>",
+        ")",
+        "<sup><i>c</i></sup>",
+        " = ",
+        "<i>E</i>"
+      ],
+      [
+        {
+          "tex": "E \\subseteq \\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 104,
+    "zh": "对任意集合【3】都有【2】，注意到这一点，便很容易从定理【1】的第一个断言推出第二个断言。"
+  },
+  {
+    "uid": "3-0078",
+    "kind": "p",
+    "en": "The last theorem of this section should be compared to Theorem 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar3\">3.2.3</a>"
+      ]
+    ],
+    "page": 104,
+    "zh": "本节的最后一个定理应与定理【1】进行比较。"
+  },
+  {
+    "uid": "3-0079",
+    "kind": "head",
+    "en": "Theorem 3.2.14.",
+    "id": "c3-FPar14",
+    "page": 104,
+    "zh": "定理 3.2.14"
+  },
+  {
+    "uid": "3-0080",
+    "kind": "p",
+    "en": "The union of a finite collection of closed sets is closed.",
+    "math": [],
+    "label": "(i)",
+    "page": 104,
+    "zh": "有限多个闭集的并是闭集。"
+  },
+  {
+    "uid": "3-0081",
+    "kind": "p",
+    "en": "The intersection of an arbitrary collection of closed sets is closed.",
+    "math": [],
+    "label": "(ii)",
+    "page": 104,
+    "zh": "任意一族闭集的交是闭集。"
+  },
+  {
+    "uid": "3-0082",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-81",
+    "page": 105,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0083",
+    "kind": "p",
+    "en": "De Morgan’s Laws state that for any collection of sets 【1】 it is true that 【2】",
+    "math": [
+      [
+        "{",
+        "<i>E</i>",
+        " ",
+        "<sub><i>λ</i></sub>",
+        ": ",
+        "<i>λ</i>",
+        " ∈ ",
+        "<i>Λ</i>",
+        "}"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\left (\\bigcup _{\\lambda \\in \\varLambda }E_{\\lambda }\\right )^{c} =\\bigcap _{\\lambda \\in \\varLambda }E_{\\lambda }^{c}\\quad \\quad \\text{ 且 }\\quad \\quad \\left (\\bigcap _{\\lambda \\in \\varLambda }E_{\\lambda }\\right )^{c} =\\bigcup _{\\lambda \\in \\varLambda }E_{\\lambda }^{c}.}",
+          "id": "c3-Equm",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 105,
+    "zh": "由德摩根律，对任意一族集合【1】，都有【2】"
+  },
+  {
+    "uid": "3-0084",
+    "kind": "p",
+    "en": "The result follows directly from these statements and Theorem 【1】. The details are requested in Exercise 【2】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar3\">3.2.3</a>"
+      ],
+      [
+        "<a href=\"#c3-FPar23\">3.2.9</a>"
+      ]
+    ],
+    "page": 105,
+    "zh": "由这两个等式和定理【1】即可直接推出结论。细节留作习题【2】。"
+  },
+  {
+    "uid": "3-0085",
+    "kind": "h3",
+    "en": "Exercises",
+    "id": "c3-Sec6",
+    "page": 105,
+    "zh": "习题"
+  },
+  {
+    "uid": "3-0086",
+    "kind": "head",
+    "en": "Exercise 3.2.1.",
+    "id": "c3-FPar15",
+    "page": 105,
+    "zh": "习题 3.2.1"
+  },
+  {
+    "uid": "3-0087",
+    "kind": "p",
+    "en": "Where in the proof of Theorem 【1】 part (ii) does the assumption that the collection of open sets be finite get used?",
+    "math": [
+      [
+        "<a href=\"#c3-FPar3\">3.2.3</a>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 105,
+    "zh": "在定理【1】第 (ii) 条的证明中，哪一步用到了开集只有有限个这一假设？"
+  },
+  {
+    "uid": "3-0088",
+    "kind": "p",
+    "en": "Give an example of a countable collection of open sets 【1】 whose intersection 【2】 is closed, not empty and not all of 【3】.",
+    "math": [
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub>1</sub>",
+        ", ",
+        "<i>O</i>",
+        " ",
+        "<sub>2</sub>",
+        ", ",
+        "<i>O</i>",
+        " ",
+        "<sub>3</sub>",
+        ", …}"
+      ],
+      [
+        {
+          "tex": "\\bigcap _{n=1}^{\\infty }O_{n}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 105,
+    "zh": "举出可数多个开集【1】，使其交集【2】为非空闭集，且不等于整个【3】。"
+  },
+  {
+    "uid": "3-0089",
+    "kind": "head",
+    "en": "Exercise 3.2.2.",
+    "id": "c3-FPar16",
+    "page": 105,
+    "zh": "习题 3.2.2"
+  },
+  {
+    "uid": "3-0090",
+    "kind": "p",
+    "en": "Let 【1】 Answer the following questions for each set:",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{A = \\left \\{(-1)^{n} + \\frac{2} {n}: n = 1,2,3,\\ldots \\right \\}\\quad \\text{ 和 }\\quad B = \\left \\{x \\in \\mathbf{Q}: 0 < x < 1\\right \\}.}",
+          "id": "c3-Equn",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 105,
+    "zh": "设【1】对每个集合分别回答下列问题。"
+  },
+  {
+    "uid": "3-0091",
+    "kind": "p",
+    "en": "What are the limit points?",
+    "math": [],
+    "label": "(a)",
+    "page": 105,
+    "zh": "有哪些极限点？"
+  },
+  {
+    "uid": "3-0092",
+    "kind": "p",
+    "en": "Is the set open? Closed?",
+    "math": [],
+    "label": "(b)",
+    "page": 105,
+    "zh": "该集合是开集吗？是闭集吗？"
+  },
+  {
+    "uid": "3-0093",
+    "kind": "p",
+    "en": "Does the set contain any isolated points?",
+    "math": [],
+    "label": "(c)",
+    "page": 105,
+    "zh": "该集合有没有孤立点？"
+  },
+  {
+    "uid": "3-0094",
+    "kind": "p",
+    "en": "Find the closure of the set.",
+    "math": [],
+    "label": "(d)",
+    "page": 105,
+    "zh": "找出该集合的闭包。"
+  },
+  {
+    "uid": "3-0095",
+    "kind": "head",
+    "en": "Exercise 3.2.3.",
+    "id": "c3-FPar17",
+    "page": 105,
+    "zh": "习题 3.2.3"
+  },
+  {
+    "uid": "3-0096",
+    "kind": "p",
+    "en": "Decide whether the following sets are open, closed, or neither. If a set is not open, find a point in the set for which there is no 【1】-neighborhood contained in the set. If a set is not closed, find a limit point that is not contained in the set.",
+    "math": [
+      [
+        {
+          "tex": "\\epsilon"
+        }
+      ]
+    ],
+    "page": 105,
+    "zh": "判断下列集合是开集、闭集，还是两者都不是。若某个集合不是开集，找出其中一点，使这个点没有任何一个【1】邻域完全包含在该集合中。若某个集合不是闭集，找出一个不属于该集合的极限点。"
+  },
+  {
+    "uid": "3-0097",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 105,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0098",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{N}"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 105,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0099",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\{x \\in \\mathbf{R}: x\\neq 0\\}"
+        }
+      ]
+    ],
+    "label": "(c)",
+    "page": 105,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0100",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\{1 + 1/4 + 1/9 + \\cdots + 1/n^{2}: n \\in \\mathbf{N}\\}"
+        }
+      ]
+    ],
+    "label": "(d)",
+    "page": 105,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0101",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\{1 + 1/2 + 1/3 + \\cdots + 1/n: n \\in \\mathbf{N}\\}"
+        }
+      ]
+    ],
+    "label": "(e)",
+    "page": 105,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0102",
+    "kind": "head",
+    "en": "Exercise 3.2.4.",
+    "id": "c3-FPar18",
+    "page": 106,
+    "zh": "习题 3.2.4"
+  },
+  {
+    "uid": "3-0103",
+    "kind": "p",
+    "en": "Let 【1】 be nonempty and bounded above so that 【2】 exists.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>s</i>",
+        " = sup ",
+        "<i>A</i>"
+      ]
+    ],
+    "page": 106,
+    "zh": "设【1】是一个有上界的非空集合，这样【2】就存在了。"
+  },
+  {
+    "uid": "3-0104",
+    "kind": "p",
+    "en": "Show that 【1】.",
+    "math": [
+      [
+        {
+          "tex": "s \\in \\overline{A}"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 106,
+    "zh": "证明【1】。"
+  },
+  {
+    "uid": "3-0105",
+    "kind": "p",
+    "en": "Can an open set contain its supremum?",
+    "math": [],
+    "label": "(b)",
+    "page": 106,
+    "zh": "一个开集能否包含其上确界？"
+  },
+  {
+    "uid": "3-0106",
+    "kind": "head",
+    "en": "Exercise 3.2.5.",
+    "id": "c3-FPar19",
+    "page": 106,
+    "zh": "习题 3.2.5"
+  },
+  {
+    "uid": "3-0107",
+    "kind": "p",
+    "en": "Prove Theorem 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar8\">3.2.8</a>"
+      ]
+    ],
+    "page": 106,
+    "zh": "证明定理【1】。"
+  },
+  {
+    "uid": "3-0108",
+    "kind": "head",
+    "en": "Exercise 3.2.6.",
+    "id": "c3-FPar20",
+    "page": 106,
+    "zh": "习题 3.2.6"
+  },
+  {
+    "uid": "3-0109",
+    "kind": "p",
+    "en": "Decide whether the following statements are true or false. Provide counterexamples for those that are false, and supply proofs for those that are true.",
+    "math": [],
+    "page": 106,
+    "zh": "判断下列命题的真假。若为真，给出证明；若为假，举出反例。"
+  },
+  {
+    "uid": "3-0110",
+    "kind": "p",
+    "en": "An open set that contains every rational number must necessarily be all of 【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 106,
+    "zh": "包含所有有理数的开集必定是整个【1】。"
+  },
+  {
+    "uid": "3-0111",
+    "kind": "p",
+    "en": "The Nested Interval Property remains true if the term “closed interval” is replaced by “closed set.”",
+    "math": [],
+    "label": "(b)",
+    "page": 106,
+    "zh": "如果将“闭区间”替换为“闭集”，那么闭区间套性质仍然成立。"
+  },
+  {
+    "uid": "3-0112",
+    "kind": "p",
+    "en": "Every nonempty open set contains a rational number.",
+    "math": [],
+    "label": "(c)",
+    "page": 106,
+    "zh": "每个非空的开集都包含一个有理数。"
+  },
+  {
+    "uid": "3-0113",
+    "kind": "p",
+    "en": "Every bounded infinite closed set contains a rational number.",
+    "math": [],
+    "label": "(d)",
+    "page": 106,
+    "zh": "每个有界无限闭集都包含一个有理数。"
+  },
+  {
+    "uid": "3-0114",
+    "kind": "p",
+    "en": "The Cantor set is closed.",
+    "math": [],
+    "label": "(e)",
+    "page": 106,
+    "zh": "康托尔集是闭集。"
+  },
+  {
+    "uid": "3-0115",
+    "kind": "head",
+    "en": "Exercise 3.2.7.",
+    "id": "c3-FPar21",
+    "page": 106,
+    "zh": "习题 3.2.7"
+  },
+  {
+    "uid": "3-0116",
+    "kind": "p",
+    "en": "Given 【1】, let 【2】 be the set of all limit points of 【3】.",
+    "math": [
+      [
+        {
+          "tex": "A \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>L</i>"
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "page": 106,
+    "zh": "给定【1】，设【2】为【3】的所有极限点组成的集合。"
+  },
+  {
+    "uid": "3-0117",
+    "kind": "p",
+    "en": "Show that the set 【1】 is closed.",
+    "math": [
+      [
+        "<i>L</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 106,
+    "zh": "证明集合【1】是闭集。"
+  },
+  {
+    "uid": "3-0118",
+    "kind": "p",
+    "en": "Argue that if 【1】 is a limit point of 【2】, then 【3】 is a limit point of 【4】. Use this observation to furnish a proof for Theorem 【5】.",
+    "math": [
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>A</i>",
+        " ∪ ",
+        "<i>L</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<a href=\"#c3-FPar12\">3.2.12</a>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 106,
+    "zh": "证明，若【1】是【2】的极限点，则【3】也是【4】的极限点。利用这一结论证明定理【5】。"
+  },
+  {
+    "uid": "3-0119",
+    "kind": "head",
+    "en": "Exercise 3.2.8.",
+    "id": "c3-FPar22",
+    "page": 106,
+    "zh": "习题 3.2.8"
+  },
+  {
+    "uid": "3-0120",
+    "kind": "p",
+    "en": "Assume 【1】 is an open set and 【2】 is a closed set. Determine if the following sets are definitely open, definitely closed, both, or neither.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ]
+    ],
+    "page": 106,
+    "zh": "设【1】为开集，【2】为闭集。对下列集合，判断它一定是开集、一定是闭集、一定既开又闭，还是两者都不能保证。"
+  },
+  {
+    "uid": "3-0121",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        {
+          "tex": "\\overline{A \\cup B}"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 106,
+    "zh": "【1】"
+  },
+  {
+    "uid": "3-0122",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        "<i>A</i>",
+        "∖",
+        "<i>B</i>",
+        " = { ",
+        "<i>x</i>",
+        " ∈ ",
+        "<i>A</i>",
+        ": ",
+        "<i>x</i>",
+        " ∉ ",
+        "<i>B</i>",
+        "}"
+      ]
+    ],
+    "label": "(b)",
+    "page": 106,
+    "zh": "【1】"
+  },
+  {
+    "uid": "3-0123",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        {
+          "tex": "\\left (A^{c} \\cup B\\right )^{c}"
+        }
+      ]
+    ],
+    "label": "(c)",
+    "page": 106,
+    "zh": "【1】"
+  },
+  {
+    "uid": "3-0124",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        {
+          "tex": "(A \\cap B) \\cup (A^{c} \\cap B)"
+        }
+      ]
+    ],
+    "label": "(d)",
+    "page": 106,
+    "zh": "【1】"
+  },
+  {
+    "uid": "3-0125",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        {
+          "tex": "\\overline{A}^{c} \\cap \\overline{A^{c}}"
+        }
+      ]
+    ],
+    "label": "(e)",
+    "page": 106,
+    "zh": "【1】"
+  },
+  {
+    "uid": "3-0126",
+    "kind": "head",
+    "en": "Exercise 3.2.9 (De Morgan’s Laws).",
+    "id": "c3-FPar23",
+    "page": 106,
+    "zh": "习题 3.2.9（德摩根律）"
+  },
+  {
+    "uid": "3-0127",
+    "kind": "p",
+    "en": "A proof for De Morgan’s Laws in the case of two sets is outlined in Exercise 【1】. The general argument is similar.",
+    "math": [
+      [
+        "<a href=\"#c1-FPar13\">1.2.5</a>"
+      ]
+    ],
+    "page": 106,
+    "zh": "习题【1】给出了两个集合情形下德摩根律的证明提纲。一般情形的论证与此类似。"
+  },
+  {
+    "uid": "3-0128",
+    "kind": "p",
+    "en": "Given a collection of sets 【1】, show that 【2】",
+    "math": [
+      [
+        "{",
+        "<i>E</i>",
+        " ",
+        "<sub><i>λ</i></sub>",
+        ": ",
+        "<i>λ</i>",
+        " ∈ ",
+        "<i>Λ</i>",
+        "}"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\left (\\bigcup _{\\lambda \\in \\varLambda }E_{\\lambda }\\right )^{c} =\\bigcap _{\\lambda \\in \\varLambda }E_{\\lambda }^{c}\\quad \\quad \\text{ 且 }\\quad \\quad \\left (\\bigcap _{\\lambda \\in \\varLambda }E_{\\lambda }\\right )^{c} =\\bigcup _{\\lambda \\in \\varLambda }E_{\\lambda }^{c}.}",
+          "id": "c3-Equo",
+          "num": ""
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 107,
+    "zh": "给定一族集合【1】，证明【2】"
+  },
+  {
+    "uid": "3-0129",
+    "kind": "p",
+    "en": "Now, provide the details for the proof of Theorem 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar14\">3.2.14</a>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 107,
+    "zh": "现在补全定理【1】的证明。"
+  },
+  {
+    "uid": "3-0130",
+    "kind": "head",
+    "en": "Exercise 3.2.10.",
+    "id": "c3-FPar24",
+    "page": 107,
+    "zh": "习题 3.2.10"
+  },
+  {
+    "uid": "3-0131",
+    "kind": "p",
+    "en": "Only one of the following three descriptions can be realized. Provide an example that illustrates the viable description, and explain why the other two cannot exist.",
+    "math": [],
+    "page": 107,
+    "zh": "下列三种情形中，只有一种可能发生。举例说明这一种情形，并解释其余两种为何不可能。"
+  },
+  {
+    "uid": "3-0132",
+    "kind": "p",
+    "en": "A countable set contained in 【1】 with no limit points.",
+    "math": [
+      [
+        "[0, 1]"
+      ]
+    ],
+    "label": "(i)",
+    "page": 107,
+    "zh": "包含在【1】中且没有极限点的可数集。"
+  },
+  {
+    "uid": "3-0133",
+    "kind": "p",
+    "en": "A countable set contained in 【1】 with no isolated points.",
+    "math": [
+      [
+        "[0, 1]"
+      ]
+    ],
+    "label": "(ii)",
+    "page": 107,
+    "zh": "包含在【1】中且没有孤立点的可数集。"
+  },
+  {
+    "uid": "3-0134",
+    "kind": "p",
+    "en": "A set with an uncountable number of isolated points.",
+    "math": [],
+    "label": "(iii)",
+    "page": 107,
+    "zh": "一个有不可数多个孤立点的集合。"
+  },
+  {
+    "uid": "3-0135",
+    "kind": "head",
+    "en": "Exercise 3.2.11.",
+    "id": "c3-FPar25",
+    "page": 107,
+    "zh": "习题 3.2.11"
+  },
+  {
+    "uid": "3-0136",
+    "kind": "p",
+    "en": "Prove that 【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\overline{A \\cup B} = \\overline{A} \\cup \\overline{B}"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 107,
+    "zh": "证明【1】。"
+  },
+  {
+    "uid": "3-0137",
+    "kind": "p",
+    "en": "Does this result about closures extend to infinite unions of sets?",
+    "math": [],
+    "label": "(b)",
+    "page": 107,
+    "zh": "这个关于闭包的等式对无穷多个集合的并是否仍成立？"
+  },
+  {
+    "uid": "3-0138",
+    "kind": "head",
+    "en": "Exercise 3.2.12.",
+    "id": "c3-FPar26",
+    "page": 107,
+    "zh": "习题 3.2.12"
+  },
+  {
+    "uid": "3-0139",
+    "kind": "p",
+    "en": "Let 【1】 be an uncountable set and let 【2】 be the set of real numbers that divides 【3】 into two uncountable sets; that is, 【4】 if both 【5】 and 【6】 and 【7】 and 【8】 are uncountable. Show 【9】 is nonempty and open.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>s</i>",
+        " ∈ ",
+        "<i>B</i>"
+      ],
+      [
+        "{",
+        "<i>x</i>",
+        ": ",
+        "<i>x</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>x</i>",
+        " &lt; ",
+        "<i>s</i>",
+        "}"
+      ],
+      [
+        "{",
+        "<i>x</i>",
+        ": ",
+        "<i>x</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>x</i>",
+        " &gt; ",
+        "<i>s</i>",
+        "}"
+      ],
+      [
+        "<i>B</i>"
+      ]
+    ],
+    "page": 107,
+    "zh": "设 【1】 为不可数集，令 【2】 为所有能将 【3】 分成两个不可数集的实数组成的集合。换句话说，若 【5】 且 【6】 和 【7】 且 【8】 都不可数，则 【4】。证明 【9】 非空且为开集。"
+  },
+  {
+    "uid": "3-0140",
+    "kind": "head",
+    "en": "Exercise 3.2.13.",
+    "id": "c3-FPar27",
+    "page": 107,
+    "zh": "习题 3.2.13"
+  },
+  {
+    "uid": "3-0141",
+    "kind": "p",
+    "en": "Prove that the only sets that are both open and closed are 【1】 and the empty set 【2】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "∅"
+      ]
+    ],
+    "page": 107,
+    "zh": "证明，既开又闭的集合只有【1】和空集【2】。"
+  },
+  {
+    "uid": "3-0142",
+    "kind": "head",
+    "en": "Exercise 3.2.14.",
+    "id": "c3-FPar28",
+    "page": 107,
+    "zh": "习题 3.2.14"
+  },
+  {
+    "uid": "3-0143",
+    "kind": "p",
+    "en": "A dual notion to the closure of a set is the interior of a set. The interior of 【1】 is denoted 【2】 and is defined as 【3】 Results about closures and interiors possess a useful symmetry.",
+    "math": [
+      [
+        "<i>E</i>"
+      ],
+      [
+        "<i>E</i>",
+        " ",
+        "<sup>∘</sup>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{E^{\\circ } =\\{ x \\in E: \\text{ 存在 }V _{\\epsilon }(x) \\subseteq E\\}.}",
+          "id": "c3-Equp",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 107,
+    "zh": "与闭包相对偶的概念是内部。集合【1】的内部记为【2】，定义为【3】闭包与内部之间有一种有用的对称性。"
+  },
+  {
+    "uid": "3-0144",
+    "kind": "p",
+    "en": "Show that 【1】 is closed if and only if 【2】. Show that 【3】 is open if and only if 【4】.",
+    "math": [
+      [
+        "<i>E</i>"
+      ],
+      [
+        {
+          "tex": "\\overline{E} = E"
+        }
+      ],
+      [
+        "<i>E</i>"
+      ],
+      [
+        "<i>E</i>",
+        " ",
+        "<sup>∘</sup>",
+        " = ",
+        "<i>E</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 107,
+    "zh": "证明【1】是闭集，当且仅当【2】成立。证明【3】是开集，当且仅当【4】成立。"
+  },
+  {
+    "uid": "3-0145",
+    "kind": "p",
+    "en": "Show that 【1】, and similarly that 【2】.",
+    "math": [
+      [
+        {
+          "tex": "\\overline{E}^{c} = (E^{c})^{\\circ }"
+        }
+      ],
+      [
+        {
+          "tex": "(E^{\\circ })^{c} = \\overline{E^{c}}"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 107,
+    "zh": "证明【1】，并用同样的方法证明【2】。"
+  },
+  {
+    "uid": "3-0146",
+    "kind": "head",
+    "en": "Exercise 3.2.15.",
+    "id": "c3-FPar29",
+    "page": 107,
+    "zh": "习题 3.2.15"
+  },
+  {
+    "uid": "3-0147",
+    "kind": "p",
+    "en": "A set 【1】 is called an 【2】 set if it can be written as the countable union of closed sets. A set 【3】 is called a 【4】 set if it can be written as the countable intersection of open sets.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ]
+    ],
+    "page": 107,
+    "zh": "若集合【1】能写成可数多个闭集的并，就称它为【2】集。若集合【3】能写成可数多个开集的交，就称它为【4】集。"
+  },
+  {
+    "uid": "3-0148",
+    "kind": "p",
+    "en": "Show that a closed interval 【1】 is a 【2】 set.",
+    "math": [
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 107,
+    "zh": "证明闭区间【1】是【2】集。"
+  },
+  {
+    "uid": "3-0149",
+    "kind": "p",
+    "en": "Show that the half-open interval 【1】 is both a 【2】 and an 【3】 set.",
+    "math": [
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 107,
+    "zh": "证明半开区间【1】既是【2】集，也是【3】集。"
+  },
+  {
+    "uid": "3-0150",
+    "kind": "p",
+    "en": "Show that 【1】 is an 【2】 set, and the set of irrationals 【3】 forms a 【4】 set. (We will see in Section 【5】 that 【6】 is not a 【7】 set, nor is 【8】 an 【9】 set.)",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{I}"
+        }
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ],
+      [
+        "<a href=\"#c3-Sec14\">3.5</a>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{I}"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 107,
+    "zh": "证明【1】是【2】集，而无理数集【3】是【4】集。我们将在第【5】节看到，【6】不是【7】集，【8】也不是【9】集。"
+  },
+  {
+    "uid": "3-0151",
+    "kind": "h2",
+    "en": "3.3 Compact Sets",
+    "id": "s3.3",
+    "source_id": "Sec7",
+    "page": 108,
+    "zh": "紧集"
+  },
+  {
+    "uid": "3-0152",
+    "kind": "p",
+    "en": "The central challenge in analysis is to exploit the power of the mathematical infinite—via limits, series, derivatives, integrals, etc.—without falling victim to erroneous logic or faulty intuition. A major tool for maintaining a rigorous footing in this endeavor is the concept of compact sets. In ways that will become clear, especially in our upcoming study of continuous functions, employing compact sets in a proof often has the effect of bringing a finite quality to the argument, thereby making it much more tractable.",
+    "math": [],
+    "page": 108,
+    "zh": "分析学的核心挑战，是借助极限、级数、导数、积分等工具发挥数学中无穷概念的威力，同时又不被错误的逻辑或不可靠的直觉引入歧途。要在这番探索中保持严谨，紧集的概念是一个重要工具。在证明中运用紧集，往往能把论证的某些部分化归为有限的情形，因而大大降低了处理的难度。这一点在后面研究连续函数时会看得格外清楚。"
+  },
+  {
+    "uid": "3-0153",
+    "kind": "head",
+    "en": "Definition 3.3.1 (Compactness).",
+    "id": "c3-FPar30",
+    "page": 108,
+    "zh": "定义 3.3.1（紧性）"
+  },
+  {
+    "uid": "3-0154",
+    "kind": "p",
+    "en": "A set 【1】 is compact if every sequence in 【2】 has a subsequence that converges to a limit that is also in 【3】.",
+    "math": [
+      [
+        {
+          "tex": "K \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "page": 108,
+    "zh": "称集合【1】为紧集，是指【2】中的每个数列都有一个收敛子列，且该子列的极限也属于【3】。"
+  },
+  {
+    "uid": "3-0155",
+    "kind": "head",
+    "en": "Example 3.3.2.",
+    "id": "c3-FPar31",
+    "page": 108,
+    "zh": "例 3.3.2"
+  },
+  {
+    "uid": "3-0156",
+    "kind": "p",
+    "en": "The most basic example of a compact set is a closed interval. To see this, notice that if 【1】 is contained in an interval 【2】, then the Bolzano–Weierstrass Theorem guarantees that we can find a convergent subsequence 【3】. Because a closed interval is a closed set (Example 【4】, (ii)), we know that the limit of this subsequence is also in 【5】.",
+    "math": [
+      [
+        "(",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "[",
+        "<i>c</i>",
+        ", ",
+        "<i>d</i>",
+        "]"
+      ],
+      [
+        {
+          "tex": "(a_{n_{k}})"
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar9\">3.2.9</a>"
+      ],
+      [
+        "[",
+        "<i>c</i>",
+        ", ",
+        "<i>d</i>",
+        "]"
+      ]
+    ],
+    "page": 108,
+    "zh": "最基本的紧集例子是闭区间。事实上，若数列【1】包含在区间【2】中，由波尔查诺–魏尔斯特拉斯定理，可以选出收敛子列【3】。闭区间是闭集（例【4】，第 (ii) 项），所以这个子列的极限也属于【5】。"
+  },
+  {
+    "uid": "3-0157",
+    "kind": "p",
+    "en": "What are the properties of closed intervals that we used in the preceding argument? The Bolzano–Weierstrass Theorem requires boundedness, and we used the fact that closed sets contain their limit points. As we are about to see, these two properties completely characterize compact sets in 【1】. The term “bounded” has thus far only been used to describe sequences (Definition 【2】), but an analogous statement can easily be made about sets.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<a href=\"#c2-FPar19\">2.3.1</a>"
+      ]
+    ],
+    "page": 108,
+    "zh": "刚才的论证用到了闭区间的哪些性质？波尔查诺–魏尔斯特拉斯定理要求数列有界，我们还用到了闭集包含其所有极限点这一事实。正如我们即将看到的，这两个性质完全刻画了【1】中的紧集。迄今为止，我们只用“有界”一词来描述数列（定义【2】）。对集合也很容易给出类似的定义。"
+  },
+  {
+    "uid": "3-0158",
+    "kind": "head",
+    "en": "Definition 3.3.3.",
+    "id": "c3-FPar32",
+    "page": 108,
+    "zh": "定义 3.3.3"
+  },
+  {
+    "uid": "3-0159",
+    "kind": "p",
+    "en": "A set 【1】 is bounded if there exists 【2】 such that 【3】 for all 【4】.",
+    "math": [
+      [
+        {
+          "tex": "A \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>M</i>",
+        " &gt; 0"
+      ],
+      [
+        "| ",
+        "<i>a</i>",
+        " | ≤ ",
+        "<i>M</i>"
+      ],
+      [
+        "<i>a</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ]
+    ],
+    "page": 108,
+    "zh": "若存在【2】，使得对所有【4】都有【3】，就称集合【1】有界。"
+  },
+  {
+    "uid": "3-0160",
+    "kind": "head",
+    "en": "Theorem 3.3.4 (Characterization of Compactness in 【$$\\mathbf{R}$$】 ).",
+    "id": "c3-FPar33",
+    "page": 108,
+    "zh": "定理 3.3.4（ℝ 中紧性的刻画）"
+  },
+  {
+    "uid": "3-0161",
+    "kind": "p",
+    "en": "A set 【1】 is compact if and only if it is closed and bounded.",
+    "math": [
+      [
+        {
+          "tex": "K \\subseteq \\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 108,
+    "zh": "集合【1】是紧集，当且仅当它既闭又有界。"
+  },
+  {
+    "uid": "3-0162",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-161",
+    "page": 108,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0163",
+    "kind": "p",
+    "en": "Let 【1】 be compact. We will first prove that 【2】 must be bounded, so assume, for contradiction, that 【3】 is not a bounded set. The idea is to produce a sequence in 【4】 that marches off to infinity in such a way that it cannot have a convergent subsequence as the definition of compact requires. To do this, notice that because 【5】 is not bounded there must exist an element 【6】 satisfying 【7】. Likewise, there must exist 【8】 with 【9】, and in general, given any 【10】, we can produce 【11】 such that 【12】.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "| ",
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>",
+        " | &gt; 1"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>2</sub>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "| ",
+        "<i>x</i>",
+        " ",
+        "<sub>2</sub>",
+        " | &gt; 2"
+      ],
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "| ",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " | &gt; ",
+        "<i>n</i>"
+      ]
+    ],
+    "page": 108,
+    "zh": "设【1】为紧集。先证明【2】必有界。用反证法，假设【3】无界。我们的想法是在【4】中构造一个各项的绝对值趋于无穷的数列，使它不可能有收敛子列，从而与紧集的定义矛盾。为此，注意到【5】无界，所以必存在元素【6】满足【7】。同样，必存在【8】满足【9】。一般地，任给【10】，总可以找到【11】使得【12】。"
+  },
+  {
+    "uid": "3-0164",
+    "kind": "p",
+    "en": "Now, because 【1】 is assumed to be compact, 【2】 should have a convergent subsequence 【3】. But the elements of the subsequence must satisfy 【4】, and consequently 【5】 is unbounded. Because convergent sequences are bounded (Theorem 【6】), we have a contradiction. Thus, 【7】 must at least be a bounded set.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        {
+          "tex": "(x_{n_{k}})"
+        }
+      ],
+      [
+        {
+          "tex": "\\vert x_{n_{k}}\\vert > n_{k}"
+        }
+      ],
+      [
+        {
+          "tex": "(x_{n_{k}})"
+        }
+      ],
+      [
+        "<a href=\"#c2-FPar20\">2.3.2</a>"
+      ],
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "page": 108,
+    "zh": "现在，由于假设【1】是紧集，【2】应当有一个收敛子列【3】。可是，子列的每一项都满足【4】，因而【5】无界。这与收敛数列必有界（定理【6】）矛盾。至此，至少可以断定【7】有界。"
+  },
+  {
+    "uid": "3-0165",
+    "kind": "p",
+    "en": "Next, we will show that 【1】 is also closed. To see that 【2】 contains its limit points, we let 【3】, where 【4】 is contained in 【5】 and argue that 【6】 must be in 【7】 as well. By Definition 【8】, the sequence 【9】 has a convergent subsequence 【10】, and by Theorem 【11】, we know 【12】 converges to the same limit 【13】. Finally, Definition 【14】 requires that 【15】. This proves that 【16】 is closed.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>x</i>",
+        " = lim ",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<a href=\"#c3-FPar30\">3.3.1</a>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        {
+          "tex": "(x_{n_{k}})"
+        }
+      ],
+      [
+        "<a href=\"#c2-FPar54\">2.5.2</a>"
+      ],
+      [
+        {
+          "tex": "(x_{n_{k}})"
+        }
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<a href=\"#c3-FPar30\">3.3.1</a>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "page": 108,
+    "zh": "接着证明【1】还是闭集。为了说明【2】包含它的所有极限点，设【3】，其中数列【4】包含在【5】中，我们要证明【6】也属于【7】。由定义【8】，数列【9】有收敛子列【10】。由定理【11】可知，【12】收敛到原数列的极限【13】。最后，定义【14】要求【15】。这就证明了【16】是闭集。"
+  },
+  {
+    "uid": "3-0166",
+    "kind": "p",
+    "en": "The proof of the converse statement is requested in Exercise 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar40\">3.3.3</a>"
+      ]
+    ],
+    "page": 109,
+    "zh": "逆命题的证明留作习题【1】。"
+  },
+  {
+    "uid": "3-0167",
+    "kind": "p",
+    "en": "There may be a temptation to consider closed intervals as being a kind of standard archetype for compact sets, but this is misleading. The structure of compact sets can be much more intricate and interesting. For instance, one implication of Theorem 【1】 is that the Cantor set is compact. It is more useful to think of compact sets as generalizations of closed intervals. Whenever a fact involving closed intervals is true, it is often the case that the same result holds when we replace “closed interval” with “compact set.” As an example, let’s experiment with the Nested Interval Property proved in the first chapter.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar33\">3.3.4</a>"
+      ]
+    ],
+    "page": 109,
+    "zh": "人们很容易把闭区间当作紧集的典型，这却可能引人误解。紧集的结构可以复杂得多，也有趣得多。例如，由定理【1】即可推出康托尔集是紧集。更有用的看法是把紧集当作闭区间的推广。关于闭区间的结论，把其中的“闭区间”换成“紧集”后，常常依然成立。拿第 1 章证明过的闭区间套性质来试一试。"
+  },
+  {
+    "uid": "3-0168",
+    "kind": "head",
+    "en": "Theorem 3.3.5 (Nested Compact Set Property).",
+    "id": "c3-FPar34",
+    "page": 109,
+    "zh": "定理 3.3.5（紧集套性质）"
+  },
+  {
+    "uid": "3-0169",
+    "kind": "p",
+    "en": "If 【1】 is a nested sequence of nonempty compact sets, then the intersection 【2】 is not empty.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{K_{1} \\supseteq K_{2} \\supseteq K_{3} \\supseteq K_{4} \\supseteq \\cdots }",
+          "id": "c3-Equq",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "\\bigcap _{n=1}^{\\infty }K_{n}"
+        }
+      ]
+    ],
+    "page": 109,
+    "zh": "若【1】是由非空紧集组成的嵌套集合列，则其交集【2】非空。"
+  },
+  {
+    "uid": "3-0170",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-169",
+    "page": 109,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0171",
+    "kind": "p",
+    "en": "In order to take advantage of the compactness of each 【1】, we are going to produce a sequence that is eventually in each of these sets. Thus, for each 【2】, pick a point 【3】. Because the compact sets are nested, it follows that the sequence 【4】 is contained in 【5】. By Definition 【6】, 【10】 has a convergent subsequence 【7】 whose limit 【8】 is an element of 【9】.",
+    "math": [
+      [
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∈ ",
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<a href=\"#c3-FPar30\">3.3.1</a>"
+      ],
+      [
+        {
+          "tex": "(x_{n_{k}})"
+        }
+      ],
+      [
+        {
+          "tex": "x =\\lim x_{n_{k}}"
+        }
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ]
+    ],
+    "page": 109,
+    "zh": "为了利用每个【1】的紧性，我们要构造一个数列，使得对这族集合中的任一集合，从某一项起，数列的各项都属于该集合。为此，对每个【2】，选取一点【3】。由于这些紧集依次嵌套，数列【4】包含在【5】中。由定义【6】，【10】有一个收敛子列【7】，其极限【8】属于【9】。"
+  },
+  {
+    "uid": "3-0172",
+    "kind": "p",
+    "en": "In fact, 【1】 is an element of every 【2】 for essentially the same reason. Given a particular 【3】, the terms in the sequence 【4】 are contained in 【5】 as long as 【6】. Ignoring the finite number of terms for which 【7】, the same subsequence 【8】 is then also contained in 【9】. The conclusion is that 【10】 is an element of 【11】. Because 【12】 was arbitrary, 【13】 and the proof is complete.",
+    "math": [
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        {
+          "tex": "n_{0} \\in \\mathbf{N}"
+        }
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        {
+          "tex": "K_{n_{0}}"
+        }
+      ],
+      [
+        "<i>n</i>",
+        " ≥ ",
+        "<i>n</i>",
+        " ",
+        "<sub>0</sub>"
+      ],
+      [
+        "<i>n</i>",
+        " ",
+        "<sub><i>k</i></sub>",
+        " &lt; ",
+        "<i>n</i>",
+        " ",
+        "<sub>0</sub>"
+      ],
+      [
+        {
+          "tex": "(x_{n_{k}})"
+        }
+      ],
+      [
+        {
+          "tex": "K_{n_{0}}"
+        }
+      ],
+      [
+        {
+          "tex": "x =\\lim x_{n_{k}}"
+        }
+      ],
+      [
+        {
+          "tex": "K_{n_{0}}"
+        }
+      ],
+      [
+        "<i>n</i>",
+        " ",
+        "<sub>0</sub>"
+      ],
+      [
+        {
+          "tex": "x \\in \\bigcap _{n=1}^{\\infty }K_{n}"
+        }
+      ]
+    ],
+    "page": 109,
+    "zh": "其实，由类似的理由可知，【1】属于每一个【2】。固定【3】，数列【4】中所有满足【6】的项都属于【5】。删去满足【7】的有限项后，同一子列【8】也就完全落在【9】中，所以【10】属于【11】。由于【12】是任意的，便有【13】。证毕。"
+  },
+  {
+    "uid": "3-0173",
+    "kind": "h3",
+    "en": "Open Covers",
+    "id": "c3-Sec8",
+    "page": 109,
+    "zh": "开覆盖"
+  },
+  {
+    "uid": "3-0174",
+    "kind": "p",
+    "en": "Defining compactness for sets in 【1】 is reminiscent of the situation we encountered with completeness in that there are a number of equivalent ways to describe this phenomenon. We demonstrated the equivalence of two such characterizations in Theorem 【2】. What this theorem implies is that we could have decided to define compact sets to be sets that are closed and bounded, and then proved that sequences contained in compact sets have convergent subsequences with limits in the set. There are some larger issues involved in deciding what the definition should be, but what is important at this moment is that we be versatile enough to use whatever description of compactness is most appropriate for a given situation.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar33\">3.3.4</a>"
+      ]
+    ],
+    "page": 109,
+    "zh": "为【1】中的集合定义紧性时，我们遇到了和完备性类似的情形，即同一种现象可以用几种等价的方式来描述。定理【2】已经证明了其中两种刻画的等价性。这意味着，我们原本也可以把既闭又有界的集合定义为紧集，然后再证明，紧集中的每个数列都有一个收敛子列，且子列的极限仍在该集合中。究竟选哪一种刻画作为定义，还牵涉到一些更深层的问题。眼下重要的是灵活掌握这些刻画，能够根据具体情形选用最合适的一个。"
+  },
+  {
+    "uid": "3-0175",
+    "kind": "p",
+    "en": "Although Theorem 【1】 is sufficient for most of our purposes, there is a third important characterization of compactness, equivalent to the two others, which is described in terms of open covers and finite subcovers.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar33\">3.3.4</a>"
+      ]
+    ],
+    "page": 109,
+    "zh": "定理【1】足以满足我们的大多数需要。不过，紧性还有第三种重要刻画，它与前两种等价，用到了开覆盖和有限子覆盖的概念。"
+  },
+  {
+    "uid": "3-0176",
+    "kind": "head",
+    "en": "Definition 3.3.6.",
+    "id": "c3-FPar35",
+    "page": 110,
+    "zh": "定义 3.3.6"
+  },
+  {
+    "uid": "3-0177",
+    "kind": "p",
+    "en": "Let 【1】. An open cover for 【2】 is a (possibly infinite) collection of open sets 【3】 whose union contains the set 【4】; that is, 【5】. Given an open cover for 【6】, a finite subcover is a finite sub-collection of open sets from the original open cover whose union still manages to completely contain 【7】.",
+    "math": [
+      [
+        {
+          "tex": "A \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub><i>λ</i></sub>",
+        ": ",
+        "<i>λ</i>",
+        " ∈ ",
+        "<i>Λ</i>",
+        "}"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "A \\subseteq \\bigcup _{\\lambda \\in \\varLambda }O_{\\lambda }"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "page": 110,
+    "zh": "设【1】。所谓【2】的一个开覆盖，是指一族开集【3】（可以有无穷多个），它们的并包含集合【4】，即【5】。给定【6】的一个开覆盖，若从中选出有限多个开集，它们的并仍能覆盖整个【7】，所选出的这族开集就称为一个有限子覆盖。"
+  },
+  {
+    "uid": "3-0178",
+    "kind": "head",
+    "en": "Example 3.3.7.",
+    "id": "c3-FPar36",
+    "page": 110,
+    "zh": "例 3.3.7"
+  },
+  {
+    "uid": "3-0179",
+    "kind": "p",
+    "en": "Consider the open interval 【1】. For each point 【2】, let 【3】 be the open interval 【4】. Taken together, the infinite collection 【5】 forms an open cover for the open interval 【6】. Notice, however, that it is impossible to find a finite subcover. Given any proposed finite subcollection 【7】 set 【8】 and observe that any real number 【9】 satisfying 【10】 is not contained in the union 【11】.",
+    "math": [
+      [
+        "(0, 1)"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ (0, 1)"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sub><i>x</i></sub>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        "∕2, 1)"
+      ],
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub><i>x</i></sub>",
+        ": ",
+        "<i>x</i>",
+        " ∈ (0, 1)}"
+      ],
+      [
+        "(0, 1)"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\{O_{x_{1}},O_{x_{2}},\\ldots,O_{x_{n}}\\},}",
+          "id": "c3-Equr",
+          "num": ""
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sup>′</sup>",
+        " = min{",
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>",
+        ", ",
+        "<i>x</i>",
+        " ",
+        "<sub>2</sub>",
+        ", …, ",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        "}"
+      ],
+      [
+        "<i>y</i>"
+      ],
+      [
+        "0 &lt; ",
+        "<i>y</i>",
+        " ≤ ",
+        "<i>x</i>",
+        " ",
+        "<sup>′</sup>",
+        "∕2"
+      ],
+      [
+        {
+          "tex": "\\bigcup _{i=1}^{n}O_{x_{i}}"
+        }
+      ]
+    ],
+    "page": 110,
+    "zh": "考察开区间【1】。对每个点【2】，令【3】为开区间【4】。这无穷多个开区间组成的集族【5】构成了【6】的一个开覆盖。可是，从中不可能选出有限子覆盖。事实上，任取有限子族【7】令【8】，就会发现，满足【10】的任意实数【9】都不属于并集【11】。"
+  },
+  {
+    "uid": "3-0180",
+    "kind": "figure",
+    "en": "3_Figa",
+    "key": "3_Figa",
+    "id": "c3-Figa",
+    "page": 110,
+    "figure": {
+      "page": 110,
+      "box": [
+        35,
+        246,
+        405,
+        348
+      ],
+      "src": "assets/figures/p110-246.png",
+      "html": "",
+      "epub": "3_Figa",
+      "alt": "开区间的覆盖与未被覆盖的点",
+      "width": 267.33
+    }
+  },
+  {
+    "uid": "3-0181",
+    "kind": "p",
+    "en": "Now, consider a similar cover for the closed interval 【1】. For 【2】, the sets 【3】 do a fine job covering 【4】, but in order to have an open cover of the closed interval 【5】, we must also cover the endpoints. To remedy this, we could fix 【6】, and let 【7】 and 【8】. Then, the collection 【9】 is an open cover for 【10】. But this time, notice there is a finite subcover. Because of the addition of the set 【11】, we can choose 【12】 so that 【13】. It follows that 【14】 is a finite subcover for the closed interval 【15】.",
+    "math": [
+      [
+        "[0, 1]"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ (0, 1)"
+      ],
+      [
+        {
+          "tex": "O_{x} = (x/2,1)"
+        }
+      ],
+      [
+        "(0, 1)"
+      ],
+      [
+        "[0, 1]"
+      ],
+      [
+        {
+          "tex": "\\epsilon > 0"
+        }
+      ],
+      [
+        {
+          "tex": "O_{0} = (-\\epsilon,\\epsilon )"
+        }
+      ],
+      [
+        {
+          "tex": "O_{1} = (1-\\epsilon,1+\\epsilon )"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\{O_{0},O_{1},O_{x}: x \\in (0,1)\\}}",
+          "id": "c3-Equs",
+          "num": ""
+        }
+      ],
+      [
+        "[0, 1]"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sub>0</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        {
+          "tex": "x^{{\\prime}}/2 <\\epsilon"
+        }
+      ],
+      [
+        {
+          "tex": "\\{O_{0},O_{x^{{\\prime}}},O_{1}\\}"
+        }
+      ],
+      [
+        "[0, 1]"
+      ]
+    ],
+    "page": 110,
+    "zh": "现在考虑闭区间【1】的一个类似覆盖。对【2】，开区间【3】已经覆盖了【4】，但要得到闭区间【5】的开覆盖，还得覆盖两个端点。为此，固定【6】，令【7】，【8】。于是【9】就是【10】的一个开覆盖。注意，这次却有了有限子覆盖。由于加入了【11】，我们只要选取【12】使得【13】，就得到【14】，这是【15】的一个有限子覆盖。"
+  },
+  {
+    "uid": "3-0182",
+    "kind": "head",
+    "en": "Theorem 3.3.8 (Heine–Borel Theorem).",
+    "id": "c3-FPar37",
+    "page": 110,
+    "zh": "定理 3.3.8（海涅–博雷尔定理）"
+  },
+  {
+    "uid": "3-0183",
+    "kind": "p",
+    "en": "Let 【1】 be a subset of 【2】. All of the following statements are equivalent in the sense that any one of them implies the two others:",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 110,
+    "zh": "设【1】为【2】的一个子集。以下三个命题等价，即其中任意一个都能推出另外两个。"
+  },
+  {
+    "uid": "3-0184",
+    "kind": "p",
+    "en": "【1】 is compact.",
+    "math": [
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "label": "(i)",
+    "page": 110,
+    "zh": "【1】是紧集。"
+  },
+  {
+    "uid": "3-0185",
+    "kind": "p",
+    "en": "【1】 is closed and bounded.",
+    "math": [
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "label": "(ii)",
+    "page": 110,
+    "zh": "【1】既闭又有界。"
+  },
+  {
+    "uid": "3-0186",
+    "kind": "p",
+    "en": "Every open cover for 【1】 has a finite subcover.",
+    "math": [
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "label": "(iii)",
+    "page": 110,
+    "zh": "【1】的每个开覆盖都有有限子覆盖。"
+  },
+  {
+    "uid": "3-0187",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-186",
+    "page": 110,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0188",
+    "kind": "p",
+    "en": "The equivalence of 【1】 and (ii) is the content of Theorem 【2】. What remains is to show that (iii) is equivalent to 【3】 and (ii). Let’s first assume (iii), and prove that it implies (ii) (and thus 【4】 as well).",
+    "math": [
+      [
+        "(i)"
+      ],
+      [
+        "<a href=\"#c3-FPar33\">3.3.4</a>"
+      ],
+      [
+        "(i)"
+      ],
+      [
+        "(i)"
+      ]
+    ],
+    "page": 110,
+    "zh": "【1】与 (ii) 的等价性正是定理【2】的内容。还要证明 (iii) 与【3】以及 (ii) 等价。先假设 (iii) 成立，证明由此可以推出 (ii)，从而也能推出【4】。"
+  },
+  {
+    "uid": "3-0189",
+    "kind": "p",
+    "en": "To show that 【1】 is bounded, we construct an open cover for 【2】 by defining 【3】 to be an open interval of radius 【4】 around each point 【5】. In the language of neighborhoods, 【6】. The open cover 【7】 then must have a finite subcover 【8】. Because 【9】 is contained in a finite union of bounded sets, 【10】 must itself be bounded.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sub><i>x</i></sub>"
+      ],
+      [
+        "1"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sub><i>x</i></sub>",
+        " = ",
+        "<i>V</i>",
+        " ",
+        "<sub>1</sub>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub><i>x</i></sub>",
+        ": ",
+        "<i>x</i>",
+        " ∈ ",
+        "<i>K</i>",
+        "}"
+      ],
+      [
+        {
+          "tex": "\\{O_{x_{1}},O_{x_{2}},\\ldots,O_{x_{n}}\\}"
+        }
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "page": 111,
+    "zh": "为了证明【1】有界，我们为【2】构造一个开覆盖。对每个【5】，令【3】为以该点为中心、半径为【4】的开区间。用邻域的记号来写，就是【6】。按假设，开覆盖【7】必有有限子覆盖【8】。由于【9】包含在有限多个有界集的并中，【10】本身也必定有界。"
+  },
+  {
+    "uid": "3-0190",
+    "kind": "p",
+    "en": "The proof that 【1】 is closed is more delicate, and we argue it by contradiction. Let 【2】 be a Cauchy sequence contained in 【3】 with 【4】. To show that 【5】 is closed, we must demonstrate that 【6】, so assume for contradiction that this is not the case. If 【7】, then every 【8】 is some positive distance away from 【9】. We now construct an open cover by taking 【10】 to be an interval of radius 【11】 around each point 【12】 in 【13】. Because we are assuming (iii), the resulting open cover 【14】 must have a finite subcover 【15】. The contradiction arises when we realize that, in the spirit of Example 【16】, this finite subcover cannot contain all of the elements of the sequence 【17】. To make this explicit, set 【18】 Because 【19】, we can certainly find a term 【20】 satisfying 【21】. But such a 【22】 must necessarily be excluded from each 【23】, meaning that 【24】 Thus our supposed subcover does not actually cover all of 【25】. This contradiction implies that 【26】, and hence 【27】 is closed and bounded.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "(",
+        "<i>y</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "lim ",
+        "<i>y</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " = ",
+        "<i>y</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>y</i>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "<i>y</i>",
+        " ∉ ",
+        "<i>K</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "<i>y</i>"
+      ],
+      [
+        "<i>O</i>",
+        " ",
+        "<sub><i>x</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\vert x - y\\vert /2"
+        }
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub><i>x</i></sub>",
+        ": ",
+        "<i>x</i>",
+        " ∈ ",
+        "<i>K</i>",
+        "}"
+      ],
+      [
+        {
+          "tex": "\\{O_{x_{1}},O_{x_{2}},\\ldots,O_{x_{n}}\\}"
+        }
+      ],
+      [
+        "<a href=\"#c3-FPar36\">3.3.7</a>"
+      ],
+      [
+        "(",
+        "<i>y</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\epsilon _{0} =\\min \\left \\{\\frac{\\vert x_{i} - y\\vert } {2}: 1 \\leq i \\leq n\\right \\}.}",
+          "id": "c3-Equt",
+          "num": ""
+        }
+      ],
+      [
+        "(",
+        "<i>y</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ") → ",
+        "<i>y</i>"
+      ],
+      [
+        "<i>y</i>",
+        " ",
+        "<sub><i>N</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\vert y_{N} - y\\vert <\\epsilon _{0}"
+        }
+      ],
+      [
+        "<i>y</i>",
+        " ",
+        "<sub><i>N</i></sub>"
+      ],
+      [
+        {
+          "tex": "O_{x_{i}}"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{y_{N}\\notin \\bigcup _{i=1}^{n}O_{ x_{i}}.}",
+          "id": "c3-Equu",
+          "num": ""
+        }
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>y</i>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "page": 111,
+    "zh": "要证明【1】是闭集，得多费一点心思。我们用反证法。设【2】为【3】中的柯西列，且【4】。要证明【5】是闭集，就须证明【6】。反设这一点不成立。若【7】，则每个【8】与【9】的距离都是正数。现在来构造一个开覆盖。对【13】中的每一点【12】，令【10】为以该点为中心、半径为【11】的开区间。由假设 (iii)，所得的开覆盖【14】必有有限子覆盖【15】。矛盾就出在这里。仿照例【16】的思路可以看出，这个有限子覆盖不可能包含数列【17】的所有项。具体地说，令【18】因为【19】，必能找到一项【20】满足【21】。但这样的【22】不属于任何一个【23】，也就是说，【24】于是这个所谓的子覆盖实际上并没有覆盖整个【25】。由此矛盾可知【26】，所以【27】既闭又有界。"
+  },
+  {
+    "uid": "3-0191",
+    "kind": "p",
+    "en": "The proof that (ii) implies (iii) is outlined in Exercise 【1】. To be historically accurate, it is this particular implication that is most appropriately referred to as the Heine–Borel Theorem.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar46\">3.3.9</a>"
+      ]
+    ],
+    "page": 111,
+    "zh": "习题【1】给出了由 (ii) 推出 (iii) 的证明提纲。从历史上看，把这一个推论称为海涅–博雷尔定理更为贴切。"
+  },
+  {
+    "uid": "3-0192",
+    "kind": "h3",
+    "en": "Exercises",
+    "id": "c3-Sec9",
+    "page": 111,
+    "zh": "习题"
+  },
+  {
+    "uid": "3-0193",
+    "kind": "head",
+    "en": "Exercise 3.3.1.",
+    "id": "c3-FPar38",
+    "page": 111,
+    "zh": "习题 3.3.1"
+  },
+  {
+    "uid": "3-0194",
+    "kind": "p",
+    "en": "Show that if 【1】 is compact and nonempty, then 【2】 and 【3】 both exist and are elements of 【4】.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "sup ",
+        "<i>K</i>"
+      ],
+      [
+        "inf ",
+        "<i>K</i>"
+      ],
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "page": 111,
+    "zh": "证明，若【1】是非空紧集，则【2】和【3】都存在，且都属于【4】。"
+  },
+  {
+    "uid": "3-0195",
+    "kind": "head",
+    "en": "Exercise 3.3.2.",
+    "id": "c3-FPar39",
+    "page": 111,
+    "zh": "习题 3.3.2"
+  },
+  {
+    "uid": "3-0196",
+    "kind": "p",
+    "en": "Decide which of the following sets are compact. For those that are not compact, show how Definition 【1】 breaks down. In other words, give an example of a sequence contained in the given set that does not possess a subsequence converging to a limit in the set.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar30\">3.3.1</a>"
+      ]
+    ],
+    "page": 111,
+    "zh": "判断下列哪些集合是紧集。对于不是紧集的集合，说明它在哪一点上不符合定义【1】。换句话说，请在给定的集合中举出一个数列，使它没有任何子列收敛到该集合中的点。"
+  },
+  {
+    "uid": "3-0197",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{N}"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 111,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0198",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{Q} \\cap [0,1]"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 111,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0199",
+    "kind": "p",
+    "en": "The Cantor set.",
+    "math": [],
+    "label": "(c)",
+    "page": 111,
+    "zh": "康托尔集。"
+  },
+  {
+    "uid": "3-0200",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\{1 + 1/2^{2} + 1/3^{2} + \\cdots + 1/n^{2}: n \\in N\\}"
+        }
+      ]
+    ],
+    "label": "(d)",
+    "page": 111,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0201",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\{1,1/2,2/3,3/4,4/5,\\ldots \\}"
+        }
+      ]
+    ],
+    "label": "(e)",
+    "page": 111,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0202",
+    "kind": "head",
+    "en": "Exercise 3.3.3.",
+    "id": "c3-FPar40",
+    "page": 112,
+    "zh": "习题 3.3.3"
+  },
+  {
+    "uid": "3-0203",
+    "kind": "p",
+    "en": "Prove the converse of Theorem 【1】 by showing that if a set 【2】 is closed and bounded, then it is compact.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar33\">3.3.4</a>"
+      ],
+      [
+        {
+          "tex": "K \\subseteq \\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 112,
+    "zh": "证明定理【1】的逆向推论，即若集合【2】既闭又有界，则它是紧集。"
+  },
+  {
+    "uid": "3-0204",
+    "kind": "head",
+    "en": "Exercise 3.3.4.",
+    "id": "c3-FPar41",
+    "page": 112,
+    "zh": "习题 3.3.4"
+  },
+  {
+    "uid": "3-0205",
+    "kind": "p",
+    "en": "Assume 【1】 is compact and 【2】 is closed. Decide if the following sets are definitely compact, definitely closed, both, or neither.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>F</i>"
+      ]
+    ],
+    "page": 112,
+    "zh": "设【1】是紧集，【2】是闭集。对下列集合，判断它一定是紧集、一定是闭集、两者都一定成立，还是两者都不能保证。"
+  },
+  {
+    "uid": "3-0206",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        "<i>K</i>",
+        " ∩ ",
+        "<i>F</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 112,
+    "zh": "【1】"
+  },
+  {
+    "uid": "3-0207",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        {
+          "tex": "\\overline{F^{c} \\cup K^{c}}"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 112,
+    "zh": "【1】"
+  },
+  {
+    "uid": "3-0208",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        {
+          "tex": "K\\setminus F =\\{ x \\in K: x\\notin F\\}"
+        }
+      ]
+    ],
+    "label": "(c)",
+    "page": 112,
+    "zh": "【1】"
+  },
+  {
+    "uid": "3-0209",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        {
+          "tex": "\\overline{K \\cap F^{c}}"
+        }
+      ]
+    ],
+    "label": "(d)",
+    "page": 112,
+    "zh": "【1】"
+  },
+  {
+    "uid": "3-0210",
+    "kind": "head",
+    "en": "Exercise 3.3.5.",
+    "id": "c3-FPar42",
+    "page": 112,
+    "zh": "习题 3.3.5"
+  },
+  {
+    "uid": "3-0211",
+    "kind": "p",
+    "en": "Decide whether the following propositions are true or false. If the claim is valid, supply a short proof, and if the claim is false, provide a counterexample.",
+    "math": [],
+    "page": 112,
+    "zh": "判断下列命题的真假。若为真，给出简短的证明；若为假，举出反例。"
+  },
+  {
+    "uid": "3-0212",
+    "kind": "p",
+    "en": "The arbitrary intersection of compact sets is compact.",
+    "math": [],
+    "label": "(a)",
+    "page": 112,
+    "zh": "任意一族紧集的交仍是紧集。"
+  },
+  {
+    "uid": "3-0213",
+    "kind": "p",
+    "en": "The arbitrary union of compact sets is compact.",
+    "math": [],
+    "label": "(b)",
+    "page": 112,
+    "zh": "任意一族紧集的并仍是紧集。"
+  },
+  {
+    "uid": "3-0214",
+    "kind": "p",
+    "en": "Let 【1】 be arbitrary, and let 【2】 be compact. Then, the intersection 【3】 is compact.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>A</i>",
+        " ∩ ",
+        "<i>K</i>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 112,
+    "zh": "设【1】为任意集合，【2】为紧集，则交集【3】也是紧集。"
+  },
+  {
+    "uid": "3-0215",
+    "kind": "p",
+    "en": "If 【1】 is a nested sequence of nonempty closed sets, then the intersection 【2】.",
+    "math": [
+      [
+        "<i>F</i>",
+        " ",
+        "<sub>1</sub>",
+        " ⊇ ",
+        "<i>F</i>",
+        " ",
+        "<sub>2</sub>",
+        " ⊇ ",
+        "<i>F</i>",
+        " ",
+        "<sub>3</sub>",
+        " ⊇ ",
+        "<i>F</i>",
+        " ",
+        "<sub>4</sub>",
+        " ⊇ ⋯"
+      ],
+      [
+        {
+          "tex": "\\bigcap _{n=1}^{\\infty }F_{n}\\neq \\emptyset"
+        }
+      ]
+    ],
+    "label": "(d)",
+    "page": 112,
+    "zh": "若【1】是由非空闭集组成的嵌套集合列，则【2】。"
+  },
+  {
+    "uid": "3-0216",
+    "kind": "head",
+    "en": "Exercise 3.3.6.",
+    "id": "c3-FPar43",
+    "page": 112,
+    "zh": "习题 3.3.6"
+  },
+  {
+    "uid": "3-0217",
+    "kind": "p",
+    "en": "This exercise is meant to illustrate the point made in the opening paragraph to Section 【1】. Verify that the following three statements are true if every blank is filled in with the word “finite.” Which are true if every blank is filled in with the word “compact”? Which are true if every blank is filled in with the word “closed”?",
+    "math": [
+      [
+        "<a href=\"#c3-Sec7\">3.3</a>"
+      ]
+    ],
+    "page": 112,
+    "zh": "这道题旨在说明第【1】节开头的观点。先在每个空格里填入“有限”二字，验证所得的三个命题都成立。若把各处都换成“紧”，哪些命题仍然成立？都换成“闭”又如何？"
+  },
+  {
+    "uid": "3-0218",
+    "kind": "p",
+    "en": "Every 【1】 set has a maximum.",
+    "math": [
+      [
+        {
+          "tex": "\\underline{\\mathrm{\\ \\ \\ \\ \\ \\ \\ }}"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 112,
+    "zh": "每个非空【1】集都有最大元。",
+    "erratum": "原书此处漏了“非空”这一条件。空集是有限集，却没有最大元。"
+  },
+  {
+    "uid": "3-0219",
+    "kind": "p",
+    "en": "If 【1】 and 【2】 are 【3】, then 【4】 is also 【5】.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        {
+          "tex": "\\underline{\\mathrm{\\ \\ \\ \\ \\ \\ \\ }}"
+        }
+      ],
+      [
+        {
+          "tex": "A + B =\\{ a + b: a \\in A,b \\in B\\}"
+        }
+      ],
+      [
+        {
+          "tex": "\\underline{\\mathrm{\\ \\ \\ \\ \\ \\ \\ }}"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 112,
+    "zh": "若【1】和【2】都是【3】集，则【4】也一定是【5】集。"
+  },
+  {
+    "uid": "3-0220",
+    "kind": "p",
+    "en": "If 【1】 is a collection of 【2】 sets with the property that every finite subcollection has a nonempty intersection, then 【3】 is nonempty as well.",
+    "math": [
+      [
+        "{",
+        "<i>A</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ": ",
+        "<i>n</i>",
+        " ∈ ",
+        "<b>N</b>",
+        "}"
+      ],
+      [
+        {
+          "tex": "\\underline{\\mathrm{\\ \\ \\ \\ \\ \\ \\ }}"
+        }
+      ],
+      [
+        {
+          "tex": "\\bigcap _{n=1}^{\\infty }A_{n}"
+        }
+      ]
+    ],
+    "label": "(c)",
+    "page": 112,
+    "zh": "若【1】是一族【2】集，且每个有限子族的交都非空，则【3】也必定非空。"
+  },
+  {
+    "uid": "3-0221",
+    "kind": "head",
+    "en": "Exercise 3.3.7.",
+    "id": "c3-FPar44",
+    "page": 112,
+    "zh": "习题 3.3.7"
+  },
+  {
+    "uid": "3-0222",
+    "kind": "p",
+    "en": "As some more evidence of the surprising nature of the Cantor set, follow these steps to show that the sum 【1】 is equal to the closed interval 【2】. (Keep in mind that 【3】 has zero length and contains no intervals.)",
+    "math": [
+      [
+        {
+          "tex": "C + C =\\{ x + y: x,y \\in C\\}"
+        }
+      ],
+      [
+        "[0, 2]"
+      ],
+      [
+        "<i>C</i>"
+      ]
+    ],
+    "page": 112,
+    "zh": "康托尔集还有一个惊人的性质。按照以下步骤，证明和集【1】恰好等于闭区间【2】。（回想一下，【3】的长度为零，且不包含任何长度大于零的区间。）"
+  },
+  {
+    "uid": "3-0223",
+    "kind": "p",
+    "en": "Because 【1】, 【6】, so we only need to prove the reverse inclusion 【2】. Thus, given 【3】, we must find two elements 【4】 satisfying 【5】.",
+    "math": [
+      [
+        "<i>C</i>",
+        " ⊆ [0, 1]"
+      ],
+      [
+        "[0, 2] ⊆ { ",
+        "<i>x</i>",
+        " + ",
+        "<i>y</i>",
+        ": ",
+        "<i>x</i>",
+        ", ",
+        "<i>y</i>",
+        " ∈ ",
+        "<i>C</i>",
+        "}"
+      ],
+      [
+        "<i>s</i>",
+        " ∈ [0, 2]"
+      ],
+      [
+        "<i>x</i>",
+        ", ",
+        "<i>y</i>",
+        " ∈ ",
+        "<i>C</i>"
+      ],
+      [
+        {
+          "tex": "x + y = s"
+        }
+      ],
+      [
+        "<i>C</i>",
+        " + ",
+        "<i>C</i>",
+        " ⊆ [0, 2]"
+      ]
+    ],
+    "page": 112,
+    "zh": "因为【1】，故【6】。我们只须证明反向的包含关系【2】。也就是说，任给【3】，我们得找到【4】使得【5】。"
+  },
+  {
+    "uid": "3-0224",
+    "kind": "p",
+    "en": "Show that there exist 【1】 for which 【2】. Show in general that, for an arbitrary 【3】, we can always find 【4】 for which 【5】.",
+    "math": [
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>",
+        ", ",
+        "<i>y</i>",
+        " ",
+        "<sub>1</sub>",
+        " ∈ ",
+        "<i>C</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        {
+          "tex": "x_{1} + y_{1} = s"
+        }
+      ],
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ", ",
+        "<i>y</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∈ ",
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        {
+          "tex": "x_{n} + y_{n} = s"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 112,
+    "zh": "证明存在【1】使得【2】。更一般地，证明对任意【3】，总能找到【4】使得【5】。"
+  },
+  {
+    "uid": "3-0225",
+    "kind": "p",
+    "en": "Keeping in mind that the sequences 【1】 and 【2】 do not necessarily converge, show how they can nevertheless be used to produce the desired 【3】 and 【4】 in 【5】 satisfying 【6】.",
+    "math": [
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "(",
+        "<i>y</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>y</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        {
+          "tex": "x + y = s"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 113,
+    "zh": "注意，数列【1】和【2】未必收敛。说明怎样仍可利用这两个数列找出所需的【3】和【4】，使它们属于【5】且满足【6】。"
+  },
+  {
+    "uid": "3-0226",
+    "kind": "head",
+    "en": "Exercise 3.3.8.",
+    "id": "c3-FPar45",
+    "page": 113,
+    "zh": "习题 3.3.8"
+  },
+  {
+    "uid": "3-0227",
+    "kind": "p",
+    "en": "Let 【1】 and 【2】 be nonempty compact sets, and define 【3】 This turns out to be a reasonable definition for the distance between 【4】 and 【5】.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>L</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{d =\\inf \\{ \\vert x - y\\vert: x \\in K\\text{ 且 }y \\in L\\}.}",
+          "id": "c3-Equv",
+          "num": ""
+        }
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>L</i>"
+      ]
+    ],
+    "page": 113,
+    "zh": "设【1】和【2】为两个非空紧集，定义【3】这样就给出了【4】与【5】之间距离的一个合理定义。"
+  },
+  {
+    "uid": "3-0228",
+    "kind": "p",
+    "en": "If 【1】 and 【2】 are disjoint, show 【3】 and that 【4】 for some 【5】 and 【6】.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>L</i>"
+      ],
+      [
+        "<i>d</i>",
+        " &gt; 0"
+      ],
+      [
+        {
+          "tex": "d = \\vert x_{0} - y_{0}\\vert"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>0</sub>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "<i>y</i>",
+        " ",
+        "<sub>0</sub>",
+        " ∈ ",
+        "<i>L</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 113,
+    "zh": "若【1】与【2】不相交，证明【3】，并且存在【5】和【6】使得【4】。"
+  },
+  {
+    "uid": "3-0229",
+    "kind": "p",
+    "en": "Show that it’s possible to have 【1】 if we assume only that the disjoint sets 【2】 and 【3】 are closed.",
+    "math": [
+      [
+        "<i>d</i>",
+        " = 0"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>L</i>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 113,
+    "zh": "证明若只假设两个不相交的集合【2】和【3】是闭集，就可能出现【1】的情形。"
+  },
+  {
+    "uid": "3-0230",
+    "kind": "head",
+    "en": "Exercise 3.3.9.",
+    "id": "c3-FPar46",
+    "page": 113,
+    "zh": "习题 3.3.9"
+  },
+  {
+    "uid": "3-0231",
+    "kind": "p",
+    "en": "Follow these steps to prove the final implication in Theorem 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar37\">3.3.8</a>"
+      ]
+    ],
+    "page": 113,
+    "zh": "按以下步骤证明定理【1】中最后一个尚待证明的推论。"
+  },
+  {
+    "uid": "3-0232",
+    "kind": "p",
+    "en": "Assume 【1】 satisfies 【2】 and (ii), and let 【3】 be an open cover for 【4】. For contradiction, let’s assume that no finite subcover exists. Let 【5】 be a closed interval containing 【6】.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "(i)"
+      ],
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub><i>λ</i></sub>",
+        ": ",
+        "<i>λ</i>",
+        " ∈ ",
+        "<i>Λ</i>",
+        "}"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>0</sub>"
+      ],
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "page": 113,
+    "zh": "设【1】满足【2】和 (ii)，并设【3】为【4】的一个开覆盖。用反证法，假设该覆盖没有有限子覆盖。取一个包含【6】的闭区间【5】。"
+  },
+  {
+    "uid": "3-0233",
+    "kind": "p",
+    "en": "Show that there exists a nested sequence of closed intervals 【1】 with the property that, for each 【2】, 【4】 cannot be finitely covered and 【3】.",
+    "math": [
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>0</sub>",
+        " ⊇ ",
+        "<i>I</i>",
+        " ",
+        "<sub>1</sub>",
+        " ⊇ ",
+        "<i>I</i>",
+        " ",
+        "<sub>2</sub>",
+        " ⊇ ⋯"
+      ],
+      [
+        "<i>n</i>"
+      ],
+      [
+        {
+          "tex": "\\lim \\vert I_{n}\\vert = 0"
+        }
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∩ ",
+        "<i>K</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 113,
+    "zh": "证明存在一列依次嵌套的闭区间【1】，使得对每个【2】，【4】都无法用原覆盖中的有限多个开集覆盖，并且【3】。"
+  },
+  {
+    "uid": "3-0234",
+    "kind": "p",
+    "en": "Argue that there exists an 【1】 such that 【2】 for all 【3】.",
+    "math": [
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>n</i>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 113,
+    "zh": "说明存在一点【1】，使得对所有【3】都有【2】。"
+  },
+  {
+    "uid": "3-0235",
+    "kind": "p",
+    "en": "Because 【1】, there must exist an open set 【2】 from the original collection that contains 【3】 as an element. Explain how this leads to the desired contradiction.",
+    "math": [
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>K</i>"
+      ],
+      [
+        {
+          "tex": "O_{\\lambda _{0}}"
+        }
+      ],
+      [
+        "<i>x</i>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 113,
+    "zh": "因为【1】，原覆盖中必有一个开集【2】含有【3】。解释怎样由此得出所要的矛盾。"
+  },
+  {
+    "uid": "3-0236",
+    "kind": "head",
+    "en": "Exercise 3.3.10.",
+    "id": "c3-FPar47",
+    "page": 113,
+    "zh": "习题 3.3.10"
+  },
+  {
+    "uid": "3-0237",
+    "kind": "p",
+    "en": "Here is an alternate proof to the one given in Exercise 【1】 for the final implication in the Heine–Borel Theorem.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar46\">3.3.9</a>"
+      ]
+    ],
+    "page": 113,
+    "zh": "习题【1】给出了海涅–博雷尔定理中最后一个推论的证法。下面再给出一种证法。"
+  },
+  {
+    "uid": "3-0238",
+    "kind": "p",
+    "en": "Consider the special case where 【1】 is a closed interval. Let 【2】 be an open cover for 【3】 and define 【4】 to be the set of all 【5】 such that 【6】 has a finite subcover from 【7】.",
+    "math": [
+      [
+        "<i>K</i>"
+      ],
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub><i>λ</i></sub>",
+        ": ",
+        "<i>λ</i>",
+        " ∈ ",
+        "<i>Λ</i>",
+        "}"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>S</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ [",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>x</i>",
+        "]"
+      ],
+      [
+        "{",
+        "<i>O</i>",
+        " ",
+        "<sub><i>λ</i></sub>",
+        ": ",
+        "<i>λ</i>",
+        " ∈ ",
+        "<i>Λ</i>",
+        "}"
+      ]
+    ],
+    "page": 113,
+    "zh": "先考虑【1】是闭区间这一特例。设【2】为【3】的一个开覆盖，令【4】为所有满足如下条件的【5】所成的集合，即【6】可被【7】中的有限多个开集覆盖。"
+  },
+  {
+    "uid": "3-0239",
+    "kind": "p",
+    "en": "Argue that 【1】 is nonempty and bounded, and thus 【2】 exists.",
+    "math": [
+      [
+        "<i>S</i>"
+      ],
+      [
+        "<i>s</i>",
+        " = sup ",
+        "<i>S</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 113,
+    "zh": "说明【1】非空且有界，因而【2】存在。"
+  },
+  {
+    "uid": "3-0240",
+    "kind": "p",
+    "en": "Now show 【1】, which implies 【2】 has a finite subcover.",
+    "math": [
+      [
+        "<i>s</i>",
+        " = ",
+        "<i>b</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ]
+    ],
+    "label": "(b)",
+    "page": 113,
+    "zh": "现在证明【1】，并由此说明【2】有有限子覆盖。"
+  },
+  {
+    "uid": "3-0241",
+    "kind": "p",
+    "en": "Finally, prove the theorem for an arbitrary closed and bounded set 【1】.",
+    "math": [
+      [
+        "<i>K</i>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 113,
+    "zh": "最后，对任意有界闭集【1】证明这一定理。"
+  },
+  {
+    "uid": "3-0242",
+    "kind": "head",
+    "en": "Exercise 3.3.11.",
+    "id": "c3-FPar48",
+    "page": 113,
+    "zh": "习题 3.3.11"
+  },
+  {
+    "uid": "3-0243",
+    "kind": "p",
+    "en": "Consider each of the sets listed in Exercise 【1】. For each one that is not compact, find an open cover for which there is no finite subcover.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar39\">3.3.2</a>"
+      ]
+    ],
+    "page": 113,
+    "zh": "考察习题【1】中列出的各个集合。对其中每个非紧集，找出一个没有有限子覆盖的开覆盖。"
+  },
+  {
+    "uid": "3-0244",
+    "kind": "head",
+    "en": "Exercise 3.3.12.",
+    "id": "c3-FPar49",
+    "page": 113,
+    "zh": "习题 3.3.12"
+  },
+  {
+    "uid": "3-0245",
+    "kind": "p",
+    "en": "Using the concept of open covers (and explicitly avoiding the Bolzano–Weierstrass Theorem), prove that every bounded infinite set has a limit point.",
+    "math": [],
+    "page": 113,
+    "zh": "利用开覆盖的概念，证明每个有界无限集都有极限点。证明时不要使用波尔查诺–魏尔斯特拉斯定理。"
+  },
+  {
+    "uid": "3-0246",
+    "kind": "head",
+    "en": "Exercise 3.3.13.",
+    "id": "c3-FPar50",
+    "page": 113,
+    "zh": "习题 3.3.13"
+  },
+  {
+    "uid": "3-0247",
+    "kind": "p",
+    "en": "Let’s call a set clompact if it has the property that every closed cover (i.e., a cover consisting of closed sets) admits a finite subcover. Describe all of the clompact subsets of 【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 113,
+    "zh": "若一个集合的每个闭覆盖（即由闭集组成的覆盖）都有有限子覆盖，我们就暂称它为“闭紧集”（clompact）。描述【1】的所有“闭紧”子集。"
+  },
+  {
+    "uid": "3-0248",
+    "kind": "h2",
+    "en": "3.4 Perfect Sets and Connected Sets",
+    "id": "s3.4",
+    "source_id": "Sec10",
+    "page": 114,
+    "zh": "完全集与连通集"
+  },
+  {
+    "uid": "3-0249",
+    "kind": "p",
+    "en": "One of the underlying goals of topology is to strip away all of the extraneous information that comes with our intuitive picture of the real numbers and isolate just those properties that are responsible for the phenomenon we are studying. For example, we were quick to observe that any closed interval is a compact set. The content of Theorem 【1】, however, is that the compactness of a closed interval has nothing to do with the fact that the set is an interval but is a consequence of the set being bounded and closed. In Chapter 【2】, we argued that the set of real numbers between 【3】 and 【4】 is an uncountable set. This turns out to be the case for any nonempty closed set that does not contain isolated points.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar33\">3.3.4</a>"
+      ],
+      [
+        "<a href=\"#ch1\">1</a>"
+      ],
+      [
+        "0"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "page": 114,
+    "zh": "拓扑学的基本目标之一，是从我们对实数的直观认识中剔除一切多余的信息，只留下与所研究的现象有关的性质。例如，我们不难看出闭区间是紧集。定理【1】却进一步告诉我们，闭区间之所以紧，与它是不是区间无关，关键只在于它有界且闭。第【2】章指出，【3】与【4】之间的实数组成的集合不可数。原来，每个没有孤立点的非空闭集也都不可数。"
+  },
+  {
+    "uid": "3-0250",
+    "kind": "h3",
+    "en": "Perfect Sets",
+    "id": "c3-Sec11",
+    "page": 114,
+    "zh": "完全集"
+  },
+  {
+    "uid": "3-0251",
+    "kind": "head",
+    "en": "Definition 3.4.1.",
+    "id": "c3-FPar51",
+    "page": 114,
+    "zh": "定义 3.4.1"
+  },
+  {
+    "uid": "3-0252",
+    "kind": "p",
+    "en": "A set 【1】 is perfect if it is closed and contains no isolated points.",
+    "math": [
+      [
+        {
+          "tex": "P \\subseteq \\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 114,
+    "zh": "若集合【1】是闭集且不含孤立点，就称它为完全集。"
+  },
+  {
+    "uid": "3-0253",
+    "kind": "p",
+    "en": "Closed intervals (other than the singleton sets 【1】 serve as the most obvious class of perfect sets, but there are more interesting examples.",
+    "math": [
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>a</i>",
+        "]"
+      ]
+    ],
+    "page": 114,
+    "zh": "最容易想到的一类完全集是闭区间（单点集 【1】 除外），不过还有更有趣的例子。"
+  },
+  {
+    "uid": "3-0254",
+    "kind": "head",
+    "en": "Example 3.4.2 (Cantor Set).",
+    "id": "c3-FPar52",
+    "page": 114,
+    "zh": "例 3.4.2（康托尔集）"
+  },
+  {
+    "uid": "3-0255",
+    "kind": "p",
+    "en": "It is not too hard to see that the Cantor set is perfect. In Section 【1】, we defined the Cantor set as the intersection 【2】 where each 【3】 is a finite union of closed intervals. By Theorem 【4】, each 【5】 is closed, and by the same theorem, 【6】 is closed as well. It remains to show that no point in 【7】 is isolated.",
+    "math": [
+      [
+        "<a href=\"#c3-Sec1\">3.1</a>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{C =\\bigcap _{ n=0}^{\\infty }C_{ n},}",
+          "id": "c3-Equw",
+          "num": ""
+        }
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<a href=\"#c3-FPar14\">3.2.14</a>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>"
+      ]
+    ],
+    "page": 114,
+    "zh": "不难看出康托尔集是完全集。在第【1】节，我们把康托尔集定义为交集【2】其中每个【3】都是有限多个闭区间的并。由定理【4】，每个【5】都是闭集，再由同一定理可知，【6】也是闭集。只须再证明【7】没有孤立点。"
+  },
+  {
+    "uid": "3-0256",
+    "kind": "p",
+    "en": "Let 【1】 be arbitrary. To convince ourselves that 【2】 is not isolated, we must construct a sequence 【3】 of points in 【4】, different from 【5】, that converges to 【6】. From our earlier discussion, we know that 【7】 at least contains the endpoints of the intervals that make up each 【8】. In Exercise 【9】, we sketch the argument that these are all that is needed to construct 【10】.",
+    "math": [
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>C</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>C</i>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<a href=\"#c3-FPar60\">3.4.3</a>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ]
+    ],
+    "page": 114,
+    "zh": "任取【1】。为了证明【2】不是孤立点，我们要构造一个数列【3】，使各项都属于【4】且异于【5】，而整个数列收敛于【6】。由先前的讨论可知，【7】至少包含构成每个【8】的各区间的所有端点。习题【9】给出了利用这些端点构造【10】的步骤。"
+  },
+  {
+    "uid": "3-0257",
+    "kind": "p",
+    "en": "One argument for the uncountability of the Cantor set was presented in Section 【1】. Another, perhaps more satisfying, argument for the same conclusion can be obtained from the next theorem.",
+    "math": [
+      [
+        "<a href=\"#c3-Sec1\">3.1</a>"
+      ]
+    ],
+    "page": 114,
+    "zh": "第【1】节曾给出康托尔集不可数的一个论证。从下面这条定理还可以得出另一个或许更令人满意的论证。"
+  },
+  {
+    "uid": "3-0258",
+    "kind": "head",
+    "en": "Theorem 3.4.3.",
+    "id": "c3-FPar53",
+    "page": 114,
+    "zh": "定理 3.4.3"
+  },
+  {
+    "uid": "3-0259",
+    "kind": "p",
+    "en": "A nonempty perfect set is uncountable.",
+    "math": [],
+    "page": 114,
+    "zh": "非空完全集不可数。"
+  },
+  {
+    "uid": "3-0260",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-259",
+    "page": 114,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0261",
+    "kind": "p",
+    "en": "If 【1】 is perfect and nonempty, then it must be infinite because otherwise it would consist only of isolated points. Let’s assume, for contradiction, that 【2】 is countable. Thus, we can write 【3】 where every element of 【4】 appears on this list. The idea is to construct a sequence of nested compact sets 【5】, all contained in 【6】, with the property that 【7】. Some care must be taken to ensure that each 【8】 is nonempty, for then we can use Theorem 【9】 to produce an 【10】 that cannot be on the list 【11】.",
+    "math": [
+      [
+        "<i>P</i>"
+      ],
+      [
+        "<i>P</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{P =\\{ x_{1},x_{2},x_{3},\\ldots \\},}",
+          "id": "c3-Equx",
+          "num": ""
+        }
+      ],
+      [
+        "<i>P</i>"
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>P</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>",
+        " ∉ ",
+        "<i>K</i>",
+        " ",
+        "<sub>2</sub>",
+        ", ",
+        "<i>x</i>",
+        " ",
+        "<sub>2</sub>",
+        " ∉ ",
+        "<i>K</i>",
+        " ",
+        "<sub>3</sub>",
+        ", ",
+        "<i>x</i>",
+        " ",
+        "<sub>3</sub>",
+        " ∉ ",
+        "<i>K</i>",
+        " ",
+        "<sub>4</sub>",
+        ", …"
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<a href=\"#c3-FPar34\">3.3.5</a>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{x \\in \\bigcap _{n=1}^{\\infty }K_{ n} \\subseteq P}",
+          "id": "c3-Equy",
+          "num": ""
+        }
+      ],
+      [
+        "{",
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>",
+        ", ",
+        "<i>x</i>",
+        " ",
+        "<sub>2</sub>",
+        ", ",
+        "<i>x</i>",
+        " ",
+        "<sub>3</sub>",
+        ", …}"
+      ]
+    ],
+    "page": 114,
+    "zh": "若【1】是非空完全集，它就必定是无穷集，否则它的每一点都是孤立点。用反证法，假设【2】可数。于是可以写成【3】其中【4】的每个元素都出现在这张表里。我们的想法是构造一列嵌套的紧集【5】，它们都包含在【6】中，且满足【7】。要特别小心地保证每个【8】都非空，这样才能利用定理【9】得到一点【10】它不可能出现在表【11】中。"
+  },
+  {
+    "uid": "3-0262",
+    "kind": "p",
+    "en": "Let 【1】 be a closed interval that contains 【2】 in its interior (【3】 is not an endpoint of 【4】). Now, 【5】 is not isolated, so there exists some other point 【6】 that is also in the interior of 【7】. Construct a closed interval 【8】, centered on 【9】, so that 【10】 but 【11】. More explicitly, if 【12】, let 【13】 Then, the interval 【14】 has the desired properties.",
+    "math": [
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>y</i>",
+        " ",
+        "<sub>2</sub>",
+        " ∈ ",
+        "<i>P</i>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        "<i>y</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>2</sub>",
+        " ⊆ ",
+        "<i>I</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>",
+        " ∉ ",
+        "<i>I</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>1</sub>",
+        " = [",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\epsilon =\\min \\{ y_{2} - a,b - y_{2},\\vert x_{1} - y_{2}\\vert \\}.}",
+          "id": "c3-Equz",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "I_{2} = [y_{2} -\\epsilon /2,y_{2} +\\epsilon /2]"
+        }
+      ]
+    ],
+    "page": 115,
+    "zh": "取闭区间 【1】，使 【2】 位于它的内部（即 【3】 不是 【4】 的端点）。由于 【5】 不是孤立点，还存在另一个点 【6】，也在 【7】 的内部。以 【9】 为中心构造闭区间 【8】，使得 【10】 且 【11】。具体地说，若 【12】，就令 【13】 于是区间 【14】 正合要求。"
+  },
+  {
+    "uid": "3-0263",
+    "kind": "figure",
+    "en": "3_Figb",
+    "key": "3_Figb",
+    "id": "c3-Figb",
+    "page": 115,
+    "figure": {
+      "page": 115,
+      "box": [
+        35,
+        251,
+        405,
+        321
+      ],
+      "src": "assets/figures/p115-251.png",
+      "html": "",
+      "epub": "3_Figb",
+      "alt": "在第一个区间内部选取第二个闭区间",
+      "width": 207.5
+    }
+  },
+  {
+    "uid": "3-0264",
+    "kind": "p",
+    "en": "This process can be continued. Because 【1】 is not isolated, there must exist another point 【2】 in the interior of 【3】, and we may insist that 【4】. Now, construct 【5】 centered on 【6】 and small enough so that 【7】 and 【8】. Observe that 【9】 because this intersection contains at least 【10】.",
+    "math": [
+      [
+        "<i>y</i>",
+        " ",
+        "<sub>2</sub>",
+        " ∈ ",
+        "<i>P</i>"
+      ],
+      [
+        "<i>y</i>",
+        " ",
+        "<sub>3</sub>",
+        " ∈ ",
+        "<i>P</i>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        "<i>y</i>",
+        " ",
+        "<sub>3</sub>",
+        " ≠ ",
+        "<i>x</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>3</sub>"
+      ],
+      [
+        "<i>y</i>",
+        " ",
+        "<sub>3</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>2</sub>",
+        " ∉ ",
+        "<i>I</i>",
+        " ",
+        "<sub>3</sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>3</sub>",
+        " ⊆ ",
+        "<i>I</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>3</sub>",
+        " ∩ ",
+        "<i>P</i>",
+        " ≠ ∅"
+      ],
+      [
+        "<i>y</i>",
+        " ",
+        "<sub>3</sub>"
+      ]
+    ],
+    "page": 115,
+    "zh": "可以把这个过程继续下去。因为【1】不是孤立点，在【3】的内部必有另一点【2】，且还可以要求【4】。现在，以【6】为中心构造足够小的闭区间【5】，使得【7】且【8】。注意【9】，因为这个交集至少包含点【10】。"
+  },
+  {
+    "uid": "3-0265",
+    "kind": "p",
+    "en": "If we carry out this construction inductively, the result is a sequence of closed intervals 【1】 satisfying",
+    "math": [
+      [
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ]
+    ],
+    "page": 115,
+    "zh": "依此递推，就得到满足下列条件的一列闭区间【1】。"
+  },
+  {
+    "uid": "3-0266",
+    "kind": "p",
+    "en": "【1】,",
+    "math": [
+      [
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i>+1</sub>",
+        " ⊆ ",
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ]
+    ],
+    "label": "(i)",
+    "page": 115,
+    "zh": "【1】；"
+  },
+  {
+    "uid": "3-0267",
+    "kind": "p",
+    "en": "【1】, and",
+    "math": [
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∉ ",
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i>+1</sub>"
+      ]
+    ],
+    "label": "(ii)",
+    "page": 115,
+    "zh": "【1】；"
+  },
+  {
+    "uid": "3-0268",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "I_{n} \\cap P\\neq \\emptyset"
+        }
+      ]
+    ],
+    "label": "(iii)",
+    "page": 115,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0269",
+    "kind": "p",
+    "en": "To finish the proof, we let 【1】 For each 【2】, we have that 【3】 is closed because it is the intersection of closed sets, and bounded because it is contained in the bounded set 【4】. Hence, 【5】 is compact. By construction, 【6】 is not empty and 【7】. Thus, we can employ the Nested Compact Set Property (Theorem 【8】) to conclude that the intersection 【9】 But each 【10】 is a subset of 【11】, and the fact that 【12】 leads to the conclusion that 【13】, which is the sought-after contradiction.",
+    "math": [
+      [
+        {
+          "tex": "K_{n} = I_{n} \\cap P"
+        }
+      ],
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i>+1</sub>",
+        " ⊆ ",
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<a href=\"#c3-FPar34\">3.3.5</a>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\bigcap _{n=1}^{\\infty }K_{ n}\\neq \\emptyset.}",
+          "id": "c3-Equaa",
+          "num": ""
+        }
+      ],
+      [
+        "<i>K</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>P</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∉ ",
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i>+1</sub>"
+      ],
+      [
+        {
+          "tex": "\\bigcap _{n=1}^{\\infty }K_{n} =\\emptyset"
+        }
+      ]
+    ],
+    "page": 115,
+    "zh": "为完成证明，令【1】。对每个【2】，【3】是闭集的交，因而是闭集，又因为它包含于有界集【4】中，所以也有界。于是【5】是紧集。按构造，【6】非空且【7】。因此，可以利用紧集套性质（定理【8】）断定【9】但是每个【10】都是【11】的子集，又因为【12】，所以必有【13】。这正是我们要找的矛盾。"
+  },
+  {
+    "uid": "3-0270",
+    "kind": "h3",
+    "en": "Connected Sets",
+    "id": "c3-Sec12",
+    "page": 116,
+    "zh": "连通集"
+  },
+  {
+    "uid": "3-0271",
+    "kind": "p",
+    "en": "Although the two open intervals 【1】 and 【2】 have the limit point 【3】 in common, there is still some space between them in the sense that no limit point of one of these intervals is actually contained in the other. Said another way, the closure of 【4】 (see Definition 【5】) is disjoint from 【6】, and the closure of 【7】 does not intersect 【8】. Notice that this same observation cannot be made about 【9】 and 【10】, even though these latter sets are disjoint.",
+    "math": [
+      [
+        "(1, 2)"
+      ],
+      [
+        "(2, 5)"
+      ],
+      [
+        "<i>x</i>",
+        " = 2"
+      ],
+      [
+        "(1, 2)"
+      ],
+      [
+        "<a href=\"#c3-FPar11\">3.2.11</a>"
+      ],
+      [
+        "(2, 5)"
+      ],
+      [
+        "(2, 5)"
+      ],
+      [
+        "(1, 2)"
+      ],
+      [
+        "(1, 2]"
+      ],
+      [
+        "(2, 5)"
+      ]
+    ],
+    "page": 116,
+    "zh": "两个开区间【1】和【2】虽然有共同的极限点【3】，却仍可说彼此之间留有空隙，因为一个区间的极限点都不属于另一个区间。换句话说，【4】的闭包（见定义【5】）与【6】不相交，【7】的闭包也与【8】不相交。注意，【9】和【10】虽也互不相交，却没有这个性质。"
+  },
+  {
+    "uid": "3-0272",
+    "kind": "head",
+    "en": "Definition 3.4.4.",
+    "id": "c3-FPar54",
+    "page": 116,
+    "zh": "定义 3.4.4"
+  },
+  {
+    "uid": "3-0273",
+    "kind": "p",
+    "en": "Two nonempty sets 【1】 are separated if 【2】 and 【3】 are both empty. A set 【4】 is disconnected if it can be written as 【5】, where 【6】 and 【7】 are nonempty separated sets.",
+    "math": [
+      [
+        {
+          "tex": "A,B \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\overline{A} \\cap B"
+        }
+      ],
+      [
+        {
+          "tex": "A \\cap \\overline{B}"
+        }
+      ],
+      [
+        {
+          "tex": "E \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>E</i>",
+        " = ",
+        "<i>A</i>",
+        " ∪ ",
+        "<i>B</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ]
+    ],
+    "page": 116,
+    "zh": "对于两个非空集合【1】，若【2】与【3】均为空集，就称这两个集合相互分离。若集合【4】可写成【5】，其中【6】和【7】是两个相互分离的非空集合，就称它不连通。"
+  },
+  {
+    "uid": "3-0274",
+    "kind": "p",
+    "en": "A set that is not disconnected is called a connected set.",
+    "math": [],
+    "page": 116,
+    "zh": "凡不满足上述不连通条件的集合，都称为连通集。"
+  },
+  {
+    "uid": "3-0275",
+    "kind": "head",
+    "en": "Example 3.4.5.",
+    "id": "c3-FPar55",
+    "page": 116,
+    "zh": "例 3.4.5"
+  },
+  {
+    "uid": "3-0276",
+    "kind": "p",
+    "en": "If we let 【1】 and 【2】, then it is not difficult to verify that 【3】 is disconnected. Notice that the sets 【4】 and 【5】 are not separated because 【6】 is not empty. This should be comforting. The union 【7】 is equal to the interval 【8】, which better not qualify as a disconnected set. We will prove in a moment that every interval is a connected subset of 【9】 and vice versa.",
+    "math": [
+      [
+        "<i>A</i>",
+        " = (1, 2)"
+      ],
+      [
+        "<i>B</i>",
+        " = (2, 5)"
+      ],
+      [
+        "<i>E</i>",
+        " = (1, 2) ∪ (2, 5)"
+      ],
+      [
+        "<i>C</i>",
+        " = (1, 2]"
+      ],
+      [
+        "<i>D</i>",
+        " = (2, 5)"
+      ],
+      [
+        {
+          "tex": "C \\cap \\overline{D} =\\{ 2\\}"
+        }
+      ],
+      [
+        "<i>C</i>",
+        " ∪ ",
+        "<i>D</i>"
+      ],
+      [
+        "(1, 5)"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "label": "(i)",
+    "page": 116,
+    "zh": "令【1】，【2】，不难验证【3】不连通。注意，【4】与【5】并不分离，因为【6】非空。这就令人放心了。它们的并【7】恰好是区间【8】，按理说它总该是连通的。我们马上就会证明，每个区间都是【9】中的连通子集，反之亦然。"
+  },
+  {
+    "uid": "3-0277",
+    "kind": "p",
+    "en": "Let’s show that the set of rational numbers is disconnected. If we let 【1】 then we certainly have 【2】. The fact that 【3】 implies (by the Order Limit Theorem) that any limit point of 【4】 will necessarily fall in 【5】. Because this is disjoint from 【6】, we get 【7】. We can similarly show that 【8】, which implies that 【9】 and 【10】 are separated.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{A = \\mathbf{Q} \\cap (-\\infty,\\sqrt{2})\\quad \\text{ 和 }\\quad B = \\mathbf{Q} \\cap (\\sqrt{2},\\infty ),}",
+          "id": "c3-Equab",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q} = A \\cup B"
+        }
+      ],
+      [
+        {
+          "tex": "A \\subseteq (-\\infty,\\sqrt{2})"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "(-\\infty,\\sqrt{2}]"
+        }
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        {
+          "tex": "\\overline{A} \\cap B =\\emptyset"
+        }
+      ],
+      [
+        {
+          "tex": "A \\cap \\overline{B} =\\emptyset"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ]
+    ],
+    "label": "(ii)",
+    "page": 116,
+    "zh": "现在来证明有理数集不连通。令【1】显然有【2】。由于【3】，由极限的保序定理可知，【4】的每个极限点必落在【5】中。而这个区间与【6】不相交，于是【7】。我们同样可以证明【8】，这意味着【9】和【10】相互分离。"
+  },
+  {
+    "uid": "3-0278",
+    "kind": "p",
+    "en": "The definition of connected is stated as the negation of disconnected, but a little care with the logical negation of the quantifiers in Definition 【1】 results in a positive characterization of connectedness. Essentially, a set 【2】 is connected if, no matter how it is partitioned into two nonempty disjoint sets, it is always possible to show that at least one of the sets contains a limit point of the other.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar54\">3.4.4</a>"
+      ],
+      [
+        "<i>E</i>"
+      ]
+    ],
+    "page": 116,
+    "zh": "我们把“连通”定义为“不连通”的否定。不过，只要留意怎样否定定义【1】中的量词，就能从正面刻画连通性。粗略地说，集合【2】连通，当且仅当无论怎样把它分成两个互不相交的非空集合，总有一个集合包含另一个集合的某个极限点。"
+  },
+  {
+    "uid": "3-0279",
+    "kind": "head",
+    "en": "Theorem 3.4.6.",
+    "id": "c3-FPar56",
+    "page": 116,
+    "zh": "定理 3.4.6"
+  },
+  {
+    "uid": "3-0280",
+    "kind": "p",
+    "en": "A set 【1】 is connected if and only if, for all nonempty disjoint sets A and 【2】 satisfying 【3】, there always exists a convergent sequence 【4】 with 【5】 contained in one of A or 【6】, and 【7】 an element of the other.",
+    "math": [
+      [
+        {
+          "tex": "E \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        "<i>E</i>",
+        " = A ∪ ",
+        "<i>B</i>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ) → ",
+        "<i>x</i>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " )"
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        "<i>x</i>"
+      ]
+    ],
+    "page": 116,
+    "zh": "集合【1】是连通集，当且仅当对任意两个非空且互不相交的集合 A 和【2】，只要【3】，就总能找到收敛数列【4】，使得【5】的各项全都属于 A 和【6】之中的一个集合，而极限【7】属于另一个集合。"
+  },
+  {
+    "uid": "3-0281",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-280",
+    "page": 116,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0282",
+    "kind": "p",
+    "en": "Exercise 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar63\">3.4.6</a>"
+      ]
+    ],
+    "page": 116,
+    "zh": "习题【1】。"
+  },
+  {
+    "uid": "3-0283",
+    "kind": "p",
+    "en": "The concept of connectedness is more relevant when working with subsets of the plane and other higher-dimensional spaces. This is because, in 【1】, the connected sets coincide precisely with the collection of intervals (with the understanding that unbounded intervals such as 【2】 and 【3】 are included).",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "(−∞, 3)"
+      ],
+      [
+        "[0, ∞)"
+      ]
+    ],
+    "page": 116,
+    "zh": "在研究平面和其他高维空间的子集时，连通性的概念更有用。这是因为在【1】中，连通集恰好就是区间（包括【2】和【3】这样的无界区间）。"
+  },
+  {
+    "uid": "3-0284",
+    "kind": "head",
+    "en": "Theorem 3.4.7.",
+    "id": "c3-FPar57",
+    "page": 117,
+    "zh": "定理 3.4.7"
+  },
+  {
+    "uid": "3-0285",
+    "kind": "p",
+    "en": "A set 【1】 is connected if and only if whenever 【2】 with 【3】, it follows that 【4】 as well.",
+    "math": [
+      [
+        {
+          "tex": "E \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "a &lt; ",
+        "<i>c</i>",
+        " &lt; ",
+        "<i>b</i>"
+      ],
+      [
+        "a,",
+        "<i>b</i>",
+        " ∈ ",
+        "<i>E</i>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>E</i>"
+      ]
+    ],
+    "page": 117,
+    "zh": "集合【1】连通，当且仅当只要【3】且【2】，就必有【4】。"
+  },
+  {
+    "uid": "3-0286",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-285",
+    "page": 117,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0287",
+    "kind": "p",
+    "en": "Assume 【1】 is connected, and let 【2】 and 【3】. Set 【4】 Because 【5】 and 【6】, neither set is empty and, just as in Example 【7】 (ii), neither set contains a limit point of the other. If 【8】, then we would have that 【9】 is disconnected, which it is not. It must then be that 【10】 is missing some element of 【11】, and 【12】 is the only possibility. Thus, 【13】.",
+    "math": [
+      [
+        "<i>E</i>"
+      ],
+      [
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        " ∈ ",
+        "<i>E</i>"
+      ],
+      [
+        "<i>a</i>",
+        " &lt; ",
+        "<i>c</i>",
+        " &lt; ",
+        "<i>b</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{A = (-\\infty,c) \\cap E\\quad \\text{ 和 }\\quad B = (c,\\infty ) \\cap E.}",
+          "id": "c3-Equac",
+          "num": ""
+        }
+      ],
+      [
+        "<i>a</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>b</i>",
+        " ∈ ",
+        "<i>B</i>"
+      ],
+      [
+        "<a href=\"#c3-FPar55\">3.4.5</a>"
+      ],
+      [
+        "<i>E</i>",
+        " = ",
+        "<i>A</i>",
+        " ∪ ",
+        "<i>B</i>"
+      ],
+      [
+        "<i>E</i>"
+      ],
+      [
+        "<i>A</i>",
+        " ∪ ",
+        "<i>B</i>"
+      ],
+      [
+        "<i>E</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>E</i>"
+      ]
+    ],
+    "page": 117,
+    "zh": "设【1】连通，且【2】，【3】。令【4】由于【5】且【6】，这两个集合都非空。与例【7】的第 (ii) 项一样，它们都不包含对方的任何极限点。若【8】，便可断定【9】不连通，这与假设矛盾。因此，【10】必然漏掉了【11】的某个元素，而唯一的可能就是【12】。所以【13】。"
+  },
+  {
+    "uid": "3-0288",
+    "kind": "p",
+    "en": "Conversely, assume that 【1】 is an interval in the sense that whenever 【2】 satisfy 【3】 for some 【4】, then 【5】. Our intent is to use the characterization of connected sets in Theorem 【6】, so let 【7】, where 【8】 and 【9】 are nonempty and disjoint. We need to show that one of these sets contains a limit point of the other. Pick 【10】 and 【11】, and, for the sake of the argument, assume 【12】. Because 【13】 is itself an interval, the interval 【14】 is contained in 【15】. Now, bisect 【16】 into two equal halves. The midpoint of 【17】 must either be in 【18】 or 【19】, and so choose 【20】 to be the half that allows us to have 【21】 and 【22】. Continuing this process yields a sequence of nested intervals 【23】, where 【24】, and the length 【25】. The remainder of this argument should feel familiar. By the Nested Interval Property, there exists an 【26】 and it is straightforward to show that the sequences of endpoints each satisfy 【27】 and 【28】. But now 【29】 must belong to either 【30】 or 【31】, thus making it a limit point of the other. This completes the argument.",
+    "math": [
+      [
+        "<i>E</i>"
+      ],
+      [
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        " ∈ ",
+        "<i>E</i>"
+      ],
+      [
+        "<i>a</i>",
+        " &lt; ",
+        "<i>c</i>",
+        " &lt; ",
+        "<i>b</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>E</i>"
+      ],
+      [
+        "<a href=\"#c3-FPar56\">3.4.6</a>"
+      ],
+      [
+        "<i>E</i>",
+        " = ",
+        "<i>A</i>",
+        " ∪ ",
+        "<i>B</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub>0</sub>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>b</i>",
+        " ",
+        "<sub>0</sub>",
+        " ∈ ",
+        "<i>B</i>"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub>0</sub>",
+        " &lt; ",
+        "<i>b</i>",
+        " ",
+        "<sub>0</sub>"
+      ],
+      [
+        "<i>E</i>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>0</sub>",
+        " = [",
+        "<i>a</i>",
+        " ",
+        "<sub>0</sub>",
+        ", ",
+        "<i>b</i>",
+        " ",
+        "<sub>0</sub>",
+        "]"
+      ],
+      [
+        "<i>E</i>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>0</sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>0</sub>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>1</sub>",
+        " = [",
+        "<i>a</i>",
+        " ",
+        "<sub>1</sub>",
+        ", ",
+        "<i>b</i>",
+        " ",
+        "<sub>1</sub>",
+        "]"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub>1</sub>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>b</i>",
+        " ",
+        "<sub>1</sub>",
+        " ∈ ",
+        "<i>B</i>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " = [",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ", ",
+        "<i>b</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        "]"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∈ ",
+        "<i>A</i>",
+        ", ",
+        "<i>b</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∈ ",
+        "<i>B</i>"
+      ],
+      [
+        "(",
+        "<i>b</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " − ",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ") → 0"
+      ],
+      [
+        {
+          "display": "\\displaystyle{x \\in \\bigcap _{n=0}^{\\infty }I_{ n},}",
+          "id": "c3-Equad",
+          "num": ""
+        }
+      ],
+      [
+        "lim ",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " = ",
+        "<i>x</i>"
+      ],
+      [
+        "lim ",
+        "<i>b</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " = ",
+        "<i>x</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>E</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ]
+    ],
+    "page": 117,
+    "zh": "反过来，设【1】是区间，即任取【2】，若某个【4】满足【3】，就有【5】。我们打算利用定理【6】对连通集的刻画。设【7】，其中【8】和【9】非空且互不相交。我们须证明其中一个集合至少包含另一个集合的一个极限点。取【10】和【11】，为方便起见，设【12】。由于【13】是区间，整个区间【14】都包含在【15】中。现在把【16】平分为两段。【17】的中点必属于【18】或【19】，因此总能从这两段中选出一段【20】，使【21】且【22】。继续下去便得到闭区间套【23】，其中【24】，且长度【25】。余下的论证大家应该很熟悉了。由闭区间套性质，存在一点【26】而且不难证明，两端点组成的数列分别满足【27】和【28】。但【29】必属于【30】和【31】二者之一，因而是另一个集合的极限点。证毕。"
+  },
+  {
+    "uid": "3-0289",
+    "kind": "h3",
+    "en": "Exercises",
+    "id": "c3-Sec13",
+    "page": 117,
+    "zh": "习题"
+  },
+  {
+    "uid": "3-0290",
+    "kind": "head",
+    "en": "Exercise 3.4.1.",
+    "id": "c3-FPar58",
+    "page": 117,
+    "zh": "习题 3.4.1"
+  },
+  {
+    "uid": "3-0291",
+    "kind": "p",
+    "en": "If 【1】 is a perfect set and 【2】 is compact, is the intersection 【3】 always compact? Always perfect?",
+    "math": [
+      [
+        "<i>P</i>"
+      ],
+      [
+        "<i>K</i>"
+      ],
+      [
+        "<i>P</i>",
+        " ∩ ",
+        "<i>K</i>"
+      ]
+    ],
+    "page": 117,
+    "zh": "如果【1】是一个完全集，而【2】是一个紧集，那么它们的交集【3】是否总是紧集？它是否总是完全集？"
+  },
+  {
+    "uid": "3-0292",
+    "kind": "head",
+    "en": "Exercise 3.4.2.",
+    "id": "c3-FPar59",
+    "page": 117,
+    "zh": "习题 3.4.2"
+  },
+  {
+    "uid": "3-0293",
+    "kind": "p",
+    "en": "Does there exist a perfect set consisting of only rational numbers?",
+    "math": [],
+    "page": 117,
+    "zh": "是否存在一个完全由有理数组成的完全集？"
+  },
+  {
+    "uid": "3-0294",
+    "kind": "head",
+    "en": "Exercise 3.4.3.",
+    "id": "c3-FPar60",
+    "page": 117,
+    "zh": "习题 3.4.3"
+  },
+  {
+    "uid": "3-0295",
+    "kind": "p",
+    "en": "Review the portion of the proof given in Example 【1】 and follow these steps to complete the argument.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar52\">3.4.2</a>"
+      ]
+    ],
+    "page": 117,
+    "zh": "回顾例【1】中已有的部分证明，再按以下步骤补全论证。"
+  },
+  {
+    "uid": "3-0296",
+    "kind": "p",
+    "en": "Because 【1】, argue that there exists an 【2】 with 【3】 satisfying 【4】.",
+    "math": [
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>C</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>",
+        " ∈ ",
+        "<i>C</i>",
+        " ∩ ",
+        "<i>C</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub>1</sub>",
+        " ≠ ",
+        "<i>x</i>"
+      ],
+      [
+        {
+          "tex": "\\vert x - x_{1}\\vert \\leq 1/3"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 117,
+    "zh": "利用【1】，说明存在一点【2】，使得【3】且【4】。"
+  },
+  {
+    "uid": "3-0297",
+    "kind": "p",
+    "en": "Finish the proof by showing that for each 【1】, there exists 【2】, different from 【3】, satisfying 【4】.",
+    "math": [
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ∈ ",
+        "<i>C</i>",
+        " ∩ ",
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        {
+          "tex": "\\vert x - x_{n}\\vert \\leq 1/3^{n}"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 117,
+    "zh": "对每个【1】，证明存在异于【3】的点【2】，使得【4】，从而完成证明。"
+  },
+  {
+    "uid": "3-0298",
+    "kind": "head",
+    "en": "Exercise 3.4.4.",
+    "id": "c3-FPar61",
+    "page": 117,
+    "zh": "习题 3.4.4"
+  },
+  {
+    "uid": "3-0299",
+    "kind": "p",
+    "en": "Repeat the Cantor construction from Section 【1】 starting with the interval 【2】. This time, however, remove the open middle fourth from each component.",
+    "math": [
+      [
+        "<a href=\"#c3-Sec1\">3.1</a>"
+      ],
+      [
+        "[0, 1]"
+      ]
+    ],
+    "page": 117,
+    "zh": "从区间【2】出发，重复第【1】节构造康托尔集的过程。这一次，从每个分支中删去正中间占四分之一的开区间。"
+  },
+  {
+    "uid": "3-0300",
+    "kind": "p",
+    "en": "Is the resulting set compact? Perfect?",
+    "math": [],
+    "label": "(a)",
+    "page": 118,
+    "zh": "所得的集合是紧集吗？是完全集吗？"
+  },
+  {
+    "uid": "3-0301",
+    "kind": "p",
+    "en": "Using the algorithms from Section 【1】, compute the length and dimension of this Cantor-like set.",
+    "math": [
+      [
+        "<a href=\"#c3-Sec1\">3.1</a>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 118,
+    "zh": "按第【1】节的方法，计算这个类似康托尔集的集合的长度和维数。"
+  },
+  {
+    "uid": "3-0302",
+    "kind": "head",
+    "en": "Exercise 3.4.5.",
+    "id": "c3-FPar62",
+    "page": 118,
+    "zh": "习题 3.4.5"
+  },
+  {
+    "uid": "3-0303",
+    "kind": "p",
+    "en": "Let 【1】 and 【2】 be nonempty subsets of 【3】. Show that if there exist disjoint open sets 【4】 and 【5】 with 【6】 and 【7】, then 【8】 and 【9】 are separated.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<i>U</i>"
+      ],
+      [
+        "<i>V</i>"
+      ],
+      [
+        "<i>A</i>",
+        " ⊆ ",
+        "<i>U</i>"
+      ],
+      [
+        "<i>B</i>",
+        " ⊆ ",
+        "<i>V</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ]
+    ],
+    "page": 118,
+    "zh": "设【1】和【2】是【3】的非空子集。证明若存在互不相交的开集【4】和【5】，使得【6】且【7】，则【8】和【9】相互分离。"
+  },
+  {
+    "uid": "3-0304",
+    "kind": "head",
+    "en": "Exercise 3.4.6.",
+    "id": "c3-FPar63",
+    "page": 118,
+    "zh": "习题 3.4.6"
+  },
+  {
+    "uid": "3-0305",
+    "kind": "p",
+    "en": "Prove Theorem 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar56\">3.4.6</a>"
+      ]
+    ],
+    "page": 118,
+    "zh": "证明定理【1】。"
+  },
+  {
+    "uid": "3-0306",
+    "kind": "head",
+    "en": "Exercise 3.4.7.",
+    "id": "c3-FPar64",
+    "page": 118,
+    "zh": "习题 3.4.7"
+  },
+  {
+    "uid": "3-0307",
+    "kind": "p",
+    "en": "A set 【1】 is totally disconnected if, given any two distinct points 【2】, there exist separated sets 【3】 and 【4】 with 【5】, and 【6】.",
+    "math": [
+      [
+        "<i>E</i>"
+      ],
+      [
+        "<i>x</i>",
+        ", ",
+        "<i>y</i>",
+        " ∈ ",
+        "<i>E</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>B</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>A</i>",
+        ", ",
+        "<i>y</i>",
+        " ∈ ",
+        "<i>B</i>"
+      ],
+      [
+        "<i>E</i>",
+        " = ",
+        "<i>A</i>",
+        " ∪ ",
+        "<i>B</i>"
+      ]
+    ],
+    "page": 118,
+    "zh": "称集合【1】完全不连通，是指任取两个不同的点【2】，都存在两个相互分离的集合【3】和【4】，使得【5】且【6】。"
+  },
+  {
+    "uid": "3-0308",
+    "kind": "p",
+    "en": "Show that 【1】 is totally disconnected.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 118,
+    "zh": "证明【1】是完全不连通的。"
+  },
+  {
+    "uid": "3-0309",
+    "kind": "p",
+    "en": "Is the set of irrational numbers totally disconnected?",
+    "math": [],
+    "label": "(b)",
+    "page": 118,
+    "zh": "无理数集完全不连通吗？"
+  },
+  {
+    "uid": "3-0310",
+    "kind": "head",
+    "en": "Exercise 3.4.8.",
+    "id": "c3-FPar65",
+    "page": 118,
+    "zh": "习题 3.4.8"
+  },
+  {
+    "uid": "3-0311",
+    "kind": "p",
+    "en": "Follow these steps to show that the Cantor set is totally disconnected in the sense described in Exercise 【1】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar64\">3.4.7</a>"
+      ]
+    ],
+    "page": 118,
+    "zh": "按以下步骤证明康托尔集是完全不连通的，定义见习题【1】。"
+  },
+  {
+    "uid": "3-0312",
+    "kind": "p",
+    "en": "Let 【1】, as defined in Section 【2】.",
+    "math": [
+      [
+        {
+          "tex": "C =\\bigcap _{ n=0}^{\\infty }C_{n}"
+        }
+      ],
+      [
+        "<a href=\"#c3-Sec1\">3.1</a>"
+      ]
+    ],
+    "page": 118,
+    "zh": "与第【2】节一样，令【1】。"
+  },
+  {
+    "uid": "3-0313",
+    "kind": "p",
+    "en": "Given 【1】, with 【2】, set 【3】. For each 【4】, the set 【5】 consists of a finite number of closed intervals. Explain why there must exist an 【6】 large enough so that it is impossible for 【7】 and 【8】 both to belong to the same closed interval of 【9】.",
+    "math": [
+      [
+        "<i>x</i>",
+        ", ",
+        "<i>y</i>",
+        " ∈ ",
+        "<i>C</i>"
+      ],
+      [
+        "<i>x</i>",
+        " &lt; ",
+        "<i>y</i>"
+      ],
+      [
+        {
+          "tex": "\\epsilon = y - x"
+        }
+      ],
+      [
+        "<i>n</i>",
+        " = 0, 1, 2, …"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>N</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>y</i>"
+      ],
+      [
+        "<i>C</i>",
+        " ",
+        "<sub><i>N</i></sub>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 118,
+    "zh": "给定【1】，其中【2】，令【3】。对每个【4】，集合【5】由有限多个闭区间组成。解释为什么一定可以选取足够大的【6】，使得【7】和【8】不可能属于构成【9】的同一个闭区间。"
+  },
+  {
+    "uid": "3-0314",
+    "kind": "p",
+    "en": "Show that 【1】 is totally disconnected.",
+    "math": [
+      [
+        "<i>C</i>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 118,
+    "zh": "证明【1】是完全不连通的。"
+  },
+  {
+    "uid": "3-0315",
+    "kind": "head",
+    "en": "Exercise 3.4.9.",
+    "id": "c3-FPar66",
+    "page": 118,
+    "zh": "习题 3.4.9"
+  },
+  {
+    "uid": "3-0316",
+    "kind": "p",
+    "en": "Let 【1】 be an enumeration of the rational numbers, and for each 【2】 set 【3】. Define 【4】, and let 【5】.",
+    "math": [
+      [
+        "{",
+        "<i>r</i>",
+        " ",
+        "<sub>1</sub>",
+        ", ",
+        "<i>r</i>",
+        " ",
+        "<sub>2</sub>",
+        ", ",
+        "<i>r</i>",
+        " ",
+        "<sub>3</sub>",
+        ", …}"
+      ],
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        {
+          "tex": "\\epsilon _{n} = 1/2^{n}"
+        }
+      ],
+      [
+        {
+          "tex": "O =\\bigcup _{ n=1}^{\\infty }V _{\\epsilon _{n}}(r_{n})"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " = ",
+        "<i>O</i>",
+        " ",
+        "<sup><i>c</i></sup>"
+      ]
+    ],
+    "page": 118,
+    "zh": "将有理数依次列为【1】。对每个【2】，令【3】。定义【4】，并令【5】。"
+  },
+  {
+    "uid": "3-0317",
+    "kind": "p",
+    "en": "Argue that 【1】 is a closed, nonempty set consisting only of irrational numbers.",
+    "math": [
+      [
+        "<i>F</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 118,
+    "zh": "说明【1】是一个只含无理数的非空闭集。"
+  },
+  {
+    "uid": "3-0318",
+    "kind": "p",
+    "en": "Does 【1】 contain any nonempty open intervals? Is 【2】 totally disconnected? (See Exercise 【3】 for the definition.)",
+    "math": [
+      [
+        "<i>F</i>"
+      ],
+      [
+        "<i>F</i>"
+      ],
+      [
+        "<a href=\"#c3-FPar64\">3.4.7</a>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 118,
+    "zh": "【1】中是否含有非空开区间？【2】是否完全不连通？（定义见习题【3】。）"
+  },
+  {
+    "uid": "3-0319",
+    "kind": "p",
+    "en": "Is it possible to know whether 【1】 is perfect? If not, can we modify this construction to produce a nonempty perfect set of irrational numbers?",
+    "math": [
+      [
+        "<i>F</i>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 118,
+    "zh": "能否断定【1】是不是完全集？如果不能，能否修改这个构造，得到一个完全由无理数组成的非空完全集？"
+  },
+  {
+    "uid": "3-0320",
+    "kind": "h2",
+    "en": "3.5 Baire’s Theorem",
+    "id": "s3.5",
+    "source_id": "Sec14",
+    "page": 118,
+    "zh": "贝尔定理"
+  },
+  {
+    "uid": "3-0321",
+    "kind": "p",
+    "en": "The nature of the real line can be deceptively elusive. The closer we look, the more intricate and enigmatic 【1】 becomes, and the more we are reminded to proceed carefully (i.e., axiomatically) with all of our conclusions about properties of subsets of 【2】. The structure of open sets is fairly straightforward. Every open set is either a finite or countable union of open intervals. Standing in opposition to this tidy description of all open sets is the Cantor set. The Cantor set is a closed, uncountable set that contains no intervals of any kind. Thus, no such characterization of closed sets should be anticipated.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 118,
+    "zh": "实数轴的本性看似明白，实则难以捉摸。越是仔细观察，【1】就越显得复杂而神秘，也越提醒我们，对于【2】的子集的性质，每个结论都要审慎地从公理推导出来。开集的结构倒相当简单。每个开集都可写成有限个或可数多个开区间的并。再看看康托尔集，情形就大不相同了。它是一个不可数的闭集，却不含任何长度大于零的区间。因此，不能指望也用区间的并来刻画所有闭集。"
+  },
+  {
+    "uid": "3-0322",
+    "kind": "p",
+    "en": "Recall that the arbitrary union of open sets is always an open set. Likewise, the arbitrary intersection of closed sets is closed. By taking unions of closed sets or intersections of open sets, however, it is possible to obtain a new selection of subsets of 【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 119,
+    "zh": "回忆一下，任意一族开集的并仍是开集，任意一族闭集的交仍是闭集。但若对闭集取并，或对开集取交，就可能得到【1】中一些新的子集。"
+  },
+  {
+    "uid": "3-0323",
+    "kind": "head",
+    "en": "Definition 3.5.1.",
+    "id": "c3-FPar67",
+    "page": 119,
+    "zh": "定义 3.5.1"
+  },
+  {
+    "uid": "3-0324",
+    "kind": "p",
+    "en": "A set 【1】 is called an 【2】 set if it can be written as the countable union of closed sets. A set 【3】 is called a 【4】 set if it can be written as the countable intersection of open sets.",
+    "math": [
+      [
+        {
+          "tex": "A \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        {
+          "tex": "B\\subseteq\\mathbf{R}"
+        }
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ]
+    ],
+    "page": 119,
+    "zh": "若集合【1】能写成可数多个闭集的并，就称它为【2】集。若集合【3】能写成可数多个开集的交，就称它为【4】集。"
+  },
+  {
+    "uid": "3-0325",
+    "kind": "head",
+    "en": "Exercise 3.5.1.",
+    "id": "c3-FPar68",
+    "page": 119,
+    "zh": "习题 3.5.1"
+  },
+  {
+    "uid": "3-0326",
+    "kind": "p",
+    "en": "Argue that a set 【1】 is a 【2】 set if and only if its complement is an 【3】 set.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ]
+    ],
+    "page": 119,
+    "zh": "证明集合【1】是【2】集当且仅当它的补集是【3】集。"
+  },
+  {
+    "uid": "3-0327",
+    "kind": "head",
+    "en": "Exercise 3.5.2.",
+    "id": "c3-FPar69",
+    "page": 119,
+    "zh": "习题 3.5.2"
+  },
+  {
+    "uid": "3-0328",
+    "kind": "p",
+    "en": "Replace each 【1】 with the word finite or countable, depending on which is more appropriate.",
+    "math": [
+      [
+        {
+          "tex": "\\underline{\\mathrm{\\ \\ \\ \\ \\ \\ \\ }}"
+        }
+      ]
+    ],
+    "page": 119,
+    "zh": "请在每个空格【1】处填入“有限”或“可数”，看哪一个更恰当。"
+  },
+  {
+    "uid": "3-0329",
+    "kind": "p",
+    "en": "The 【1】 union of 【2】 sets is an 【3】 set.",
+    "math": [
+      [
+        {
+          "tex": "\\underline{\\mathrm{\\ \\ \\ \\ \\ \\ \\ }}"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 119,
+    "zh": "【1】个【2】集的并是【3】集。"
+  },
+  {
+    "uid": "3-0330",
+    "kind": "p",
+    "en": "The 【1】 intersection of 【2】 sets is an 【3】 set.",
+    "math": [
+      [
+        {
+          "tex": "\\underline{\\mathrm{\\ \\ \\ \\ \\ \\ \\ }}"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 119,
+    "zh": "【1】个【2】集的交是【3】集。"
+  },
+  {
+    "uid": "3-0331",
+    "kind": "p",
+    "en": "The 【1】 union of 【2】 sets is a 【3】 set.",
+    "math": [
+      [
+        {
+          "tex": "\\underline{\\mathrm{\\ \\ \\ \\ \\ \\ \\ }}"
+        }
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 119,
+    "zh": "【1】个【2】集的并是【3】集。"
+  },
+  {
+    "uid": "3-0332",
+    "kind": "p",
+    "en": "The 【1】 intersection of 【2】 sets is a 【3】 set.",
+    "math": [
+      [
+        {
+          "tex": "\\underline{\\mathrm{\\ \\ \\ \\ \\ \\ \\ }}"
+        }
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ]
+    ],
+    "label": "(d)",
+    "page": 119,
+    "zh": "【1】个【2】集的交是【3】集。"
+  },
+  {
+    "uid": "3-0333",
+    "kind": "head",
+    "en": "Exercise 3.5.3.",
+    "id": "c3-FPar70",
+    "page": 119,
+    "zh": "习题 3.5.3"
+  },
+  {
+    "uid": "3-0334",
+    "kind": "p",
+    "en": "(This exercise has already appeared as Exercise 【1】.)",
+    "math": [
+      [
+        "<a href=\"#c3-FPar29\">3.2.15</a>"
+      ]
+    ],
+    "page": 119,
+    "zh": "（这道题先前已作为习题【1】出现过。）"
+  },
+  {
+    "uid": "3-0335",
+    "kind": "p",
+    "en": "Show that a closed interval 【1】 is a 【2】 set.",
+    "math": [
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 119,
+    "zh": "证明闭区间【1】是【2】集。"
+  },
+  {
+    "uid": "3-0336",
+    "kind": "p",
+    "en": "Show that the half-open interval 【1】 is both a 【2】 and an 【3】 set.",
+    "math": [
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 119,
+    "zh": "证明半开区间【1】既是【2】集，也是【3】集。"
+  },
+  {
+    "uid": "3-0337",
+    "kind": "p",
+    "en": "Show that 【1】 is an 【2】 set, and the set of irrationals 【3】 forms a 【4】 set.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{I}"
+        }
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 119,
+    "zh": "证明【1】是【2】集，而无理数集【3】是【4】集。"
+  },
+  {
+    "uid": "3-0338",
+    "kind": "p",
+    "en": "It is not readily obvious that the class 【1】 does not include every subset of 【2】, but we are now ready to argue that 【3】 is not an 【4】 set (and consequently 【5】 is not a 【6】 set). This will follow from a theorem due to René Louis Baire 【7】.",
+    "math": [
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{I}"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ],
+      [
+        "(1874–1932)"
+      ]
+    ],
+    "page": 119,
+    "zh": "【1】类并不囊括【2】的所有子集，这一点并非一望便知。不过，我们现在已能证明【3】不是【4】集（因而【5】也不是【6】集）。这个结论可由勒内·路易·贝尔【7】的一条定理推出。"
+  },
+  {
+    "uid": "3-0339",
+    "kind": "p",
+    "en": "Recall that a set 【1】 is dense in 【2】 if, given any two real numbers 【3】, it is possible to find a point 【4】 with 【5】.",
+    "math": [
+      [
+        {
+          "tex": "G \\subseteq \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<i>a</i>",
+        " &lt; ",
+        "<i>b</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>G</i>"
+      ],
+      [
+        "<i>a</i>",
+        " &lt; ",
+        "<i>x</i>",
+        " &lt; ",
+        "<i>b</i>"
+      ]
+    ],
+    "page": 119,
+    "zh": "回忆一下，称集合【1】在【2】中稠密，是指任给两个实数【3】，总能找到点【4】满足【5】。"
+  },
+  {
+    "uid": "3-0340",
+    "kind": "head",
+    "en": "Theorem 3.5.2.",
+    "id": "c3-FPar71",
+    "page": 119,
+    "zh": "定理 3.5.2"
+  },
+  {
+    "uid": "3-0341",
+    "kind": "p",
+    "en": "If 【1】 is a countable collection of dense, open sets, then the intersection 【2】 is not empty.",
+    "math": [
+      [
+        "{",
+        "<i>G</i>",
+        " ",
+        "<sub>1</sub>",
+        ",",
+        "<i>G</i>",
+        " ",
+        "<sub>2</sub>",
+        ",",
+        "<i>G</i>",
+        " ",
+        "<sub>3</sub>",
+        ",…}"
+      ],
+      [
+        {
+          "tex": "\\bigcap _{n=1}^{\\infty }G_{n}"
+        }
+      ]
+    ],
+    "page": 119,
+    "zh": "若【1】是由可数多个稠密开集组成的集族，则它们的交集【2】非空。"
+  },
+  {
+    "uid": "3-0342",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-341",
+    "page": 119,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0343",
+    "kind": "p",
+    "en": "Before embarking on the proof, notice that we have seen a conclusion like this before. Theorem 【1】 asserts that a nested sequence of compact sets has a nontrivial intersection. In this theorem, we are dealing with dense, open sets, but as it turns out, we are going to use Theorem 【2】—and actually, just the Nested Interval Property—as the crucial step in the argument.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar34\">3.3.5</a>"
+      ],
+      [
+        "<a href=\"#c3-FPar34\">3.3.5</a>"
+      ]
+    ],
+    "page": 119,
+    "zh": "动手证明之前，先想想我们曾在哪里见过类似的结论。定理【1】断言，嵌套的非空紧集列的交集非空。这里讨论的虽是稠密开集，证明的关键一步却恰恰要用到定理【2】。其实，只用闭区间套性质就够了。"
+  },
+  {
+    "uid": "3-0344",
+    "kind": "head",
+    "en": "Exercise 3.5.4.",
+    "id": "c3-FPar72",
+    "page": 119,
+    "zh": "习题 3.5.4"
+  },
+  {
+    "uid": "3-0345",
+    "kind": "p",
+    "en": "Starting with 【1】, inductively construct a nested sequence of closed intervals 【2】 satisfying 【3】. Give special attention to the issue of the endpoints of each 【4】. Show how this leads to a proof of the theorem.",
+    "math": [
+      [
+        "<i>n</i>",
+        " = 1"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub>1</sub>",
+        " ⊇ ",
+        "<i>I</i>",
+        " ",
+        "<sub>2</sub>",
+        " ⊇ ",
+        "<i>I</i>",
+        " ",
+        "<sub>3</sub>",
+        " ⊇ ⋯"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ⊆ ",
+        "<i>G</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>I</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ]
+    ],
+    "page": 119,
+    "zh": "从【1】开始，递归地构造一个满足【3】的闭区间套【2】。请特别注意每个【4】的端点该怎样选。说明怎样由此证明定理。"
+  },
+  {
+    "uid": "3-0346",
+    "kind": "head",
+    "en": "Exercise 3.5.5.",
+    "id": "c3-FPar73",
+    "page": 120,
+    "zh": "习题 3.5.5"
+  },
+  {
+    "uid": "3-0347",
+    "kind": "p",
+    "en": "Show that it is impossible to write 【1】 where for each 【2】, 【3】 is a closed set containing no nonempty open intervals.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{\\mathbf{R} =\\bigcup _{ n=1}^{\\infty }F_{ n},}",
+          "id": "c3-Equae",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ]
+    ],
+    "page": 120,
+    "zh": "证明不可能把实数集写成 【1】 其中对每个 【2】，【3】 都是一个不含任何非空开区间的闭集。"
+  },
+  {
+    "uid": "3-0348",
+    "kind": "head",
+    "en": "Exercise 3.5.6.",
+    "id": "c3-FPar74",
+    "page": 120,
+    "zh": "习题 3.5.6"
+  },
+  {
+    "uid": "3-0349",
+    "kind": "p",
+    "en": "Show how the previous exercise implies that the set 【1】 of irrationals cannot be an 【2】 set, and 【3】 cannot be a 【4】 set.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{I}"
+        }
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ]
+    ],
+    "page": 120,
+    "zh": "说明怎样由上一道习题推出无理数集【1】不可能是【2】集，且【3】不可能是【4】集。"
+  },
+  {
+    "uid": "3-0350",
+    "kind": "head",
+    "en": "Exercise 3.5.7.",
+    "id": "c3-FPar75",
+    "page": 120,
+    "zh": "习题 3.5.7"
+  },
+  {
+    "uid": "3-0351",
+    "kind": "p",
+    "en": "Using Exercise 【1】 and versions of the statements in Exercise 【2】, construct a set that is neither in 【3】 nor in 【4】.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar74\">3.5.6</a>"
+      ],
+      [
+        "<a href=\"#c3-FPar69\">3.5.2</a>"
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sub><i>σ</i></sub>"
+      ],
+      [
+        "<i>G</i>",
+        " ",
+        "<sub><i>δ</i></sub>"
+      ]
+    ],
+    "page": 120,
+    "zh": "利用习题【1】以及习题【2】中各命题的适当变形，构造一个既不属于【3】类又不属于【4】类的集合。"
+  },
+  {
+    "uid": "3-0352",
+    "kind": "h3",
+    "en": "Nowhere-Dense Sets",
+    "id": "c3-Sec15",
+    "page": 120,
+    "zh": "无处稠密集"
+  },
+  {
+    "uid": "3-0353",
+    "kind": "p",
+    "en": "We have encountered several equivalent ways to assert that a particular set 【1】 is dense in 【2】. In Section 【3】, we observed that 【4】 is dense in 【5】 if and only if every point of 【6】 is a limit point of 【7】. Because the closure of any set is obtained by taking the union of the set and its limit points, we have that 【8】 The set 【9】 is dense in 【10】; the set 【11】 is clearly not. In fact, in the jargon of analysis, 【12】 is nowhere-dense in 【13】.",
+    "math": [
+      [
+        "<i>G</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<a href=\"#c3-Sec2\">3.2</a>"
+      ],
+      [
+        "<i>G</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<i>G</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{G\\text{ 在 }\\mathbf{R}\\text{ 中稠密，当且仅当 }\\overline{G}=\\mathbf{R}.}",
+          "id": "c3-Equaf",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{Z}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{Z}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 120,
+    "zh": "集合【1】在【2】中稠密，有几种我们已经见过的等价表述。在第【3】节中，我们看到，【4】在【5】中稠密，当且仅当【6】中的每一点都是【7】的极限点。由于集合的闭包是该集合与它的所有极限点所成集合的并，因此有【8】集合【9】在【10】中稠密，而集合【11】显然并不稠密。事实上，用分析学的术语来说，【12】在【13】中无处稠密。"
+  },
+  {
+    "uid": "3-0354",
+    "kind": "head",
+    "en": "Definition 3.5.3.",
+    "id": "c3-FPar76",
+    "page": 120,
+    "zh": "定义 3.5.3"
+  },
+  {
+    "uid": "3-0355",
+    "kind": "p",
+    "en": "A set 【1】 is nowhere-dense if 【2】 contains no nonempty open intervals.",
+    "math": [
+      [
+        "<i>E</i>"
+      ],
+      [
+        {
+          "tex": "\\overline{E}"
+        }
+      ]
+    ],
+    "page": 120,
+    "zh": "若【2】不含任何非空开区间，就称集合【1】无处稠密。"
+  },
+  {
+    "uid": "3-0356",
+    "kind": "head",
+    "en": "Exercise 3.5.8.",
+    "id": "c3-FPar77",
+    "page": 120,
+    "zh": "习题 3.5.8"
+  },
+  {
+    "uid": "3-0357",
+    "kind": "p",
+    "en": "Show that a set 【1】 is nowhere-dense in 【2】 if and only if the complement of 【3】 is dense in 【4】.",
+    "math": [
+      [
+        "<i>E</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\overline{E}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 120,
+    "zh": "证明集合【1】在【2】中无处稠密，当且仅当【3】的补集在【4】中稠密。"
+  },
+  {
+    "uid": "3-0358",
+    "kind": "head",
+    "en": "Exercise 3.5.9.",
+    "id": "c3-FPar78",
+    "page": 120,
+    "zh": "习题 3.5.9"
+  },
+  {
+    "uid": "3-0359",
+    "kind": "p",
+    "en": "Decide whether the following sets are dense in 【1】, nowhere-dense in 【2】, or somewhere in between.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 120,
+    "zh": "对下列各集合，判断它在【1】中稠密、在【2】中无处稠密，还是介于这两种情形之间。"
+  },
+  {
+    "uid": "3-0360",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "A = \\mathbf{Q} \\cap [0,5]"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 120,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0361",
+    "kind": "p",
+    "en": "【1】.",
+    "math": [
+      [
+        {
+          "tex": "B =\\{ 1/n: n \\in \\mathbf{N}\\}"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 120,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "3-0362",
+    "kind": "p",
+    "en": "the set of irrationals.",
+    "math": [],
+    "label": "(c)",
+    "page": 120,
+    "zh": "无理数集。"
+  },
+  {
+    "uid": "3-0363",
+    "kind": "p",
+    "en": "the Cantor set.",
+    "math": [],
+    "label": "(d)",
+    "page": 120,
+    "zh": "康托尔集。"
+  },
+  {
+    "uid": "3-0364",
+    "kind": "p",
+    "en": "We can now restate Theorem 【1】 in a slightly more general form.",
+    "math": [
+      [
+        "<a href=\"#c3-FPar71\">3.5.2</a>"
+      ]
+    ],
+    "page": 120,
+    "zh": "现在可以把定理【1】改写成稍一般的形式。"
+  },
+  {
+    "uid": "3-0365",
+    "kind": "head",
+    "en": "Theorem 3.5.4 (Baire’s Theorem).",
+    "id": "c3-FPar79",
+    "page": 120,
+    "zh": "定理 3.5.4（贝尔定理）"
+  },
+  {
+    "uid": "3-0366",
+    "kind": "p",
+    "en": "The set of real numbers 【1】 cannot be written as the countable union of nowhere-dense sets.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 120,
+    "zh": "实数集【1】不能写成可数多个无处稠密集的并。"
+  },
+  {
+    "uid": "3-0367",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c3-366",
+    "page": 120,
+    "zh": "证明"
+  },
+  {
+    "uid": "3-0368",
+    "kind": "p",
+    "en": "For contradiction, assume that 【1】 are each nowhere-dense and satisfy 【2】.",
+    "math": [
+      [
+        "<i>E</i>",
+        " ",
+        "<sub>1</sub>",
+        ", ",
+        "<i>E</i>",
+        " ",
+        "<sub>2</sub>",
+        ", ",
+        "<i>E</i>",
+        " ",
+        "<sub>3</sub>",
+        ", …"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R} =\\bigcup _{ n=1}^{\\infty }E_{n}"
+        }
+      ]
+    ],
+    "page": 120,
+    "zh": "用反证法。假设【1】都是无处稠密集，且满足【2】。"
+  },
+  {
+    "uid": "3-0369",
+    "kind": "head",
+    "en": "Exercise 3.5.10.",
+    "id": "c3-FPar80",
+    "page": 120,
+    "zh": "习题 3.5.10"
+  },
+  {
+    "uid": "3-0370",
+    "kind": "p",
+    "en": "Finish the proof by finding a contradiction to the results in this section.",
+    "math": [],
+    "page": 120,
+    "zh": "找出与本节已有结论相矛盾之处，完成证明。"
+  },
+  {
+    "uid": "3-0371",
+    "kind": "h2",
+    "en": "3.6 Epilogue",
+    "id": "s3.6",
+    "source_id": "Sec16",
+    "page": 121,
+    "zh": "尾声"
+  },
+  {
+    "uid": "3-0372",
+    "kind": "p",
+    "en": "Baire’s Theorem is yet another statement about the size of 【1】. We have already encountered several ways to describe the sizes of infinite sets. In terms of cardinality, countable sets are relatively small whereas uncountable sets are large. We also briefly discussed the concept of “length,” or “measure,” in Section 【2】. Baire’s Theorem offers a third perspective. From this point of view, nowhere-dense sets are considered to be “thin” sets. Any set that is the countable union—i.e., a not very large union—of these small sets is called a “meager” set or a set of “first category.” A set that is not of first category is of “second category.” Intuitively, sets of the second category are the “fat” subsets. The Baire Category Theorem, as it is often called, states that 【3】 is of second category.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<a href=\"#c3-Sec1\">3.1</a>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 121,
+    "zh": "贝尔定理又是一个关于 【1】 大小的命题。我们已经见过几种描述无限集大小的方法。从基数来看，可数集相对较小，不可数集则很大。我们还在第 【2】 节简要讨论过“长度”或“测度”的概念。贝尔定理提供了第三种视角。照这种观点，无处稠密集被视为“薄”集。任何能写成这些小集合的可数并（也就是规模不算太大的并）的集合，都称为“贫集”或“第一纲集”。不是第一纲的集合称为“第二纲集”。直观地说，第二纲集就是那些“肥”集。我们通常所说的贝尔纲定理断言，【3】 是第二纲集。"
+  },
+  {
+    "uid": "3-0373",
+    "kind": "p",
+    "en": "There is a significance to the Baire Category Theorem that is difficult to appreciate at the moment because we are only seeing a special case of this result. The real numbers are an example of a complete metric space. Metric spaces are discussed in some detail in Section 【1】, but here is the basic idea. Given a set of mathematical objects such as real numbers, points in the plane or continuous functions defined on 【2】, a “metric” is a rule that assigns a “distance” between two elements in the set. In 【3】, we have been using 【4】 as the distance between the real numbers 【5】 and 【6】. The point is that if we can create a satisfactory notion of “distance” on these other spaces (we will need the triangle inequality to hold, for instance), then the concepts of convergence, Cauchy sequences, and open sets, for example, can be naturally transferred over. A complete metric space is any set with a suitably defined metric in which Cauchy sequences have limits. We have spent a good deal of time discussing the fact that 【7】 is a complete metric space whereas 【8】 is not.",
+    "math": [
+      [
+        "<a href=\"#c8-Sec6\">8.2</a>"
+      ],
+      [
+        "[0,1]"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "| ",
+        "<i>x</i>",
+        " − ",
+        "<i>y</i>",
+        " |"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>y</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ]
+    ],
+    "page": 121,
+    "zh": "眼下我们看到的只是贝尔纲定理的一个特例，还很难充分体会它的意义。实数集是完备度量空间的一个例子。第【1】节将比较详细地讨论度量空间，这里先说说基本想法。给定一些数学对象组成的集合，例如实数、平面上的点，或定义在【2】上的连续函数，“度量”就是给集合中任意两个元素指定一个“距离”的规则。在【3】中，我们一直用【4】表示实数【5】与【6】之间的距离。要紧的是，只要能在其他空间上建立恰当的“距离”概念（例如，它必须满足三角不等式），就能把收敛、柯西列和开集等概念自然地移植过去。如果给集合配上一个适当的度量，其中的柯西列在这个集合里都有极限，我们就得到了一个完备度量空间。我们已经花了不少篇幅讨论这样一个事实，【7】是完备度量空间，而【8】却不是。"
+  },
+  {
+    "uid": "3-0374",
+    "kind": "p",
+    "en": "The Baire Category Theorem in its more general form states that any complete metric space must be too large to be the countable union of nowhere-dense subsets. One particularly interesting example of a complete metric space is the set of continuous functions defined on the interval 【1】. (The distance between two functions 【2】 and 【3】 in this space is defined to be 【4】, where 【5】 Now, in this space we will see that the collection of continuous functions that are differentiable at even one point can be written as the countable union of nowhere-dense sets. Thus, a fascinating consequence of Baire’s Theorem in this setting is that most continuous functions do not have derivatives at any point. Chapter 【6】 concludes with a construction of one such function. This odd situation mirrors the roles of 【7】 and 【8】 as subsets of 【9】. Just as the familiar rational numbers constitute a minute proportion of the real line, the differentiable functions of calculus are exceedingly atypical of continuous functions in general.",
+    "math": [
+      [
+        "[0, 1]"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "sup ",
+        "| ",
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") − ",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") |"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ [0, 1]"
+      ],
+      [
+        "<a href=\"#ch5\">5</a>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{Q}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{I}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 121,
+    "zh": "更一般的贝尔纲定理说，任何非空完备度量空间都足够大，不可能写成无处稠密子集的可数并。一个特别有意思的完备度量空间的例子，是定义在区间 【1】 上的全体连续函数组成的空间。（这个空间中两个函数 【2】 和 【3】 之间的距离定义为 【4】，其中 【5】。）我们将看到，在这个空间中，所有至少在一点可导的连续函数构成的集合，可以写成无处稠密集的可数并。在这个空间中，贝尔定理因而给出一个引人入胜的推论，即大多数连续函数竟然处处不可导。第 【6】 章结尾会构造一个这样的函数。这种奇特的情形与 【7】 和 【8】 作为 【9】 的子集时所扮演的角色相仿。正如我们熟悉的有理数在实数轴上只占极小的一部分，微积分中那些可导的函数，在全体连续函数中也绝非典型。"
+  }
+]

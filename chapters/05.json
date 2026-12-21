@@ -1,0 +1,5938 @@
+[
+  {
+    "kind": "h1",
+    "id": "ch5",
+    "zh": "导数",
+    "page": 156
+  },
+  {
+    "uid": "5-0001",
+    "kind": "h2",
+    "en": "5.1 Discussion: Are Derivatives Continuous?",
+    "id": "s5.1",
+    "source_id": "Sec1",
+    "page": 156,
+    "zh": "讨论：导数连续吗？"
+  },
+  {
+    "uid": "5-0002",
+    "kind": "p",
+    "en": "The geometric motivation for the derivative is most likely familiar territory. Given a function 【1】, the derivative 【2】 is understood to be the slope of the graph of 【3】 at each point 【4】 in the domain. A graphical picture (Fig. 【5】) reveals the impetus behind the mathematical definition 【6】 The difference quotient 【7】 represents the slope of the line through the two points 【8】 and 【9】. By taking the limit as 【10】 approaches 【11】, we arrive at a well-defined mathematical meaning for the slope of the tangent line at 【12】.",
+    "math": [
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<a href=\"#c5-Fig1\">5.1</a>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g^{{\\prime}}(c) =\\lim _{ x\\rightarrow c}\\frac{g(x) - g(c)} {x - c}.}",
+          "id": "c5-Equa",
+          "num": ""
+        }
+      ],
+      [
+        "(",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") − ",
+        "<i>g</i>",
+        "(",
+        "<i>c</i>",
+        "))∕(",
+        "<i>x</i>",
+        " − ",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        ", ",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        "))"
+      ],
+      [
+        "(",
+        "<i>c</i>",
+        ", ",
+        "<i>g</i>",
+        "(",
+        "<i>c</i>",
+        "))"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>x</i>",
+        " = ",
+        "<i>c</i>"
+      ]
+    ],
+    "page": 156,
+    "zh": "导数的几何意义，读者想必已经很熟悉了。给定函数【1】，我们把导数【2】理解为函数【3】的图像在定义域内各点【4】处的斜率。看看图【5】，就能明白下面这个数学定义的由来。【6】差商【7】表示过【8】与【9】两点的直线的斜率。令【10】趋于【11】并取极限，就为【12】处切线的斜率赋予了确切的数学意义。"
+  },
+  {
+    "uid": "5-0003",
+    "kind": "figure",
+    "en": "Figure 5.1 Definition of g′(c).",
+    "key": "5_Fig1",
+    "id": "c5-Fig1",
+    "page": 157,
+    "figure": {
+      "page": 157,
+      "box": [
+        35,
+        55,
+        405,
+        224
+      ],
+      "src": "assets/figures/fig-5-1.png",
+      "html": "图 5.1　<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>g</mi><mo>′</mo></msup><mo>(</mo><mi>c</mi><mo>)</mo></math> 的定义。",
+      "epub": "5_Fig1",
+      "width": 178.17
+    }
+  },
+  {
+    "uid": "5-0004",
+    "kind": "p",
+    "en": "The myriad applications of the derivative function are the topic of much of the calculus sequence, as well as several other upper-level courses in mathematics. None of these applied questions are pursued here in any length, but it should be pointed out that the rigorous underpinnings for differentiation worked out in this chapter are an essential foundation for any applied study. Eventually, as the derivative is subjected to more and more complex manipulations, it becomes crucial to know precisely how differentiation is defined and how it interacts with other mathematical operations.",
+    "math": [],
+    "page": 156,
+    "zh": "导函数的种种应用占了微积分系列课程的大量篇幅，也是其他几门高等数学课程的主要内容。这里不打算详细讨论这些应用问题，不过要指出，本章为求导建立的严格理论是研究任何应用问题的必要基础。随着涉及导数的运算越来越复杂，准确了解导数的定义以及求导与其他数学运算的关系，就变得至关重要。"
+  },
+  {
+    "uid": "5-0005",
+    "kind": "p",
+    "en": "Although physical applications are not explicitly discussed, we will encounter several questions of a more abstract quality as we develop the theory. Many of these are concerned with the relationship between differentiation and continuity. Are continuous functions always differentiable? If not, how nondifferentiable can a continuous function be? Are differentiable functions continuous? Given that a function 【1】 has a derivative at every point in its domain, what can we say about the function 【2】? Is 【3】 continuous? How accurately can we describe the set of all possible derivatives, or are there no restrictions? Put another way, if we are given an arbitrary function 【4】, is it always possible to find a differentiable function 【5】 such that 【6】, or are there some properties that 【7】 must possess for this to occur? In our study of continuity, we saw that restricting our attention to monotone functions had a significant impact on the answers to questions about sets of discontinuity. What effect, if any, does this same restriction have on our questions about potential sets of nondifferentiable points? Some of these issues are harder to resolve than others, and some remain unanswered in any satisfactory way.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        " = ",
+        "<i>g</i>"
+      ],
+      [
+        "<i>g</i>"
+      ]
+    ],
+    "page": 156,
+    "zh": "虽然我们不专门讨论物理应用，但在发展理论的过程中，会遇到一些比较抽象的问题，其中许多都与可导性和连续性的关系有关。连续函数一定可导吗？如果不一定，一个连续函数究竟能在多大范围内不可导？可导函数一定连续吗？假如函数【1】在定义域内每一点都有导数，我们能对函数【2】作出哪些断言？【3】连续吗？所有可能的导函数组成的集合，我们能刻画得多精确？还是说，其实没有任何限制？换句话说，任给一个函数【4】，是否总能找到一个可导函数【5】，满足【6】？要做到这一点，【7】是否必须具备某些性质？在研究连续性时我们看到，把讨论限制在单调函数的范围内，会大大改变有关间断点集的问题的答案。同样的限制对函数可能有哪些不可导点集这一问题又有什么影响呢？这些问题有些比另一些更难解决，有些至今仍未得到令人满意的解答。"
+  },
+  {
+    "uid": "5-0006",
+    "kind": "p",
+    "en": "A particularly useful class of examples for this discussion are functions of the form 【1】 When 【2】, we have seen (Example 【3】) that the oscillations of 【4】 prevent 【5】 from being continuous at 【6】. When 【7】, these oscillations are squeezed between 【8】 and 【9】, the result being that 【10】 is continuous at 【11】 (Example 【12】). Is 【13】 defined? Using the preceding definition, we get 【14】 which, as we now know, does not exist. Thus, 【15】 is not differentiable at 【16】. On the other hand, the same calculation shows that 【17】 is differentiable at zero. In fact, we have 【18】",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{g_{n}(x) = \\left \\{\\begin{array}{ll} x^{n}\\sin (1/x)&x\\neq 0 \\\\ 0 &x = 0. \\end{array} \\right.}",
+          "id": "c5-Equb",
+          "num": ""
+        }
+      ],
+      [
+        "<i>n</i>",
+        " = 0"
+      ],
+      [
+        "<a href=\"#c4-FPar7\">4.2.6</a>"
+      ],
+      [
+        "sin(1∕",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sub>0</sub>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>x</i>",
+        " = 0"
+      ],
+      [
+        "<i>n</i>",
+        " = 1"
+      ],
+      [
+        "| ",
+        "<i>x</i>",
+        " |"
+      ],
+      [
+        "− | ",
+        "<i>x</i>",
+        " |"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " = 0"
+      ],
+      [
+        "<a href=\"#c4-FPar24\">4.3.6</a>"
+      ],
+      [
+        {
+          "tex": "g_{1}^{{\\prime}}(0)"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{g_{1}^{{\\prime}}(0) =\\lim _{ x\\rightarrow 0}\\frac{g_{1}(x)} {x} =\\lim _{x\\rightarrow 0}\\sin (1/x),}",
+          "id": "c5-Equc",
+          "num": ""
+        }
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>x</i>",
+        " = 0"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g_{2}^{{\\prime}}(0) =\\lim _{ x\\rightarrow 0}x\\sin (1/x) = 0.}",
+          "id": "c5-Equd",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 157,
+    "zh": "下面这类函数对我们的讨论特别有用。【1】我们已经看到（例【3】），当【2】时，【4】的振荡使得【5】在【6】处不连续。当【7】时，这些振荡被夹在【8】和【9】之间，因而【10】在【11】处连续（例【12】）。那么，【13】有定义吗？由前面的定义得【14】我们已经知道，这个极限不存在。因此，【15】在【16】处不可导。另一方面，同样的计算表明，【17】在零点处可导。事实上，【18】"
+  },
+  {
+    "uid": "5-0007",
+    "kind": "p",
+    "en": "At points different from zero, we can use the familiar rules of differentiation (soon to be justified) to conclude that 【1】 is differentiable everywhere in 【2】 with 【3】 But now consider 【4】 Because the 【5】 term is not preceded by a factor of 【6】, we must conclude that this limit does not exist and that, consequently, the derivative function is not continuous. To summarize, the function 【7】 is continuous and differentiable everywhere on 【8】 (Fig. 【9】), the derivative function 【10】 is thus defined everywhere on 【11】, but 【12】 has a discontinuity at zero. The conclusion is that derivatives need not, in general, be continuous!",
+    "math": [
+      [
+        "<i>g</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        "<b>R</b>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g_{2}^{{\\prime}}(x) = \\left \\{\\begin{array}{ll} -\\cos (1/x) + 2x\\sin (1/x)&x\\neq 0 \\\\ 0 &x = 0. \\end{array} \\right.}",
+          "id": "c5-Eque",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\lim _{x\\rightarrow 0}g_{2}^{{\\prime}}(x).}",
+          "id": "c5-Equf",
+          "num": ""
+        }
+      ],
+      [
+        "cos(1∕",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sub>2</sub>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<b>R</b>"
+      ],
+      [
+        "<a href=\"#c5-Fig2\">5.2</a>"
+      ],
+      [
+        {
+          "tex": "g_{2}^{{\\prime}}"
+        }
+      ],
+      [
+        "<b>R</b>"
+      ],
+      [
+        {
+          "tex": "g_{2}^{{\\prime}}"
+        }
+      ]
+    ],
+    "page": 157,
+    "zh": "在非零点处，可以使用熟悉的求导法则（我们很快会证明这些法则）。结合零点处的计算，可知【1】在【2】上处处可导，且【3】现在来考察【4】由于【5】这一项前面没有因子【6】，这个极限不存在，因而导函数不连续。归纳起来，函数【7】在【8】上处处连续且可导（图【9】），于是导函数【10】在【11】上处处有定义，但【12】在零点处有一个间断点。可见，导函数未必连续！"
+  },
+  {
+    "uid": "5-0008",
+    "kind": "figure",
+    "en": "Figure 5.2 The function g 2(x) = x 2sin(1∕x) near zero.",
+    "key": "5_Fig2",
+    "id": "c5-Fig2",
+    "page": 158,
+    "figure": {
+      "page": 158,
+      "box": [
+        35,
+        55,
+        405,
+        223
+      ],
+      "src": "assets/figures/fig-5-2.png",
+      "html": "图 5.2　函数 <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mi>g</mi><mn>2</mn></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mi>sin</mi><mo>(</mo><mn>1</mn><mo>/</mo><mi>x</mi><mo>)</mo></math> 在零点附近的图像。",
+      "epub": "5_Fig2",
+      "width": 296.33
+    }
+  },
+  {
+    "uid": "5-0009",
+    "kind": "p",
+    "en": "The discontinuity in 【1】 is essential, meaning 【2】 does not exist as a one-sided limit. But, what about a function with a simple jump discontinuity? For example, does there exist a function 【3】 such that 【4】 A first impression may bring to mind the absolute value function, which has slopes of 【5】 at points to the left of zero and slopes of 【6】 to the right. However, the absolute value function is not differentiable at zero. We are seeking a function that is differentiable everywhere, including the point zero, where we are insisting that the slope of the graph be 【7】. The degree of difficulty of this request should start to become apparent. Without sacrificing differentiability at any point, we are demanding that the slopes jump from 【8】 to 【9】 and not attain any value in between.",
+    "math": [
+      [
+        {
+          "tex": "g_{2}^{{\\prime}}"
+        }
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow 0}g_{2}^{{\\prime}}(x)"
+        }
+      ],
+      [
+        "<i>h</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{h^{{\\prime}}(x) = \\left \\{\\begin{array}{ll} - 1&x \\leq 0 \\\\ 1 &x > 0. \\end{array} \\right.}",
+          "id": "c5-Equg",
+          "num": ""
+        }
+      ],
+      [
+        "− 1"
+      ],
+      [
+        "1"
+      ],
+      [
+        "− 1"
+      ],
+      [
+        "− 1"
+      ],
+      [
+        "1"
+      ]
+    ],
+    "page": 158,
+    "zh": "【1】在零点处的间断是本质间断，也就是说，【2】连单侧极限都不存在。那么，有简单跳跃间断点的函数能不能是导函数呢？例如，是否存在函数【3】，满足下式？【4】乍一想，也许会想到绝对值函数。它在零点左侧各点的斜率都是【5】，在右侧各点的斜率都是【6】。然而，绝对值函数在零点不可导。我们要找的函数必须处处可导，零点也不例外，而且还要求图像在零点处的斜率为【7】。难处就在这里。我们要求斜率从【8】一下子跳到【9】，跳过中间所有的值，同时又不牺牲任何一点的可导性。",
+    "erratum": "原书此处的极限式漏印下标 2。由上文及图 5.2 可知，所讨论的是函数 g₂ 的导数。"
+  },
+  {
+    "uid": "5-0010",
+    "kind": "p",
+    "en": "Although we have seen that continuity is not a required property of derivatives, the intermediate value property will prove a more stubborn quality to ignore.",
+    "math": [],
+    "page": 158,
+    "zh": "导函数未必连续，这一点我们已经见过。接下来将会看到，导函数却一定具有介值性。"
+  },
+  {
+    "uid": "5-0011",
+    "kind": "h2",
+    "en": "5.2 Derivatives and the Intermediate Value Property",
+    "id": "s5.2",
+    "source_id": "Sec2",
+    "page": 159,
+    "zh": "导数与介值性"
+  },
+  {
+    "uid": "5-0012",
+    "kind": "p",
+    "en": "Although the definition would technically make sense for more complicated domains, all of the interesting results about the relationship between a function and its derivative require that the domain of the given function be an interval. Thinking geometrically of the derivative as a rate of change, it should not be too surprising that we would want to confine the independent variable to move about a connected domain.",
+    "math": [],
+    "page": 159,
+    "zh": "尽管从形式上说，在更复杂的定义域上也能给出导数的定义，但有关函数与其导函数之间关系的种种有趣结果，都要求给定函数的定义域是一个区间。从几何上把导数看作变化率，就不难理解为什么我们希望自变量在一个连通的定义域内变化。"
+  },
+  {
+    "uid": "5-0013",
+    "kind": "p",
+    "en": "The theory of functional limits from Section 【1】 is all that is needed to supply a rigorous definition for the derivative.",
+    "math": [
+      [
+        "<a href=\"#c4-Sec2\">4.2</a>"
+      ]
+    ],
+    "page": 159,
+    "zh": "只要用到第【1】节的函数极限理论，就能给出导数的严格定义。"
+  },
+  {
+    "uid": "5-0014",
+    "kind": "head",
+    "en": "Definition 5.2.1 (Differentiability).",
+    "id": "c5-FPar1",
+    "page": 159,
+    "zh": "定义 5.2.1（可导性）"
+  },
+  {
+    "uid": "5-0015",
+    "kind": "p",
+    "en": "Let 【1】 be a function defined on an interval 【2】. Given 【3】, the derivative of 【4】 at 【5】 is defined by 【6】 provided this limit exists. In this case we say 【7】 is differentiable at 【8】. If 【9】 exists for all points 【10】, we say that 【11】 is differentiable on A.",
+    "math": [
+      [
+        {
+          "tex": "g: A \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g^{{\\prime}}(c) =\\lim _{ x\\rightarrow c}\\frac{g(x) - g(c)} {x - c}.}",
+          "id": "c5-Equh",
+          "num": ""
+        }
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>g</i>"
+      ]
+    ],
+    "page": 159,
+    "zh": "设【1】是定义在区间【2】上的函数。给定【3】，若下列极限存在，就将它定义为【4】在【5】处的导数。【6】此时称【7】在【8】处可导。若对每个【10】，【9】都存在，就称【11】在 A 上可导。"
+  },
+  {
+    "uid": "5-0016",
+    "kind": "head",
+    "en": "Example 5.2.2.",
+    "id": "c5-FPar2",
+    "page": 159,
+    "zh": "例 5.2.2"
+  },
+  {
+    "uid": "5-0017",
+    "kind": "p",
+    "en": "Consider 【1】, where 【2】, and let 【3】 be any arbitrary point in 【4】. Using the algebraic identity 【5】 we can calculate the familiar formula 【6】",
+    "math": [
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>x</i>",
+        " ",
+        "<sup><i>n</i></sup>"
+      ],
+      [
+        "<i>n</i>",
+        " ∈ ",
+        "<b>N</b>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<b>R</b>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{x^{n} - c^{n} = (x - c)(x^{n-1} + cx^{n-2} + c^{2}x^{n-3} + \\cdots + c^{n-1}),}",
+          "id": "c5-Equi",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle\\begin{array}{rcl}\\displaystyle  f^{{\\prime}}(c) =\\lim _{ x\\rightarrow c}\\frac{x^{n} - c^{n}} {x - c} & =&\\displaystyle  \\lim _{x\\rightarrow c}(x^{n-1} + cx^{n-2} + c^{2}x^{n-3} + \\cdots + c^{n-1}) {}\\\\ & =&\\displaystyle  c^{n-1} + c^{n-1} + \\cdots + c^{n-1} = nc^{n-1}. {}\\\\ \\end{array}",
+          "id": "c5-Equ1",
+          "num": ""
+        }
+      ]
+    ],
+    "label": "(i)",
+    "page": 159,
+    "zh": "考察【1】，其中【2】。任取【4】中的一点【3】，利用代数恒等式【5】便可以算出熟悉的公式【6】"
+  },
+  {
+    "uid": "5-0018",
+    "kind": "p",
+    "en": "If 【1】, then attempting to compute the derivative at 【2】 produces the limit 【3】 which is 【4】 or 【5】 depending on whether 【6】 approaches zero from the right or left. Consequently, this limit does not exist, and we conclude that 【7】 is not differentiable at zero.",
+    "math": [
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") = | ",
+        "<i>x</i>",
+        " |"
+      ],
+      [
+        "<i>c</i>",
+        " = 0"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g^{{\\prime}}(0) =\\lim _{ x\\rightarrow 0}\\frac{\\vert x\\vert } {x},}",
+          "id": "c5-Equj",
+          "num": ""
+        }
+      ],
+      [
+        "+ 1"
+      ],
+      [
+        "− 1"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>g</i>"
+      ]
+    ],
+    "label": "(ii)",
+    "page": 159,
+    "zh": "若【1】，尝试求【2】处的导数，就会遇到极限【3】当【6】分别从右侧和左侧趋于零时，所得结果分别为【4】和【5】。因此这个极限不存在，【7】在零点不可导。"
+  },
+  {
+    "uid": "5-0019",
+    "kind": "p",
+    "en": "Example 【1】 (ii) is a reminder that continuity of 【2】 does not imply that 【3】 is necessarily differentiable. On the other hand, if 【4】 is differentiable at a point, then it is true that 【5】 must be continuous at this point.",
+    "math": [
+      [
+        "<a href=\"#c5-FPar2\">5.2.2</a>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>g</i>"
+      ]
+    ],
+    "page": 159,
+    "zh": "例【1】的 (ii) 提醒我们，【2】连续并不意味着【3】一定可导。反过来，如果【4】在某点可导，【5】就一定在该点连续。"
+  },
+  {
+    "uid": "5-0020",
+    "kind": "head",
+    "en": "Theorem 5.2.3.",
+    "id": "c5-FPar3",
+    "page": 159,
+    "zh": "定理 5.2.3"
+  },
+  {
+    "uid": "5-0021",
+    "kind": "p",
+    "en": "If 【1】 is differentiable at a point 【2】, then 【3】 is continuous at 【4】 as well.",
+    "math": [
+      [
+        {
+          "tex": "g: A \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>c</i>",
+        " ∈ A"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>c</i>"
+      ]
+    ],
+    "page": 159,
+    "zh": "若函数【1】在点【2】处可导，则【3】在【4】处也连续。"
+  },
+  {
+    "uid": "5-0022",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-21",
+    "page": 160,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0023",
+    "kind": "p",
+    "en": "We are assuming that 【1】 exists, and we want to prove that 【2】. But notice that the Algebraic Limit Theorem for functional limits allows us to write 【3】 It follows that 【4】.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{g^{{\\prime}}(c) =\\lim _{ x\\rightarrow c}\\frac{g(x) - g(c)} {x - c} }",
+          "id": "c5-Equk",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow c}g(x) = g(c)"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\lim _{x\\rightarrow c}(g(x) - g(c)) =\\lim _{x\\rightarrow c}\\left (\\frac{g(x) - g(c)} {x - c} \\right )(x - c) = g^{{\\prime}}(c) \\cdot 0 = 0.}",
+          "id": "c5-Equl",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow c}g(x) = g(c)"
+        }
+      ]
+    ],
+    "page": 160,
+    "zh": "已知【1】存在，要证明【2】。注意，由函数极限的代数运算定理，可写出【3】于是【4】。"
+  },
+  {
+    "uid": "5-0024",
+    "kind": "h3",
+    "en": "Combinations of Differentiable Functions",
+    "id": "c5-Sec3",
+    "page": 160,
+    "zh": "可导函数的运算"
+  },
+  {
+    "uid": "5-0025",
+    "kind": "p",
+    "en": "The Algebraic Limit Theorem (Theorem 【1】) led easily to the conclusion that algebraic combinations of continuous functions are continuous. With only slightly more work, we arrive at a similar conclusion for sums, products, and quotients of differentiable functions.",
+    "math": [
+      [
+        "<a href=\"#c2-FPar21\">2.3.3</a>"
+      ]
+    ],
+    "page": 160,
+    "zh": "由极限的代数运算定理（定理【1】），很容易得到连续函数经代数运算后仍然连续。稍多花些工夫，也能对可导函数的和、积与商得出类似的结论。"
+  },
+  {
+    "uid": "5-0026",
+    "kind": "head",
+    "en": "Theorem 5.2.4 (Algebraic Differentiability Theorem).",
+    "id": "c5-FPar4",
+    "page": 160,
+    "zh": "定理 5.2.4（可导函数的代数运算定理）"
+  },
+  {
+    "uid": "5-0027",
+    "kind": "p",
+    "en": "Let 【1】 and 【2】 be functions defined on an interval A, and assume both are differentiable at some point 【3】. Then,",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ A"
+      ]
+    ],
+    "page": 160,
+    "zh": "设【1】和【2】是定义在区间 A 上的函数，且都在某点【3】处可导。则有下列结论。"
+  },
+  {
+    "uid": "5-0028",
+    "kind": "p",
+    "en": "【1】,",
+    "math": [
+      [
+        {
+          "tex": "(f + g)^{{\\prime}}(c) = f^{{\\prime}}(c) + g^{{\\prime}}(c)"
+        }
+      ]
+    ],
+    "label": "(i)",
+    "page": 160,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "5-0029",
+    "kind": "p",
+    "en": "【1】, for all 【2】,",
+    "math": [
+      [
+        {
+          "tex": "(kf)^{{\\prime}}(c) = kf^{{\\prime}}(c)"
+        }
+      ],
+      [
+        "<i>k</i>",
+        " ∈ ",
+        "<b>R</b>"
+      ]
+    ],
+    "label": "(ii)",
+    "page": 160,
+    "zh": "对任意【2】，都有【1】。"
+  },
+  {
+    "uid": "5-0030",
+    "kind": "p",
+    "en": "【1】, and",
+    "math": [
+      [
+        {
+          "tex": "(fg)^{{\\prime}}(c) = f^{{\\prime}}(c)g(c) + f(c)g^{{\\prime}}(c)"
+        }
+      ]
+    ],
+    "label": "(iii)",
+    "page": 160,
+    "zh": "【1】。"
+  },
+  {
+    "uid": "5-0031",
+    "kind": "p",
+    "en": "【1】, provided that 【2】.",
+    "math": [
+      [
+        {
+          "tex": "\\left (f/g\\right )^{{\\prime}}(c) = \\frac{g(c)f^{{\\prime}}(c)-f(c)g^{{\\prime}}(c)} {[g(c)]^{2}}"
+        }
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>c</i>",
+        ") ≠ 0"
+      ]
+    ],
+    "label": "(iv)",
+    "page": 160,
+    "zh": "若【2】，则【1】。"
+  },
+  {
+    "uid": "5-0032",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-31",
+    "page": 160,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0033",
+    "kind": "p",
+    "en": "Statements 【1】 and (ii) are left as exercises. To prove (iii), we rewrite the difference quotient as 【2】 Because 【3】 is differentiable at 【4】, it is continuous there and thus 【5】. This fact, together with the functional-limit version of the Algebraic Limit Theorem (Theorem 【6】), justifies the conclusion 【7】",
+    "math": [
+      [
+        "(i)"
+      ],
+      [
+        {
+          "display": "\\displaystyle\\begin{array}{rcl}\\displaystyle  \\frac{(fg)(x) - (fg)(c)} {x - c} & =&\\displaystyle  \\frac{f(x)g(x) - f(x)g(c) + f(x)g(c) - f(c)g(c)} {x - c} {}\\\\ & =&\\displaystyle  f(x)\\left [\\frac{g(x) - g(c)} {x - c} \\right ] + g(c)\\left [\\frac{f(x) - f(c)} {x - c} \\right ]. {}\\\\ \\end{array}",
+          "id": "c5-Equ2",
+          "num": ""
+        }
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow c}f(x) = f(c)"
+        }
+      ],
+      [
+        "4.2.4"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\lim _{x\\rightarrow c}\\frac{(fg)(x) - (fg)(c)} {x - c} = f(c)g^{{\\prime}}(c) + f^{{\\prime}}(c)g(c).}",
+          "id": "c5-Equm",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 160,
+    "zh": "【1】和 (ii) 留作习题。为证明 (iii)，将差商改写为【2】因为【3】在【4】处可导，所以在那里连续，从而【5】。结合这一事实与函数极限的代数运算定理（定理【6】），就得到【7】"
+  },
+  {
+    "uid": "5-0034",
+    "kind": "p",
+    "en": "A similar proof of (iv) is possible, or we can use an argument based on the next result. Each of these options is discussed in Exercise 【1】.",
+    "math": [
+      [
+        "<a href=\"#c5-FPar10\">5.2.3</a>"
+      ]
+    ],
+    "page": 160,
+    "zh": "(iv) 既可以类似地证明，也可以利用下一个结果来证明。习题【1】讨论了这两种方法。"
+  },
+  {
+    "uid": "5-0035",
+    "kind": "p",
+    "en": "The composition of two differentiable functions also fortunately results in another differentiable function. This fact is referred to as the Chain Rule. To discover the proper formula for the derivative of the composition 【1】, we can write 【2】 With a little polish, this string of equations could qualify as a proof except for the pesky fact that the 【3】 expression causes problems in the denominator if 【4】 for 【5】 values in arbitrarily small neighborhoods of 【6】. (The function 【7】 discussed in Section 【8】 exhibits this behavior near 【9】.) The upcoming proof of the Chain Rule manages to finesse this problem but in content is essentially the argument just given. Another approach is sketched in Exercise 【10】.",
+    "math": [
+      [
+        "<i>g</i>",
+        " ∘ ",
+        "<i>f</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle\\begin{array}{rcl}\\displaystyle  (g \\circ f)^{{\\prime}}(c) =\\lim _{ x\\rightarrow c}\\frac{g(f(x)) - g(f(c))} {x - c} & =&\\displaystyle  \\lim _{x\\rightarrow c}\\frac{g(f(x)) - g(f(c))} {f(x) - f(c)} \\cdot \\frac{f(x) - f(c)} {x - c} {}\\\\ & =&\\displaystyle  g^{{\\prime}}(f(c)) \\cdot f^{{\\prime}}(c). {}\\\\ \\end{array}",
+          "id": "c5-Equ3",
+          "num": ""
+        }
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") − ",
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sub>2</sub>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#c5-Sec1\">5.1</a>"
+      ],
+      [
+        "<i>c</i>",
+        " = 0"
+      ],
+      [
+        "<a href=\"#c5-FPar11\">5.2.4</a>"
+      ]
+    ],
+    "page": 161,
+    "zh": "幸好，两个可导函数的复合仍然可导。这就是链式法则。要找出复合函数【1】的求导公式，不妨试写成【2】这一串等式稍加润色，似乎就能算作证明了。可是还有个棘手的问题。若在【6】的任意小去心邻域内都有某些【5】值使得【4】，分母中的【3】就会等于零。（第【8】节讨论过的函数【7】在【9】附近就有这种情形。）下面的证明巧妙地避开了这个问题，基本思路仍与刚才的论证相同。习题【10】还简述了另一种方法。"
+  },
+  {
+    "uid": "5-0036",
+    "kind": "head",
+    "en": "Theorem 5.2.5 (Chain Rule).",
+    "id": "c5-FPar5",
+    "page": 161,
+    "zh": "定理 5.2.5（链式法则）"
+  },
+  {
+    "uid": "5-0037",
+    "kind": "p",
+    "en": "Let 【1】 and 【2】 satisfy 【3】 so that the composition 【4】 is defined. If 【5】 is differentiable at 【6】 and if 【7】 is differentiable at 【8】, then 【9】 is differentiable at 【10】 with 【11】.",
+    "math": [
+      [
+        {
+          "tex": "f: A \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "g: B \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "f(A) \\subseteq B"
+        }
+      ],
+      [
+        "<i>g</i>",
+        " ∘ ",
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ A"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ") ∈ ",
+        "<i>B</i>"
+      ],
+      [
+        "<i>g</i>",
+        " ∘ ",
+        "<i>f</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        {
+          "tex": "(g \\circ f)^{{\\prime}}(c) = g^{{\\prime}}(f(c)) \\cdot f^{{\\prime}}(c)"
+        }
+      ]
+    ],
+    "page": 161,
+    "zh": "设【1】和【2】满足【3】，从而复合函数【4】有定义。若【5】在【6】处可导，且【7】在【8】处可导，则【9】在【10】处可导，且【11】。"
+  },
+  {
+    "uid": "5-0038",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-37",
+    "page": 161,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0039",
+    "kind": "p",
+    "en": "Because 【1】 is differentiable at 【2】, we know that 【3】 Another way to assert this same fact is to let 【4】 be the difference quotient 【5】 and observe that 【6】. At the moment, 【7】 is not defined when 【8】, but it should seem natural to declare that 【9】, so that 【10】 is continuous at 【11】.",
+    "math": [
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g^{{\\prime}}(f(c)) =\\lim _{ y\\rightarrow f(c)}\\frac{g(y) - g(f(c))} {y - f(c)}.}",
+          "id": "c5-Equn",
+          "num": ""
+        }
+      ],
+      [
+        "<i>d</i>",
+        "(",
+        "<i>y</i>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{ d(y) = \\frac{g(y) - g(f(c))} {y - f(c)}, }",
+          "id": "c5-Equ4",
+          "num": "(1)"
+        }
+      ],
+      [
+        {
+          "tex": "\\lim _{y\\rightarrow f(c)}d(y) = g^{{\\prime}}(f(c))"
+        }
+      ],
+      [
+        "<i>d</i>",
+        "(",
+        "<i>y</i>",
+        ")"
+      ],
+      [
+        "<i>y</i>",
+        " = ",
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "d(f(c)) = g^{{\\prime}}(f(c))"
+        }
+      ],
+      [
+        "<i>d</i>"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ")"
+      ]
+    ],
+    "page": 161,
+    "zh": "因为【1】在【2】处可导，所以【3】也可以换个说法。用【4】表示差商【5】就有【6】。到目前为止，【7】在【8】时还没有定义。不过，很自然地可以补充规定【9】，使【10】在【11】处连续。"
+  },
+  {
+    "uid": "5-0040",
+    "kind": "p",
+    "en": "Now, we come to the finesse. Equation 【1】 can be rewritten as 【2】 Observe that this equation holds for all 【3】 including 【4】. Thus, we are free to substitute 【5】 for any arbitrary 【6】. If 【7】, we can divide equation 【8】 by 【9】 to get 【10】 for all 【11】. Finally, taking the limit as 【12】 and applying the Algebraic Limit Theorem together with Theorem 【13】 yields the desired formula.",
+    "math": [
+      [
+        "(",
+        "<a href=\"#c5-Equ4\">1</a>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{ g(y) - g(f(c)) = d(y)(y - f(c)). }",
+          "id": "c5-Equ5",
+          "num": "(2)"
+        }
+      ],
+      [
+        "<i>y</i>",
+        " ∈ ",
+        "<i>B</i>"
+      ],
+      [
+        "<i>y</i>",
+        " = ",
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        "<i>y</i>",
+        " = ",
+        "<i>f</i>",
+        "(",
+        "<i>t</i>",
+        ")"
+      ],
+      [
+        "<i>t</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>t</i>",
+        " ≠ ",
+        "<i>c</i>"
+      ],
+      [
+        "(",
+        "<a href=\"#c5-Equ5\">2</a>",
+        ")"
+      ],
+      [
+        "(",
+        "<i>t</i>",
+        " − ",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\frac{g(f(t)) - g(f(c))} {t - c} = d(f(t))\\frac{(f(t) - f(c))} {t - c} }",
+          "id": "c5-Equo",
+          "num": ""
+        }
+      ],
+      [
+        "<i>t</i>",
+        " ≠ ",
+        "<i>c</i>"
+      ],
+      [
+        {
+          "tex": "t \\rightarrow c"
+        }
+      ],
+      [
+        "<a href=\"#c4-FPar27\">4.3.9</a>"
+      ]
+    ],
+    "page": 161,
+    "zh": "下面是证明的巧妙之处。把式【1】改写为【2】注意，这个等式对所有【3】都成立，包括【4】在内。因此，对任意【6】，我们都可以代入【5】。若【7】，便可将式【8】两边同除以【9】。这样，对所有【11】都有【10】最后，令【12】，应用极限的代数运算定理和定理【13】，即得所需公式。"
+  },
+  {
+    "uid": "5-0041",
+    "kind": "h3",
+    "en": "Darboux’s Theorem",
+    "id": "c5-Sec4",
+    "page": 162,
+    "zh": "达布定理"
+  },
+  {
+    "uid": "5-0042",
+    "kind": "p",
+    "en": "One conclusion from this chapter’s introduction is that although continuity is necessary for the derivative to exist, it is not the case that the derivative function itself will always be continuous. Our specific example was 【1】, where we set 【2】. By tinkering with the exponent of the leading 【3】 factor, it is possible to construct examples of differentiable functions with derivatives that are unbounded, or twice-differentiable functions that have discontinuous second derivatives (Exercise 【4】). The underlying principle in all of these examples is that by controlling the size of the oscillations of the original function, we can make the corresponding oscillations of the slopes volatile enough to prevent the existence of the relevant limits.",
+    "math": [
+      [
+        "<i>g</i>",
+        " ",
+        "<sub>2</sub>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>x</i>",
+        " ",
+        "<sup>2</sup>",
+        "sin(1∕",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sub>2</sub>",
+        "(0) = 0"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sup>2</sup>"
+      ],
+      [
+        "<a href=\"#c5-FPar14\">5.2.7</a>"
+      ]
+    ],
+    "page": 162,
+    "zh": "本章开头得出的一个结论是，尽管连续性是导数存在的必要条件，导函数本身却未必连续。我们用的具体例子是【1】，其中另规定【2】。只要调整前面那个因子【3】的指数，就可以构造出导函数无界的可导函数，或二阶导函数不连续的二阶可导函数（习题【4】）。这些例子的基本原理相同。通过控制原函数的振荡幅度，我们可以使相应的斜率振荡得足够剧烈，以致有关的极限不存在。"
+  },
+  {
+    "uid": "5-0043",
+    "kind": "p",
+    "en": "It is significant that for this class of examples, the discontinuities that arise are never simple jump discontinuities. (A precise definition of “jump discontinuity” is presented in Section 【1】) We are now ready to confirm our earlier suspicions that although derivatives do not in general have to be continuous, they do possess the intermediate value property. (See Definition 【2】.) This surprising observation is a fairly straightforward corollary to the more obvious observation that differentiable functions attain maximums and minimums only at points where the derivative is equal to zero (Fig. 【3】).",
+    "math": [
+      [
+        "<a href=\"#c4-Sec15\">4.6</a>"
+      ],
+      [
+        "<a href=\"#c4-FPar65\">4.5.3</a>"
+      ],
+      [
+        "<a href=\"#c5-Fig3\">5.3</a>"
+      ]
+    ],
+    "page": 162,
+    "zh": "值得注意的是，在这类例子里，出现的间断点从来都不是简单的跳跃间断点。（“跳跃间断点”的精确定义见第【1】节。）现在可以证实先前的猜想了。虽然导函数未必连续，但它确实具有介值性（见定义【2】）。这个出人意料的结论，其实很容易从一个更直观的事实推出。可导函数如果在区间内部取得最大值或最小值，那么该点的导数一定为零（图【3】）。"
+  },
+  {
+    "uid": "5-0044",
+    "kind": "figure",
+    "en": "Figure 5.3 The Interior Extremum Theorem.",
+    "key": "5_Fig3",
+    "id": "c5-Fig3",
+    "page": 162,
+    "figure": {
+      "page": 162,
+      "box": [
+        35,
+        55,
+        405,
+        227
+      ],
+      "src": "assets/figures/fig-5-3.png",
+      "html": "图 5.3　内点极值定理。",
+      "epub": "5_Fig3",
+      "width": 178.17
+    }
+  },
+  {
+    "uid": "5-0045",
+    "kind": "head",
+    "en": "Theorem 5.2.6 (Interior Extremum Theorem).",
+    "id": "c5-FPar6",
+    "page": 162,
+    "zh": "定理 5.2.6（内点极值定理）"
+  },
+  {
+    "uid": "5-0046",
+    "kind": "p",
+    "en": "Let 【1】 be differentiable on an open interval 【2】. If 【3】 attains a maximum value at some point 【4】 (i.e., 【8】 for all 【5】), then 【6】. The same is true if 【7】 is a minimum value.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "(<i>a</i>, <i>b</i>)"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>c</i> ∈ (<i>a</i>, <i>b</i>)"
+      ],
+      [
+        "<i>x</i> ∈ (<i>a</i>, <i>b</i>)"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        " (",
+        "<i>c</i>",
+        ") = 0"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        "<i>f</i>(<i>c</i>) ≥ <i>f</i>(<i>x</i>)"
+      ]
+    ],
+    "page": 162,
+    "zh": "设【1】在开区间【2】上可导。若【3】在某点【4】取得最大值，即对所有【5】都有【8】，则【6】。若【7】是最小值，结论也相同。"
+  },
+  {
+    "uid": "5-0047",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-46",
+    "page": 162,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0048",
+    "kind": "p",
+    "en": "Because 【1】 is in the open interval 【2】, we can construct two sequences 【3】 and 【4】, which converge to 【5】 and satisfy 【6】 for all 【7】. The fact that 【8】 is a maximum implies that 【9】 for all 【10】, and thus 【11】 by the Order Limit Theorem (Theorem 【12】). In a similar way, 【13】 for each 【14】 because both numerator and denominator are negative. This implies that 【15】 and therefore 【16】, as desired.",
+    "math": [
+      [
+        "<i>c</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "(",
+        "<i>y</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " &lt; ",
+        "<i>c</i>",
+        " &lt; ",
+        "<i>y</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        {
+          "tex": "n \\in \\mathbf{N}"
+        }
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>y</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ") − ",
+        "<i>f</i>",
+        "(",
+        "<i>c</i>",
+        ") ≤ 0"
+      ],
+      [
+        "<i>n</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{f^{{\\prime}}(c) =\\lim _{ n\\rightarrow \\infty }\\frac{f(y_{n}) - f(c)} {y_{n} - c} \\leq 0}",
+          "id": "c5-Equp",
+          "num": ""
+        }
+      ],
+      [
+        "<a href=\"#c2-FPar22\">2.3.4</a>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\frac{f(x_{n}) - f(c)} {x_{n} - c} \\geq 0}",
+          "id": "c5-Equq",
+          "num": ""
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{f^{{\\prime}}(c) =\\lim _{ n\\rightarrow \\infty }\\frac{f(x_{n}) - f(c)} {x_{n} - c} \\geq 0,}",
+          "id": "c5-Equr",
+          "num": ""
+        }
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>c</i>",
+        ") = 0"
+      ]
+    ],
+    "page": 162,
+    "zh": "因为【1】在开区间【2】内，我们可以构造两个数列【3】和【4】，它们都收敛于【5】，而且对所有【7】都有【6】。由于【8】是最大值，对所有【10】都有【9】。因此由极限的保序定理（定理【12】）得【11】同理，对每个【14】，由于分子非正而分母为负，有【13】这意味着【15】于是【16】，证毕。",
+    "erratum": "原书说分子、分母都为负。最大值未必只在一点取得，因此分子也可能为零。这里用“非正”即可推出所需的不等式。"
+  },
+  {
+    "uid": "5-0049",
+    "kind": "p",
+    "en": "The Interior Extremum Theorem is the fundamental fact behind the use of the derivative as a tool for solving applied optimization problems. This idea, discovered and exploited by Pierre de Fermat, is as old as the derivative itself. In a sense, finding maximums and minimums is arguably why Fermat invented his method of finding slopes of tangent lines. It was 【1】 years later that the French mathematician Gaston Darboux 【2】 pointed out that Fermat’s method of finding maximums and minimums carries with it the implication that if a derivative function attains two distinct values 【3】 and 【4】, then it must also attain every value in between.",
+    "math": [
+      [
+        "200"
+      ],
+      [
+        "(1842–1917)"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>a</i>",
+        ")"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>b</i>",
+        ")"
+      ]
+    ],
+    "page": 163,
+    "zh": "用导数解决实际最优化问题的依据正是内点极值定理。这个由皮埃尔·德·费马发现并运用的思想，和导数本身一样古老。从某种意义上说，费马之所以发明计算切线斜率的方法，很可能就是为了求最大值和最小值。过了【1】年，法国数学家加斯东·达布【2】指出，费马求最值的方法还蕴含着这样一个结论。如果一个导函数取到两个不同的值【3】和【4】，它就一定也取到这两个数之间的每一个值。"
+  },
+  {
+    "uid": "5-0050",
+    "kind": "head",
+    "en": "Theorem 5.2.7 (Darboux’s Theorem).",
+    "id": "c5-FPar7",
+    "page": 163,
+    "zh": "定理 5.2.7（达布定理）"
+  },
+  {
+    "uid": "5-0051",
+    "kind": "p",
+    "en": "If 【1】 is differentiable on an interval 【2】, and if 【3】 satisfies 【4】 ( or 【5】 ), then there exists a point 【6】 where 【7】.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "[a,",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>α</i>"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(a) <\\alpha < f^{{\\prime}}(b)"
+        }
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(a) >\\alpha > f^{{\\prime}}(b)"
+        }
+      ],
+      [
+        "<i>c</i>",
+        " ∈ (a,",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(c) =\\alpha"
+        }
+      ]
+    ],
+    "page": 163,
+    "zh": "若【1】在区间【2】上可导，且【3】满足【4】（或【5】），则存在点【6】使得【7】。"
+  },
+  {
+    "uid": "5-0052",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-51",
+    "page": 163,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0053",
+    "kind": "p",
+    "en": "We first simplify matters by defining a new function 【1】 on 【2】. Notice that 【3】 is differentiable on 【4】 with 【5】. In terms of 【6】, our hypothesis states that 【7】, and we hope to show that 【8】 for some 【9】.",
+    "math": [
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") −",
+        "<i>αx</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        {
+          "tex": "g^{{\\prime}}(x) = f^{{\\prime}}(x)-\\alpha"
+        }
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        {
+          "tex": "g^{{\\prime}}(a) < 0 < g^{{\\prime}}(b)"
+        }
+      ],
+      [
+        {
+          "tex": "g^{{\\prime}}(c) = 0"
+        }
+      ],
+      [
+        "<i>c</i>",
+        " ∈ (",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ]
+    ],
+    "page": 163,
+    "zh": "为简化问题，先在【2】上定义一个新函数【1】。注意，【3】在【4】上可导，且【5】。只需考虑定理中的第一种情形，另一种情形的证明类似。用【6】来表述，假设就成了【7】，而我们要证明的是，存在某个【9】使得【8】。"
+  },
+  {
+    "uid": "5-0054",
+    "kind": "p",
+    "en": "The remainder of the argument is outlined in Exercise 【1】.",
+    "math": [
+      [
+        "<a href=\"#c5-FPar18\">5.2.11</a>"
+      ]
+    ],
+    "page": 163,
+    "zh": "证明的其余步骤见习题【1】。"
+  },
+  {
+    "uid": "5-0055",
+    "kind": "h3",
+    "en": "Exercises",
+    "id": "c5-Sec5",
+    "page": 163,
+    "zh": "习题"
+  },
+  {
+    "uid": "5-0056",
+    "kind": "head",
+    "en": "Exercise 5.2.1.",
+    "id": "c5-FPar8",
+    "page": 163,
+    "zh": "习题 5.2.1"
+  },
+  {
+    "uid": "5-0057",
+    "kind": "p",
+    "en": "Supply proofs for parts 【1】 and (ii) of Theorem 【2】.",
+    "math": [
+      [
+        "(i)"
+      ],
+      [
+        "<a href=\"#c5-FPar4\">5.2.4</a>"
+      ]
+    ],
+    "page": 163,
+    "zh": "证明定理【2】中的【1】和 (ii)。"
+  },
+  {
+    "uid": "5-0058",
+    "kind": "head",
+    "en": "Exercise 5.2.2.",
+    "id": "c5-FPar9",
+    "page": 163,
+    "zh": "习题 5.2.2"
+  },
+  {
+    "uid": "5-0059",
+    "kind": "p",
+    "en": "Exactly one of the following requests is impossible. Decide which it is, and provide examples for the other three. In each case, let’s assume the functions are defined on all of 【1】.",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 163,
+    "zh": "下列四个要求中，恰有一个无法满足。指出是哪一个，并对其余三个各举一例。假设所有函数都在整个【1】上有定义。"
+  },
+  {
+    "uid": "5-0060",
+    "kind": "p",
+    "en": "Functions 【1】 and 【2】 not differentiable at zero but where 【3】 is differentiable at zero.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>fg</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 163,
+    "zh": "函数【1】和【2】在零点都不可导，【3】却在零点可导。"
+  },
+  {
+    "uid": "5-0061",
+    "kind": "p",
+    "en": "A function 【1】 not differentiable at zero and a function 【2】 differentiable at zero where 【3】 is differentiable at zero.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>fg</i>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 163,
+    "zh": "函数【1】在零点不可导，【2】在零点可导，且【3】在零点可导。"
+  },
+  {
+    "uid": "5-0062",
+    "kind": "p",
+    "en": "A function 【1】 not differentiable at zero and a function 【2】 differentiable at zero where 【3】 is differentiable at zero.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>f</i>",
+        " + ",
+        "<i>g</i>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 163,
+    "zh": "函数【1】在零点不可导，【2】在零点可导，且【3】在零点可导。"
+  },
+  {
+    "uid": "5-0063",
+    "kind": "p",
+    "en": "A function 【1】 differentiable at zero but not differentiable at any other point.",
+    "math": [
+      [
+        "<i>f</i>"
+      ]
+    ],
+    "label": "(d)",
+    "page": 163,
+    "zh": "函数【1】在零点可导，在其他各点都不可导。"
+  },
+  {
+    "uid": "5-0064",
+    "kind": "head",
+    "en": "Exercise 5.2.3.",
+    "id": "c5-FPar10",
+    "page": 164,
+    "zh": "习题 5.2.3"
+  },
+  {
+    "uid": "5-0065",
+    "kind": "p",
+    "en": "Use Definition 【1】 to produce the proper formula for the derivative of 【2】.",
+    "math": [
+      [
+        "<a href=\"#c5-FPar1\">5.2.1</a>"
+      ],
+      [
+        "<i>h</i>",
+        "(",
+        "<i>x</i>",
+        ") = 1∕",
+        "<i>x</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 164,
+    "zh": "从定义【1】出发，推导【2】的求导公式。"
+  },
+  {
+    "uid": "5-0066",
+    "kind": "p",
+    "en": "Combine the result in part (a) with the Chain Rule (Theorem 【1】) to supply a proof for part (iv) of Theorem 【2】.",
+    "math": [
+      [
+        "<a href=\"#c5-FPar5\">5.2.5</a>"
+      ],
+      [
+        "<a href=\"#c5-FPar4\">5.2.4</a>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 164,
+    "zh": "把 (a) 的结果与链式法则（定理【1】）结合起来，证明定理【2】的 (iv)。"
+  },
+  {
+    "uid": "5-0067",
+    "kind": "p",
+    "en": "Supply a direct proof of Theorem 【1】 (iv) by algebraically manipulating the difference quotient for 【2】 in a style similar to the proof of Theorem 【3】 (iii).",
+    "math": [
+      [
+        "<a href=\"#c5-FPar4\">5.2.4</a>"
+      ],
+      [
+        "(",
+        "<i>f</i>",
+        "∕",
+        "<i>g</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#c5-FPar4\">5.2.4</a>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 164,
+    "zh": "对【2】的差商作代数变形，仿照定理【3】中 (iii) 的证明，直接证明定理【1】的 (iv)。"
+  },
+  {
+    "uid": "5-0068",
+    "kind": "head",
+    "en": "Exercise 5.2.4.",
+    "id": "c5-FPar11",
+    "page": 164,
+    "zh": "习题 5.2.4"
+  },
+  {
+    "uid": "5-0069",
+    "kind": "p",
+    "en": "Follow these steps to provide a slightly modified proof of the Chain Rule.",
+    "math": [],
+    "page": 164,
+    "zh": "按照以下步骤，稍加改动前面的论证，给出链式法则的另一种证明。"
+  },
+  {
+    "uid": "5-0070",
+    "kind": "p",
+    "en": "Show that a function 【1】 is differentiable at 【2】 if and only if there exists a function 【3】 which is continuous at 【4】 and satisfies 【5】",
+    "math": [
+      [
+        {
+          "tex": "h: A \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>a</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "l: A \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{h(x) - h(a) = l(x)(x - a)\\quad \\quad \\text{对所有 }x \\in A\\text{ 均成立}.}",
+          "id": "c5-Equs",
+          "num": ""
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 164,
+    "zh": "证明函数【1】在【2】处可导，当且仅当存在函数【3】，在【4】处连续且满足【5】"
+  },
+  {
+    "uid": "5-0071",
+    "kind": "p",
+    "en": "Use this criterion for differentiability (in both directions) to prove Theorem 【1】.",
+    "math": [
+      [
+        "<a href=\"#c5-FPar5\">5.2.5</a>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 164,
+    "zh": "利用这个可导性判据的两个方向，证明定理【1】。"
+  },
+  {
+    "uid": "5-0072",
+    "kind": "head",
+    "en": "Exercise 5.2.5.",
+    "id": "c5-FPar12",
+    "page": 164,
+    "zh": "习题 5.2.5"
+  },
+  {
+    "uid": "5-0073",
+    "kind": "p",
+    "en": "Let 【1】",
+    "math": [
+      [
+        {
+          "tex": "f_{a}(x) = \\left \\{\\begin{array}{ll} x^{a}&x > 0 \\\\ 0 &x \\leq 0. \\end{array} \\right."
+        }
+      ]
+    ],
+    "page": 164,
+    "zh": "令【1】"
+  },
+  {
+    "uid": "5-0074",
+    "kind": "p",
+    "en": "For which values of 【1】 is 【2】 continuous at zero?",
+    "math": [
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>f</i><sub><i>a</i></sub>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 164,
+    "zh": "【1】取哪些值时，【2】在零点连续？"
+  },
+  {
+    "uid": "5-0075",
+    "kind": "p",
+    "en": "For which values of 【1】 is 【2】 differentiable at zero? In this case, is the derivative function continuous?",
+    "math": [
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>f</i><sub><i>a</i></sub>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 164,
+    "zh": "【1】取哪些值时，【2】在零点可导？此时导函数是否连续？"
+  },
+  {
+    "uid": "5-0076",
+    "kind": "p",
+    "en": "For which values of 【1】 is 【2】 twice-differentiable?",
+    "math": [
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>f</i><sub><i>a</i></sub>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 164,
+    "zh": "【1】取哪些值时，【2】二阶可导？"
+  },
+  {
+    "uid": "5-0077",
+    "kind": "head",
+    "en": "Exercise 5.2.6.",
+    "id": "c5-FPar13",
+    "page": 164,
+    "zh": "习题 5.2.6"
+  },
+  {
+    "uid": "5-0078",
+    "kind": "p",
+    "en": "Let 【1】 be defined on an interval 【2】, and let 【3】.",
+    "math": [
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ]
+    ],
+    "page": 164,
+    "zh": "设【1】定义在区间【2】上，且【3】。"
+  },
+  {
+    "uid": "5-0079",
+    "kind": "p",
+    "en": "Explain why 【1】 in Definition 【2】 could have been given by 【3】",
+    "math": [
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>c</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#c5-FPar1\">5.2.1</a>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g^{{\\prime}}(c) =\\lim _{ h\\rightarrow 0}\\frac{g(c + h) - g(c)} {h}.}",
+          "id": "c5-Equt",
+          "num": ""
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 164,
+    "zh": "说明为什么定义【2】中的【1】也可以用下式给出。【3】"
+  },
+  {
+    "uid": "5-0080",
+    "kind": "p",
+    "en": "Assume 【1】 is open. If 【2】 is differentiable at 【3】, show 【4】",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g^{{\\prime}}(c) =\\lim _{ h\\rightarrow 0}\\frac{g(c + h) - g(c - h)} {2h}.}",
+          "id": "c5-Equu",
+          "num": ""
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 164,
+    "zh": "假设【1】是开集。若【2】在【3】处可导，证明【4】"
+  },
+  {
+    "uid": "5-0081",
+    "kind": "head",
+    "en": "Exercise 5.2.7.",
+    "id": "c5-FPar14",
+    "page": 164,
+    "zh": "习题 5.2.7"
+  },
+  {
+    "uid": "5-0082",
+    "kind": "p",
+    "en": "Let 【1】 Find a particular (potentially noninteger) value for 【2】 so that",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{g_{a}(x) = \\left \\{\\begin{array}{ll} x^{a}\\sin (1/x)&x\\neq 0 \\\\ 0 &x = 0. \\end{array} \\right.}",
+          "id": "c5-Equv",
+          "num": ""
+        }
+      ],
+      [
+        "<i>a</i>"
+      ]
+    ],
+    "page": 164,
+    "zh": "令【1】对下面的每一种情形，分别找出一个合适的【2】值（不必是整数），使函数满足所列的条件。选取指数时，要使负数的相应幂在实数范围内有定义。"
+  },
+  {
+    "uid": "5-0083",
+    "kind": "p",
+    "en": "【1】 is differentiable on 【2】 but such that 【3】 is unbounded on 【4】.",
+    "math": [
+      [
+        "<i>g</i>",
+        " ",
+        "<sub><i>a</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "g_{a}^{{\\prime}}"
+        }
+      ],
+      [
+        "[0, 1]"
+      ]
+    ],
+    "label": "(a)",
+    "page": 164,
+    "zh": "【1】在【2】上可导，但【3】在【4】上无界。"
+  },
+  {
+    "uid": "5-0084",
+    "kind": "p",
+    "en": "【1】 is differentiable on 【2】 with 【3】 continuous but not differentiable at zero.",
+    "math": [
+      [
+        "<i>g</i>",
+        " ",
+        "<sub><i>a</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "g_{a}^{{\\prime}}"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 165,
+    "zh": "【1】在【2】上可导，【3】连续，但在零点不可导。"
+  },
+  {
+    "uid": "5-0085",
+    "kind": "p",
+    "en": "【1】 is differentiable on 【2】 and 【3】 is differentiable on 【4】, but such that 【5】 is not continuous at zero.",
+    "math": [
+      [
+        "<i>g</i>",
+        " ",
+        "<sub><i>a</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "g_{a}^{{\\prime}}"
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "g_{a}^{{\\prime\\prime}}"
+        }
+      ]
+    ],
+    "label": "(c)",
+    "page": 165,
+    "zh": "【1】在【2】上可导，【3】也在【4】上可导，但【5】在零点不连续。"
+  },
+  {
+    "uid": "5-0086",
+    "kind": "head",
+    "en": "Exercise 5.2.8.",
+    "id": "c5-FPar15",
+    "page": 165,
+    "zh": "习题 5.2.8"
+  },
+  {
+    "uid": "5-0087",
+    "kind": "p",
+    "en": "Review the definition of uniform continuity (Definition 【1】). Given a differentiable function 【2】, let’s say that 【3】 is uniformly differentiable on 【4】 if, given 【5】 there exists a 【6】 such that 【7】",
+    "math": [
+      [
+        "<a href=\"#c4-FPar45\">4.4.4</a>"
+      ],
+      [
+        {
+          "tex": "f: A \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "\\epsilon > 0"
+        }
+      ],
+      [
+        "<i>δ</i>",
+        " &gt; 0"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\text{若 }0<\\vert x-y\\vert<\\delta\\text{，则 }\\left\\vert\\frac{f(x)-f(y)}{x-y}-f^{\\prime}(y)\\right\\vert<\\epsilon.}",
+          "id": "c5-Equw",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 165,
+    "zh": "回顾一致连续性的定义（定义【1】）。给定可导函数【2】，如果对任意【5】，都存在【6】，使得对定义域中的任意两点，下式都成立，就称【3】在【4】上一致可导。【7】"
+  },
+  {
+    "uid": "5-0088",
+    "kind": "p",
+    "en": "Is 【1】 uniformly differentiable on 【2】? How about 【3】?",
+    "math": [
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>x</i>",
+        " ",
+        "<sup>2</sup>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>x</i>",
+        " ",
+        "<sup>3</sup>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 165,
+    "zh": "【1】在【2】上一致可导吗？【3】呢？"
+  },
+  {
+    "uid": "5-0089",
+    "kind": "p",
+    "en": "Show that if a function is uniformly differentiable on an interval 【1】, then the derivative must be continuous on 【2】.",
+    "math": [
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 165,
+    "zh": "证明，如果一个函数在区间【1】上一致可导，那么它的导函数一定在【2】上连续。"
+  },
+  {
+    "uid": "5-0090",
+    "kind": "p",
+    "en": "Is there a theorem analogous to Theorem 【1】 for differentiation? Are functions that are differentiable on a closed interval 【2】 necessarily uniformly differentiable?",
+    "math": [
+      [
+        "<a href=\"#c4-FPar48\">4.4.7</a>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ]
+    ],
+    "label": "(c)",
+    "page": 165,
+    "zh": "对于可导性，是否也有与定理【1】类似的结果？在闭区间【2】上可导的函数一定一致可导吗？"
+  },
+  {
+    "uid": "5-0091",
+    "kind": "head",
+    "en": "Exercise 5.2.9.",
+    "id": "c5-FPar16",
+    "page": 165,
+    "zh": "习题 5.2.9"
+  },
+  {
+    "uid": "5-0092",
+    "kind": "p",
+    "en": "Decide whether each conjecture is true or false. Provide an argument for those that are true and a counterexample for each one that is false.",
+    "math": [],
+    "page": 165,
+    "zh": "判断下列各猜想的真假。正确的请给出证明，错误的请举出反例。"
+  },
+  {
+    "uid": "5-0093",
+    "kind": "p",
+    "en": "If 【1】 exists on an interval and is not constant, then 【2】 must take on some irrational values.",
+    "math": [
+      [
+        {
+          "tex": "f^{{\\prime}}"
+        }
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 165,
+    "zh": "若【1】在某个区间上处处存在且不为常数，则【2】一定取到某些无理数值。"
+  },
+  {
+    "uid": "5-0094",
+    "kind": "p",
+    "en": "If 【1】 exists on an open interval and there is some point 【2】 where 【3】, then there exists a 【4】-neighborhood 【5】 around 【6】 in which 【7】 for all 【8】.",
+    "math": [
+      [
+        {
+          "tex": "f^{{\\prime}}"
+        }
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(c) > 0"
+        }
+      ],
+      [
+        {
+          "tex": "\\delta"
+        }
+      ],
+      [
+        {
+          "tex": "V _{\\delta }(c)"
+        }
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(x) > 0"
+        }
+      ],
+      [
+        {
+          "tex": "x \\in V _{\\delta }(c)"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 165,
+    "zh": "如果【1】在某个开区间上处处存在，且在某点【2】有【3】，那么【6】有一个【4】邻域【5】，使得对所有【8】都有【7】。"
+  },
+  {
+    "uid": "5-0095",
+    "kind": "p",
+    "en": "If 【1】 is differentiable on an interval containing zero and if 【2】, then it must be that 【3】.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow 0}f^{{\\prime}}(x) = L"
+        }
+      ],
+      [
+        {
+          "tex": "L = f^{{\\prime}}(0)"
+        }
+      ]
+    ],
+    "label": "(c)",
+    "page": 165,
+    "zh": "若【1】在包含零的某个区间上可导，且【2】，则必有【3】。"
+  },
+  {
+    "uid": "5-0096",
+    "kind": "head",
+    "en": "Exercise 5.2.10.",
+    "id": "c5-FPar17",
+    "page": 165,
+    "zh": "习题 5.2.10"
+  },
+  {
+    "uid": "5-0097",
+    "kind": "p",
+    "en": "Recall that a function 【1】 is increasing on 【2】 if 【3】 whenever 【4】 in 【5】. A familiar mantra from calculus is that a differentiable function is increasing if its derivative is positive, but this statement requires some sharpening in order to be completely accurate.",
+    "math": [
+      [
+        {
+          "tex": "f: (a,b) \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") ≤ ",
+        "<i>f</i>",
+        "(",
+        "<i>y</i>",
+        ")"
+      ],
+      [
+        "<i>x</i>",
+        " &lt; ",
+        "<i>y</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ]
+    ],
+    "page": 165,
+    "zh": "回想一下，若对【5】中任意满足【4】的两点都有【3】，就称函数【1】在【2】上递增。微积分里有句耳熟能详的话，可导函数的导数为正，函数就递增。不过，要把这句话说得完全准确，还需稍加推敲。"
+  },
+  {
+    "uid": "5-0098",
+    "kind": "p",
+    "en": "Show that the function 【1】 is differentiable on 【2】 and satisfies 【3】. Now, prove that 【4】 is not increasing over any open interval containing 【5】.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{g(x) = \\left \\{\\begin{array}{ll} x/2 + x^{2}\\sin (1/x)&x\\neq 0 \\\\ 0 &x = 0 \\end{array} \\right.}",
+          "id": "c5-Equx",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "tex": "g^{{\\prime}}(0) > 0"
+        }
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "0"
+      ]
+    ],
+    "page": 165,
+    "zh": "证明函数【1】在【2】上可导，且满足【3】。再证明【4】在任何包含【5】的开区间上都不递增。"
+  },
+  {
+    "uid": "5-0099",
+    "kind": "p",
+    "en": "In the next section we will see that 【1】 is indeed increasing on 【2】 if and only if 【3】 for all 【4】.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(x) \\geq 0"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ∈ (",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ]
+    ],
+    "page": 165,
+    "zh": "下一节将证明，对可导函数而言，【1】在【2】上递增，当且仅当对所有【4】都有【3】。"
+  },
+  {
+    "uid": "5-0100",
+    "kind": "head",
+    "en": "Exercise 5.2.11.",
+    "id": "c5-FPar18",
+    "page": 165,
+    "zh": "习题 5.2.11"
+  },
+  {
+    "uid": "5-0101",
+    "kind": "p",
+    "en": "Assume that 【1】 is differentiable on 【2】 and satisfies 【3】.",
+    "math": [
+      [
+        "<i>g</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        {
+          "tex": "g^{{\\prime}}(a) < 0 < g^{{\\prime}}(b)"
+        }
+      ]
+    ],
+    "page": 165,
+    "zh": "设【1】在【2】上可导，且【3】。"
+  },
+  {
+    "uid": "5-0102",
+    "kind": "p",
+    "en": "Show that there exists a point 【1】 where 【2】, and a point 【3】 where 【4】.",
+    "math": [
+      [
+        "<i>x</i>",
+        " ∈ (",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>a</i>",
+        ") &gt; ",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>y</i>",
+        " ∈ (",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>y</i>",
+        ") &lt; ",
+        "<i>g</i>",
+        "(",
+        "<i>b</i>",
+        ")"
+      ]
+    ],
+    "label": "(a)",
+    "page": 165,
+    "zh": "证明存在一点【1】使得【2】，还存在一点【3】使得【4】。"
+  },
+  {
+    "uid": "5-0103",
+    "kind": "p",
+    "en": "Now complete the proof of Darboux’s Theorem started earlier.",
+    "math": [],
+    "label": "(b)",
+    "page": 166,
+    "zh": "接着完成达布定理的证明。"
+  },
+  {
+    "uid": "5-0104",
+    "kind": "head",
+    "en": "Exercise 5.2.12 (Inverse functions).",
+    "id": "c5-FPar19",
+    "page": 166,
+    "zh": "习题 5.2.12（反函数）"
+  },
+  {
+    "uid": "5-0105",
+    "kind": "p",
+    "en": "If 【1】 is one-to-one, then there exists an inverse function 【2】 defined on the range of 【3】 given by 【4】 where 【5】. In Exercise 【6】 we saw that if 【7】 is continuous on 【8】, then 【9】 is continuous on its domain. Let’s add the assumption that 【10】 is differentiable on 【11】 with 【12】 for all 【13】. Show 【14】 is differentiable with 【15】",
+    "math": [
+      [
+        {
+          "tex": "f: [a,b] \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>−1</sup>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>−1</sup>",
+        "(",
+        "<i>y</i>",
+        ") = ",
+        "<i>x</i>"
+      ],
+      [
+        "<i>y</i>",
+        " = ",
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#c4-FPar73\">4.5.8</a>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>−1</sup>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(x)\\neq 0"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ∈ [",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>−1</sup>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\left (f^{-1}\\right )^{{\\prime}}(y) = \\frac{1} {f^{{\\prime}}(x)}\\quad \\text{其中 }y = f(x).}",
+          "id": "c5-Equy",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 166,
+    "zh": "设【1】是单射，则存在反函数【2】，其定义域为【3】的值域，当【5】时规定【4】。在习题【6】中我们看到，如果【7】在【8】上连续，那么【9】也在其定义域上连续。现在假设【10】在【11】上可导，且对所有【13】都有【12】。证明【14】可导，并且【15】"
+  },
+  {
+    "uid": "5-0106",
+    "kind": "h2",
+    "en": "5.3 The Mean Value Theorems",
+    "id": "s5.3",
+    "source_id": "Sec6",
+    "page": 166,
+    "zh": "中值定理"
+  },
+  {
+    "uid": "5-0107",
+    "kind": "p",
+    "en": "The Mean Value Theorem (Fig. 【1】) makes the geometrically plausible assertion that a differentiable function 【2】 on an interval 【3】 will, at some point, attain a slope equal to the slope of the line through the endpoints 【4】 and 【5】. More tersely put, 【6】 for at least one point 【7】.",
+    "math": [
+      [
+        "<a href=\"#c5-Fig4\">5.4</a>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>f</i>",
+        "(",
+        "<i>a</i>",
+        "))"
+      ],
+      [
+        "(",
+        "<i>b</i>",
+        ", ",
+        "<i>f</i>",
+        "(",
+        "<i>b</i>",
+        "))"
+      ],
+      [
+        {
+          "display": "\\displaystyle{f^{{\\prime}}(c) = \\frac{f(b) - f(a)} {b - a} }",
+          "id": "c5-Equz",
+          "num": ""
+        }
+      ],
+      [
+        "<i>c</i>",
+        " ∈ (",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ]
+    ],
+    "page": 166,
+    "zh": "中值定理（图【1】）说的是一件从几何上看来很自然的事。在区间【3】上可导的函数【2】，在某一点的斜率会等于通过两个端点【4】和【5】的直线的斜率。简言之，至少存在一点【7】使得【6】"
+  },
+  {
+    "uid": "5-0108",
+    "kind": "figure",
+    "en": "Figure 5.4 The Mean Value Theorem.",
+    "key": "5_Fig4",
+    "id": "c5-Fig4",
+    "page": 166,
+    "figure": {
+      "page": 166,
+      "box": [
+        35,
+        55,
+        405,
+        233
+      ],
+      "src": "assets/figures/fig-5-4.png",
+      "html": "图 5.4　中值定理。",
+      "epub": "5_Fig4",
+      "width": 229.33
+    }
+  },
+  {
+    "uid": "5-0109",
+    "kind": "p",
+    "en": "On the surface, there does not appear to be anything especially remarkable about this observation. Its validity appears undeniable—much like the Intermediate Value Theorem for continuous functions—and its proof is rather short. The ease of the proof, however, is misleading, as it is built on top of some hard-fought accomplishments from the study of limits and continuity. In this regard, the Mean Value Theorem is a kind of reward for a job well done. As we will see, it is a prize of exceptional value. Although the result itself is geometrically unsurprising, the Mean Value Theorem is the cornerstone of the proof for almost every major theorem pertaining to differentiation. We will use it to prove L’Hospital’s rules regarding limits of quotients of differentiable functions. A rigorous analysis of how infinite series of functions behave when differentiated requires the Mean Value Theorem (Theorem 【1】), and it is the crucial step in the proof of the Fundamental Theorem of Calculus (Theorem 【2】). It is also the fundamental concept underlying Lagrange’s Remainder Theorem (Theorem 【3】) which approximates the error between a Taylor polynomial and the function that generates it.",
+    "math": [
+      [
+        "<a href=\"#c6-FPar34\">6.4.3</a>"
+      ],
+      [
+        "<a href=\"#c7-FPar44\">7.5.1</a>"
+      ],
+      [
+        "<a href=\"#c6-FPar67\">6.6.3</a>"
+      ]
+    ],
+    "page": 166,
+    "zh": "乍看之下，这个结论似乎没有什么特别之处。它和连续函数的介值定理一样，正确性似乎无可置疑，证明也很短。不过，证明如此简单，很容易让人忘记，它建立在研究极限和连续性时来之不易的成果之上。从这个意义上说，中值定理是对先前努力的一份回报，而且我们很快就会看到，这份回报极其丰厚。尽管几何意义平淡无奇，几乎每一条与求导有关的重要定理，其证明都以中值定理为基石。我们将用它证明求可导函数之商的极限时用到的洛必达法则。要严格论证函数项级数在什么条件下可以逐项求导（见定理【1】），同样离不开中值定理。它还是证明微积分基本定理（定理【2】）的关键一步。拉格朗日余项定理（定理【3】）用来估计泰勒多项式与产生它的函数之间的误差，其背后的基本思想同样来自中值定理。"
+  },
+  {
+    "uid": "5-0110",
+    "kind": "p",
+    "en": "The Mean Value Theorem can be stated in various degrees of generality, each one important enough to be given its own special designation. Recall that the Extreme Value Theorem (Theorem 【1】) states that continuous functions on compact sets always attain maximum and minimum values. Combining this observation with the Interior Extremum Theorem for differentiable functions (Theorem 【2】) yields a special case of the Mean Value Theorem first noted by the mathematician Michel Rolle (1652–1719) (Fig. 【3】).",
+    "math": [
+      [
+        "<a href=\"#c4-FPar43\">4.4.2</a>"
+      ],
+      [
+        "<a href=\"#c5-FPar6\">5.2.6</a>"
+      ],
+      [
+        "<a href=\"#c5-Fig5\">5.5</a>"
+      ]
+    ],
+    "page": 167,
+    "zh": "中值定理有几种一般性不同的表述，每一种都很重要，都有自己的名称。回想一下，最值定理（定理【1】）说紧集上的连续函数总能取到最大值和最小值。把它与可导函数的内点极值定理（定理【2】）结合起来，就能得到中值定理的一个特例。最先注意到这个特例的是数学家米歇尔·罗尔（1652–1719），见图【3】。"
+  },
+  {
+    "uid": "5-0111",
+    "kind": "figure",
+    "en": "Figure 5.5 Rolle’s Theorem.",
+    "key": "5_Fig5",
+    "id": "c5-Fig5",
+    "page": 167,
+    "figure": {
+      "page": 167,
+      "box": [
+        35,
+        55,
+        405,
+        197
+      ],
+      "src": "assets/figures/fig-5-5.png",
+      "html": "图 5.5　罗尔定理。",
+      "epub": "5_Fig5",
+      "width": 197.5
+    }
+  },
+  {
+    "uid": "5-0112",
+    "kind": "head",
+    "en": "Theorem 5.3.1 (Rolle’s Theorem).",
+    "id": "c5-FPar20",
+    "page": 167,
+    "zh": "定理 5.3.1（罗尔定理）"
+  },
+  {
+    "uid": "5-0113",
+    "kind": "p",
+    "en": "Let 【1】 be continuous on 【2】 and differentiable on 【3】. If 【4】, then there exists a point 【5】 where 【6】.",
+    "math": [
+      [
+        {
+          "tex": "f: [a,b] \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "[a,",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "(a,",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>f</i>",
+        "(a) = ",
+        "<i>f</i>",
+        "(",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ (a,",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        " (",
+        "<i>c</i>",
+        ") = 0"
+      ]
+    ],
+    "page": 167,
+    "zh": "设【1】在【2】上连续，在【3】上可导。若【4】，则存在点【5】使得【6】。"
+  },
+  {
+    "uid": "5-0114",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-113",
+    "page": 167,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0115",
+    "kind": "p",
+    "en": "Because 【1】 is continuous on a compact set, 【2】 attains a maximum and a minimum. If both the maximum and minimum occur at the endpoints, then 【3】 is necessarily a constant function and 【4】 on all of 【5】. In this case, we can choose 【6】 to be any point we like. On the other hand, if either the maximum or minimum occurs at some point 【7】 in the interior 【8】, then it follows from the Interior Extremum Theorem (Theorem 【9】) that 【10】.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>x</i>",
+        ") = 0"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#c5-FPar6\">5.2.6</a>"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(c) = 0"
+        }
+      ]
+    ],
+    "page": 167,
+    "zh": "由于【1】在紧集上连续，【2】一定能取到最大值和最小值。若两个最值都在端点取得，那么由两端的函数值相等可知，【3】必为常函数，于是在整个【5】上都有【4】。此时可任取一个内点作为【6】。另一方面，如果最大值或最小值在区间【8】内的某点【7】处取得，那么由内点极值定理（定理【9】）得【10】。"
+  },
+  {
+    "uid": "5-0116",
+    "kind": "head",
+    "en": "Theorem 5.3.2 (Mean Value Theorem).",
+    "id": "c5-FPar21",
+    "page": 167,
+    "zh": "定理 5.3.2（中值定理）"
+  },
+  {
+    "uid": "5-0117",
+    "kind": "p",
+    "en": "If 【1】 is continuous on 【2】 and differentiable on 【3】, then there exists a point 【4】 where",
+    "math": [
+      [
+        {
+          "tex": "f: [a,b] \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "[a,",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "(a,",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ (a,",
+        "<i>b</i>",
+        ")"
+      ]
+    ],
+    "page": 167,
+    "zh": "若【1】在【2】上连续，在【3】上可导，则存在点【4】使得"
+  },
+  {
+    "uid": "5-0118",
+    "kind": "p",
+    "en": "【1】",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{f^{{\\prime}}(c) = \\frac{f(b) - f(a)} {b - a}.}",
+          "id": "c5-Equaa",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 167,
+    "zh": "【1】"
+  },
+  {
+    "uid": "5-0119",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-118",
+    "page": 167,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0120",
+    "kind": "p",
+    "en": "Notice that the Mean Value Theorem reduces to Rolle’s Theorem in the case where 【1】. The strategy of the proof is to reduce the more general statement to this special case.",
+    "math": [
+      [
+        "<i>f</i>",
+        "(",
+        "<i>a</i>",
+        ") = ",
+        "<i>f</i>",
+        "(",
+        "<i>b</i>",
+        ")"
+      ]
+    ],
+    "page": 167,
+    "zh": "注意，当【1】时，中值定理就化为罗尔定理。证明的思路是把一般情形化归为这个特例。"
+  },
+  {
+    "uid": "5-0121",
+    "kind": "p",
+    "en": "The equation of the line through 【1】 and 【2】 is 【3】",
+    "math": [
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>f</i>",
+        "(",
+        "<i>a</i>",
+        "))"
+      ],
+      [
+        "(",
+        "<i>b</i>",
+        ", ",
+        "<i>f</i>",
+        "(",
+        "<i>b</i>",
+        "))"
+      ],
+      [
+        {
+          "display": "\\displaystyle{y = \\left (\\frac{f(b) - f(a)} {b - a} \\right )(x - a) + f(a).}",
+          "id": "c5-Equab",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 168,
+    "zh": "经过点【1】和【2】的直线方程为【3】"
+  },
+  {
+    "uid": "5-0122",
+    "kind": "figure",
+    "en": "5_Figa",
+    "key": "5_Figa",
+    "id": "c5-Figa",
+    "page": 168,
+    "figure": {
+      "page": 168,
+      "box": [
+        35,
+        111,
+        405,
+        230
+      ],
+      "src": "assets/figures/p168-111.png",
+      "html": "",
+      "epub": "5_Figa",
+      "alt": "函数图像与割线的纵坐标之差",
+      "width": 158.5
+    }
+  },
+  {
+    "uid": "5-0123",
+    "kind": "p",
+    "en": "We want to consider the difference between this line and the function 【1】. To this end, let 【2】 and observe that 【3】 is continuous on 【4】, differentiable on 【5】, and satisfies 【6】. Thus, by Rolle’s Theorem, there exists a point 【7】 where 【8】. Because 【9】 we get 【10】 which completes the proof.",
+    "math": [
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{d(x) = f(x) -\\left [\\left (\\frac{f(b) - f(a)} {b - a} \\right )(x - a) + f(a)\\right ],}",
+          "id": "c5-Equac",
+          "num": ""
+        }
+      ],
+      [
+        "<i>d</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>d</i>",
+        "(",
+        "<i>a</i>",
+        ") = 0 = ",
+        "<i>d</i>",
+        "(",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ (",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>d</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>c</i>",
+        ") = 0"
+      ],
+      [
+        {
+          "display": "\\displaystyle{d^{{\\prime}}(x) = f^{{\\prime}}(x) -\\frac{f(b) - f(a)} {b - a},}",
+          "id": "c5-Equad",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{0 = f^{{\\prime}}(c) -\\frac{f(b) - f(a)} {b - a},}",
+          "id": "c5-Equae",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 168,
+    "zh": "我们想考察函数【1】与这条直线的纵坐标之差。为此令【2】注意，【3】在【4】上连续，在【5】上可导，且【6】。由罗尔定理，存在一点【7】使得【8】。由于【9】便得到【10】证毕。"
+  },
+  {
+    "uid": "5-0124",
+    "kind": "p",
+    "en": "The point has been made that the Mean Value Theorem manages to find its way into nearly every proof of any statement related to the geometrical nature of the derivative. As a simple example, if 【1】 is a constant function 【2】 on some interval 【3】, then a straightforward calculation of 【4】 using Definition 【5】 shows that 【6】 for all 【7】. But how do we prove the converse statement? If we know that a differentiable function 【8】 satisfies 【9】 everywhere on 【10】, our intuition suggests that we should be able to prove 【11】 is constant. It is the Mean Value Theorem that provides us with a way to articulate rigorously what seems geometrically valid.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>k</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        "<a href=\"#c5-FPar1\">5.2.1</a>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>x</i>",
+        ") = 0"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        {
+          "tex": "g^{{\\prime}}(x) = 0"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ]
+    ],
+    "page": 168,
+    "zh": "我们说过，只要证明中涉及导数的几何意义，几乎总能用到中值定理。举个简单的例子。如果【1】在区间【3】上是常函数【2】，那么用定义【5】直接计算【4】，就能证明对所有【7】都有【6】。反过来怎样证明呢？假如已知可导函数【8】在【10】上处处满足【9】，直觉告诉我们，应该能证明【11】是常数。中值定理正好能让我们严格证明这个几何上显而易见的事实。"
+  },
+  {
+    "uid": "5-0125",
+    "kind": "head",
+    "en": "Corollary 5.3.3.",
+    "id": "c5-FPar22",
+    "page": 168,
+    "zh": "推论 5.3.3"
+  },
+  {
+    "uid": "5-0126",
+    "kind": "p",
+    "en": "If 【1】 is differentiable on an interval A and satisfies 【2】 for all 【3】, then 【4】 for some constant 【5】.",
+    "math": [
+      [
+        {
+          "tex": "g: A \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>",
+        " (",
+        "<i>x</i>",
+        ") = 0"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ A"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>k</i>"
+      ],
+      [
+        "<i>k</i>",
+        " ∈ ",
+        "<i>R</i>"
+      ]
+    ],
+    "page": 168,
+    "zh": "若【1】在区间 A 上可导，且对所有【3】都有【2】，则存在常数【5】，使得【4】。"
+  },
+  {
+    "uid": "5-0127",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-126",
+    "page": 168,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0128",
+    "kind": "p",
+    "en": "Take 【1】 and assume 【2】. Applying the Mean Value Theorem to 【3】 on the interval 【4】, we see that 【5】 for some 【6】. Now, 【7】, so we conclude that 【8】. Set 【9】 equal to this common value. Because 【10】 and 【11】 are arbitrary, it follows that 【12】 for all 【13】.",
+    "math": [
+      [
+        "<i>x</i>",
+        ", ",
+        "<i>y</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>x</i>",
+        " &lt; ",
+        "<i>y</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "[",
+        "<i>x</i>",
+        ", ",
+        "<i>y</i>",
+        "]"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g^{{\\prime}}(c) = \\frac{g(y) - g(x)} {y - x} }",
+          "id": "c5-Equaf",
+          "num": ""
+        }
+      ],
+      [
+        "<i>c</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>c</i>",
+        ") = 0"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>y</i>",
+        ") = ",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>k</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>y</i>"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>k</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<i>A</i>"
+      ]
+    ],
+    "page": 168,
+    "zh": "任取【1】，设【2】。在区间【4】上对【3】应用中值定理，可知存在某个【6】使得【5】由于【7】，便得到【8】。用【9】表示这个共同的值。由【10】和【11】的任意性可知，对所有【13】都有【12】。"
+  },
+  {
+    "uid": "5-0129",
+    "kind": "head",
+    "en": "Corollary 5.3.4.",
+    "id": "c5-FPar23",
+    "page": 169,
+    "zh": "推论 5.3.4"
+  },
+  {
+    "uid": "5-0130",
+    "kind": "p",
+    "en": "If 【1】 and 【2】 are differentiable functions on an interval A and satisfy 【3】 for all 【4】, then 【5】 for some constant 【6】.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(x) = g^{{\\prime}}(x)"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ∈ A"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") + ",
+        "<i>k</i>"
+      ],
+      [
+        {
+          "tex": "k \\in \\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 169,
+    "zh": "若【1】和【2】是区间 A 上的可导函数，且对所有【4】都有【3】，则存在常数【6】，使得【5】。"
+  },
+  {
+    "uid": "5-0131",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-130",
+    "page": 169,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0132",
+    "kind": "p",
+    "en": "Let 【1】 and apply Corollary 【2】 to the differentiable function 【3】.",
+    "math": [
+      [
+        "<i>h</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") − ",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#c5-FPar22\">5.3.3</a>"
+      ],
+      [
+        "<i>h</i>"
+      ]
+    ],
+    "page": 169,
+    "zh": "令【1】，对可导函数【3】应用推论【2】即可。"
+  },
+  {
+    "uid": "5-0133",
+    "kind": "p",
+    "en": "The Mean Value Theorem has a more general form due to Cauchy. It is this generalized version of the theorem that is needed to analyze L’Hospital’s rules and Lagrange’s Remainder Theorem.",
+    "math": [],
+    "page": 169,
+    "zh": "柯西给出了中值定理的一种推广。研究洛必达法则和拉格朗日余项定理，恰好需要这种更一般的形式。"
+  },
+  {
+    "uid": "5-0134",
+    "kind": "head",
+    "en": "Theorem 5.3.5 (Generalized Mean Value Theorem).",
+    "id": "c5-FPar24",
+    "page": 169,
+    "zh": "定理 5.3.5（广义中值定理）"
+  },
+  {
+    "uid": "5-0135",
+    "kind": "p",
+    "en": "If 【1】 and 【2】 are continuous on the closed interval 【3】 and differentiable on the open interval 【4】, then there exists a point 【5】 where 【6】 If 【7】 is never zero on 【8】, then the conclusion can be stated as 【9】",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "[a,",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "(a,",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        "<i>c</i>",
+        " ∈ (a,",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{[f(b) - f(a)]g^{{\\prime}}(c) = [g(b) - g(a)]f^{{\\prime}}(c).}",
+          "id": "c5-Equag",
+          "num": ""
+        }
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        "(a,",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\frac{f^{{\\prime}}(c)} {g^{{\\prime}}(c)} = \\frac{f(b) - f(a)} {g(b) - g(a)}.}",
+          "id": "c5-Equah",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 169,
+    "zh": "若【1】和【2】都在闭区间【3】上连续，在开区间【4】上可导，则存在点【5】使得【6】若【7】在【8】上处处不为零，结论就可以写成【9】"
+  },
+  {
+    "uid": "5-0136",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-135",
+    "page": 169,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0137",
+    "kind": "p",
+    "en": "This result follows by applying the Mean Value Theorem to the function 【1】. The details are requested in Exercise 【2】.",
+    "math": [
+      [
+        "<i>h</i>",
+        "(",
+        "<i>x</i>",
+        ") = [",
+        "<i>f</i>",
+        "(",
+        "<i>b</i>",
+        ") − ",
+        "<i>f</i>",
+        "(",
+        "<i>a</i>",
+        ")]",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") − [",
+        "<i>g</i>",
+        "(",
+        "<i>b</i>",
+        ") − ",
+        "<i>g</i>",
+        "(",
+        "<i>a</i>",
+        ")]",
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#c5-FPar32\">5.3.5</a>"
+      ]
+    ],
+    "page": 169,
+    "zh": "对函数【1】应用中值定理即可得出结论。具体细节留作习题【2】。"
+  },
+  {
+    "uid": "5-0138",
+    "kind": "h3",
+    "en": "L’Hospital’s Rules",
+    "id": "c5-Sec7",
+    "page": 169,
+    "zh": "洛必达法则"
+  },
+  {
+    "uid": "5-0139",
+    "kind": "p",
+    "en": "The Algebraic Limit Theorem asserts that when taking a limit of a quotient of functions we can write 【1】 provided that each individual limit exists and 【2】 is not zero. If the denominator does converge to zero and the numerator has a nonzero limit, then it is not difficult to argue that the quotient 【3】 grows in absolute value without bound as 【4】 approaches 【5】. L’Hospital’s Rules are named for the Marquis de L’Hospital 【6】, who learned the results from his tutor, Johann Bernoulli 【7】, and published them in 1696 in what is regarded as the first calculus text. Stated in different levels of generality, they are an effective tool for handling the indeterminant cases when either numerator and denominator both tend to zero or both tend simultaneously to infinity.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{\\lim _{x\\rightarrow c}\\frac{f(x)} {g(x)} = \\frac{\\lim _{x\\rightarrow c}f(x)} {\\lim _{x\\rightarrow c}g(x)},}",
+          "id": "c5-Equai",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow c}g(x)"
+        }
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ")∕",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "(1661–1704)"
+      ],
+      [
+        "(1667–1748)"
+      ]
+    ],
+    "page": 169,
+    "zh": "由极限的代数运算定理可知，求两个函数之商的极限时，只要分子、分母的极限都存在，且【2】不为零，就可以写成【1】如果分母确实趋于零，而分子有非零极限，不难证明，当【4】趋于【5】时，商【3】的绝对值将无限增大。洛必达法则以洛必达侯爵【6】的名字命名。他从老师约翰·伯努利【7】那里学到了这些结果，1696 年又在一本被认为是首部微积分教材的著作中发表了它们。这些法则有一般性不同的表述，是处理分子和分母同时趋于零或同时趋于无穷这两类未定式的有效工具。"
+  },
+  {
+    "uid": "5-0140",
+    "kind": "head",
+    "en": "Theorem 5.3.6 (L’Hospital’s Rule: 0∕0 case).",
+    "id": "c5-FPar25",
+    "page": 170,
+    "zh": "定理 5.3.6（洛必达法则，0/0 型）"
+  },
+  {
+    "uid": "5-0141",
+    "kind": "p",
+    "en": "Let 【1】 and 【2】 be continuous on an interval containing a, and assume 【3】 and 【4】 are differentiable on this interval with the possible exception of the point a. If 【5】 and 【6】 for all 【7】, then 【8】",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>f</i>",
+        "(a) = ",
+        "<i>g</i>",
+        "(a) = 0"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>",
+        " (",
+        "<i>x</i>",
+        ") ≠ 0"
+      ],
+      [
+        "<i>x</i>",
+        " ≠ a"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\lim _{x\\rightarrow a}\\frac{f^{{\\prime}}(x)} {g^{{\\prime}}(x)} = L\\quad \\text{ 推出 }\\quad \\lim _{x\\rightarrow a}\\frac{f(x)} {g(x)} = L.}",
+          "id": "c5-Equaj",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 170,
+    "zh": "设【1】和【2】在含有 a 的某个区间上连续，且【3】和【4】在该区间上除 a 以外的每一点都可导。若【5】，且对区间内所有满足【7】的点都有【6】，则【8】"
+  },
+  {
+    "uid": "5-0142",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-141",
+    "page": 170,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0143",
+    "kind": "p",
+    "en": "This argument follows from a straightforward application of the Generalized Mean Value Theorem. It is requested as Exercise 【1】.",
+    "math": [
+      [
+        "<a href=\"#c5-FPar38\">5.3.11</a>"
+      ]
+    ],
+    "page": 170,
+    "zh": "直接应用广义中值定理即可证明，具体论证留作习题【1】。"
+  },
+  {
+    "uid": "5-0144",
+    "kind": "p",
+    "en": "L’Hospital’s Rule remains true if we replace the assumption that 【1】 with the hypothesis that 【2】. To this point we have not been explicit about what it means to say that a limit equals 【3】. The logical structure of such a definition is precisely the same as it is for finite functional limits. The difference is that rather than trying to force the function to take on values in some small 【4】-neighborhood around a proposed limit, we must show that 【5】 eventually exceeds any proposed upper bound. The arbitrarily small 【6】 is replaced by an arbitrarily large 【7】.",
+    "math": [
+      [
+        "<i>f</i>",
+        "(",
+        "<i>a</i>",
+        ") = ",
+        "<i>g</i>",
+        "(",
+        "<i>a</i>",
+        ") = 0"
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow a}g(x) = \\infty"
+        }
+      ],
+      [
+        "∞"
+      ],
+      [
+        "<i>ε</i>"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>ε</i>",
+        " &gt; 0"
+      ],
+      [
+        "<i>M</i>",
+        " &gt; 0"
+      ]
+    ],
+    "page": 170,
+    "zh": "即使不要求函数在该点连续，只要把【1】这一假设换成【2】，洛必达法则依然成立。到现在为止，我们还没有明确说过，极限等于【3】究竟指什么。这个定义的逻辑结构与有限函数极限的定义完全相同。对于有限极限，我们设法让函数值落在候选极限的一个很小的【4】邻域内。这里则必须证明，【5】最终会超过任意给定的上界。原先任意小的【6】换成了任意大的【7】。"
+  },
+  {
+    "uid": "5-0145",
+    "kind": "head",
+    "en": "Definition 5.3.7.",
+    "id": "c5-FPar26",
+    "page": 170,
+    "zh": "定义 5.3.7"
+  },
+  {
+    "uid": "5-0146",
+    "kind": "p",
+    "en": "Given 【1】 and a limit point 【2】 of 【3】, we say that 【4】 if, for every 【5】, there exists a 【6】 such that whenever 【7】 it follows that 【8】.",
+    "math": [
+      [
+        {
+          "tex": "g: A \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow c}g(x) = \\infty"
+        }
+      ],
+      [
+        "<i>M</i>",
+        " &gt; 0"
+      ],
+      [
+        "<i>δ</i>",
+        " &gt; 0"
+      ],
+      [
+        "0 &lt; | ",
+        "<i>x</i>",
+        " − ",
+        "<i>c</i>",
+        " | &lt; ",
+        "<i>δ</i>"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") ≥ ",
+        "<i>M</i>"
+      ]
+    ],
+    "page": 170,
+    "zh": "设【1】，【2】是【3】的一个极限点。我们说【4】，是指对任意【5】，都存在【6】，使得定义域内凡是满足【7】的点都有【8】。"
+  },
+  {
+    "uid": "5-0147",
+    "kind": "p",
+    "en": "We can define 【1】 in a similar way.",
+    "math": [
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow c}g(x) = -\\infty"
+        }
+      ]
+    ],
+    "page": 170,
+    "zh": "同样可以定义【1】。"
+  },
+  {
+    "uid": "5-0148",
+    "kind": "p",
+    "en": "The following version of L’Hospital’s Rule is typically referred to as the 【1】 case even though the hypothesis only requires that the function in the denominator tend to infinity. To simplify the notation of the proof, we state the result using a one-sided limit.",
+    "math": [
+      [
+        "∞∕∞"
+      ]
+    ],
+    "page": 170,
+    "zh": "下面这个版本的洛必达法则通常称为【1】型，尽管假设只要求分母中的函数趋于无穷。为简化证明中的记号，我们用单侧极限来陈述这个结果。"
+  },
+  {
+    "uid": "5-0149",
+    "kind": "head",
+    "en": "Theorem 5.3.8 (L’Hospital’s Rule: ∞∕∞ case).",
+    "id": "c5-FPar27",
+    "page": 170,
+    "zh": "定理 5.3.8（洛必达法则，∞/∞ 型）"
+  },
+  {
+    "uid": "5-0150",
+    "kind": "p",
+    "en": "Assume 【1】 and 【2】 are differentiable on 【3】 and that 【4】 for all 【5】. If 【6】 (or 【7】), then 【8】",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "(a,",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "g^{{\\prime}}(x)\\neq 0"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ∈ (a,",
+        "<i>b</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow a}g(x) = \\infty"
+        }
+      ],
+      [
+        "−∞"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\lim _{x\\rightarrow a}\\frac{f^{{\\prime}}(x)} {g^{{\\prime}}(x)} = L\\quad \\text{ 推出 }\\quad \\lim _{x\\rightarrow a}\\frac{f(x)} {g(x)} = L.}",
+          "id": "c5-Equak",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 170,
+    "zh": "设【1】和【2】在【3】上可导，且对所有【5】都有【4】。若【6】（或极限为【7】），则有如下推论，其中各极限均从右侧取。【8】"
+  },
+  {
+    "uid": "5-0151",
+    "kind": "head",
+    "en": "Proof.",
+    "id": "c5-150",
+    "page": 170,
+    "zh": "证明"
+  },
+  {
+    "uid": "5-0152",
+    "kind": "p",
+    "en": "Let 【1】. Because 【2】, there exists a 【3】 such that 【4】 for all 【5】. For convenience of notation, let 【6】 and note that 【7】 is fixed for the remainder of the argument.",
+    "math": [
+      [
+        "<i>ε</i>",
+        " &gt; 0"
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow a}\\frac{f^{{\\prime}}(x)} {g^{{\\prime}}(x)} = L"
+        }
+      ],
+      [
+        "<i>δ</i>",
+        " ",
+        "<sub>1</sub>",
+        " &gt; 0"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\left \\vert \\frac{f^{{\\prime}}(x)} {g^{{\\prime}}(x)} - L\\right \\vert < \\frac{\\epsilon } {2}}",
+          "id": "c5-Equal",
+          "num": ""
+        }
+      ],
+      [
+        "<i>a</i>",
+        " &lt; ",
+        "<i>x</i>",
+        " &lt; ",
+        "<i>a</i>",
+        " +",
+        "<i>δ</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>t</i>",
+        " = ",
+        "<i>a</i>",
+        " +",
+        "<i>δ</i>",
+        " ",
+        "<sub>1</sub>"
+      ],
+      [
+        "<i>t</i>"
+      ]
+    ],
+    "page": 170,
+    "zh": "先证明分母趋于正无穷的情形。任取【1】。因为【2】，所以存在充分小的【3】，使得对所有【5】都有【4】为简化记号，令【6】，并使这一点落在给定的开区间内。在以下论证中，【7】始终固定。"
+  },
+  {
+    "uid": "5-0153",
+    "kind": "p",
+    "en": "Our functions are not defined at 【1】, but for any 【2】 we can apply the Generalized Mean Value Theorem on the interval 【3】 to get 【4】 for some 【5】. Our choice of 【6】 then implies 【7】 for all 【8】 in 【9】.",
+    "math": [
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ (",
+        "<i>a</i>",
+        ", ",
+        "<i>t</i>",
+        ")"
+      ],
+      [
+        "[",
+        "<i>x</i>",
+        ", ",
+        "<i>t</i>",
+        "]"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\frac{f(x) - f(t)} {g(x) - g(t)} = \\frac{f^{{\\prime}}(c)} {g^{{\\prime}}(c)}}",
+          "id": "c5-Equam",
+          "num": ""
+        }
+      ],
+      [
+        "<i>c</i>",
+        " ∈ (",
+        "<i>x</i>",
+        ", ",
+        "<i>t</i>",
+        ")"
+      ],
+      [
+        "<i>t</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{ L - \\frac{\\epsilon } {2} < \\frac{f(x) - f(t)} {g(x) - g(t)} < L + \\frac{\\epsilon } {2} }",
+          "id": "c5-Equ6",
+          "num": "(1)"
+        }
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        ", ",
+        "<i>t</i>",
+        ")"
+      ]
+    ],
+    "page": 170,
+    "zh": "两个函数都不必在【1】处有定义，但任取【2】，在区间【3】上应用广义中值定理，可知存在某个【5】，使得【4】由【6】的选法可知，对【9】中的所有【8】都有【7】"
+  },
+  {
+    "uid": "5-0154",
+    "kind": "p",
+    "en": "In an effort to isolate the fraction 【1】, the strategy is to multiply inequality 【2】 by 【3】. We need to be sure, however, that this quantity is positive, which amounts to insisting that 【4】. Because 【5】 is fixed and 【6】, we can choose 【7】 so that 【8】 for all 【9】. Carrying out the desired multiplication results in 【10】 which after some algebraic manipulations yields 【11】 Again, let’s remind ourselves that 【12】 is fixed and that 【13】. Thus, we can choose a 【14】 such that 【15】 implies that 【16】 is large enough to ensure that both 【17】 are less than 【18】 in absolute value. Putting this all together and choosing 【19】 guarantees that 【20】 for all 【21】.",
+    "math": [
+      [
+        {
+          "tex": "\\frac{f(x)} {g(x)}"
+        }
+      ],
+      [
+        "(",
+        "<a href=\"#c5-Equ6\">1</a>",
+        ")"
+      ],
+      [
+        "(",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") − ",
+        "<i>g</i>",
+        "(",
+        "<i>t</i>",
+        "))∕",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "1 &gt; ",
+        "<i>g</i>",
+        "(",
+        "<i>t</i>",
+        ")∕",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>t</i>"
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow a}g(x) = \\infty"
+        }
+      ],
+      [
+        "<i>δ</i>",
+        " ",
+        "<sub>2</sub>",
+        " &gt; 0"
+      ],
+      [
+        "<i>g</i>(<i>x</i>) &gt; max{0, <i>g</i>(<i>t</i>)}"
+      ],
+      [
+        "<i>a</i>",
+        " &lt; ",
+        "<i>x</i>",
+        " &lt; ",
+        "<i>a</i>",
+        " +",
+        "<i>δ</i>",
+        " ",
+        "<sub>2</sub>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\left (L - \\frac{\\epsilon } {2}\\right )\\left (1 - \\frac{g(t)} {g(x)}\\right ) < \\frac{f(x) - f(t)} {g(x)} < \\left (L + \\frac{\\epsilon } {2}\\right )\\left (1 - \\frac{g(t)} {g(x)}\\right ),}",
+          "id": "c5-Equan",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{L - \\frac{\\epsilon } {2} + \\frac{-Lg(t) + \\frac{\\epsilon } {2}g(t) + f(t)} {g(x)} < \\frac{f(x)} {g(x)} < L + \\frac{\\epsilon } {2} + \\frac{-Lg(t) - \\frac{\\epsilon } {2}g(t) + f(t)} {g(x)}.}",
+          "id": "c5-Equao",
+          "num": ""
+        }
+      ],
+      [
+        "<i>t</i>"
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow a}g(x) = \\infty"
+        }
+      ],
+      [
+        "<i>δ</i>",
+        " ",
+        "<sub>3</sub>"
+      ],
+      [
+        "<i>a</i>",
+        " &lt; ",
+        "<i>x</i>",
+        " &lt; ",
+        "<i>a</i>",
+        " +",
+        "<i>δ</i>",
+        " ",
+        "<sub>3</sub>"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\frac{-Lg(t) + \\frac{\\epsilon } {2}g(t) + f(t)} {g(x)} \\quad \\text{ 和 }\\quad \\frac{-Lg(t) - \\frac{\\epsilon } {2}g(t) + f(t)} {g(x)} }",
+          "id": "c5-Equap",
+          "num": ""
+        }
+      ],
+      [
+        "<i>ε</i>",
+        "∕2"
+      ],
+      [
+        {
+          "tex": "\\delta =\\min \\{\\delta _{1},\\delta _{2},\\delta _{3}\\}"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\left \\vert \\frac{f(x)} {g(x)} - L\\right \\vert <\\epsilon }",
+          "id": "c5-Equaq",
+          "num": ""
+        }
+      ],
+      [
+        "<i>a</i>",
+        " &lt; ",
+        "<i>x</i>",
+        " &lt; ",
+        "<i>a</i>",
+        " +",
+        "<i>δ</i>"
+      ]
+    ],
+    "page": 171,
+    "zh": "要分离出商【1】，我们打算在不等式【2】中同乘【3】。为此，要确保这个乘数为正，也就是说，须有【4】。因为【5】固定，且【6】，所以可取足够小的【7】，使得对一切【9】都有【8】。乘上这个正因子得到【10】稍作整理，便有【11】再次注意，【12】是固定的，而【13】。因此，可选取正数【14】，使得当【15】时，【16】足够大，能保证下面两项的绝对值都小于【18】。【17】综合以上各点，取【19】就能保证对所有【21】都有【20】若分母趋于负无穷，只需将分子和分母同时变号，即可归结为刚刚证明的情形。",
+    "erratum": "原书为保证乘数严格为正，使用了非严格不等式。由分母趋于正无穷，可直接要求 g(x) 严格大于 0 和 g(t)，从而保证乘数为正。"
+  },
+  {
+    "uid": "5-0155",
+    "kind": "h3",
+    "en": "Exercises",
+    "id": "c5-Sec8",
+    "page": 171,
+    "zh": "习题"
+  },
+  {
+    "uid": "5-0156",
+    "kind": "head",
+    "en": "Exercise 5.3.1.",
+    "id": "c5-FPar28",
+    "page": 171,
+    "zh": "习题 5.3.1"
+  },
+  {
+    "uid": "5-0157",
+    "kind": "p",
+    "en": "Recall from Exercise 【1】 that a function 【2】 is Lipschitz on 【3】 if there exists an 【4】 such that 【5】 for all 【6】 in 【7】.",
+    "math": [
+      [
+        "<a href=\"#c4-FPar57\">4.4.9</a>"
+      ],
+      [
+        {
+          "tex": "f: A \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>M</i>",
+        " &gt; 0"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\left \\vert \\frac{f(x) - f(y)} {x - y} \\right \\vert \\leq M}",
+          "id": "c5-Equar",
+          "num": ""
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ≠ ",
+        "<i>y</i>"
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "page": 171,
+    "zh": "回顾习题【1】。如果存在常数【4】，使得对【7】中的任意两点【6】都有下式成立，就称函数【2】在【3】上满足利普希茨条件。【5】"
+  },
+  {
+    "uid": "5-0158",
+    "kind": "p",
+    "en": "Show that if 【1】 is differentiable on a closed interval 【2】 and if 【3】 is continuous on 【4】, then 【5】 is Lipschitz on 【6】.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ]
+    ],
+    "label": "(a)",
+    "page": 171,
+    "zh": "证明：如果【1】在闭区间【2】上可导，且【3】在【4】上连续，那么【5】在【6】上满足利普希茨条件。"
+  },
+  {
+    "uid": "5-0159",
+    "kind": "p",
+    "en": "Review the definition of a contractive function in Exercise 【1】. If we add the assumption that 【2】 on 【3】, does it follow that 【4】 is contractive on this set?",
+    "math": [
+      [
+        "<a href=\"#c4-FPar38\">4.3.11</a>"
+      ],
+      [
+        "| ",
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>x</i>",
+        ") | &lt; 1"
+      ],
+      [
+        "[",
+        "<i>a</i>",
+        ", ",
+        "<i>b</i>",
+        "]"
+      ],
+      [
+        "<i>f</i>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 171,
+    "zh": "回顾习题【1】中压缩映射的定义。若再假设在【3】上有【2】，能否断定【4】在这个集合上是压缩映射？"
+  },
+  {
+    "uid": "5-0160",
+    "kind": "head",
+    "en": "Exercise 5.3.2.",
+    "id": "c5-FPar29",
+    "page": 172,
+    "zh": "习题 5.3.2"
+  },
+  {
+    "uid": "5-0161",
+    "kind": "p",
+    "en": "Let 【1】 be differentiable on an interval 【2】. If 【3】 on 【4】, show that 【5】 is one-to-one on 【6】. Provide an example to show that the converse statement need not be true.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>x</i>",
+        ") ≠ 0"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>A</i>"
+      ]
+    ],
+    "page": 172,
+    "zh": "设【1】在区间【2】上可导。若在【4】上处处有【3】，证明【5】在【6】上是单射。举例说明逆命题未必成立。"
+  },
+  {
+    "uid": "5-0162",
+    "kind": "head",
+    "en": "Exercise 5.3.3.",
+    "id": "c5-FPar30",
+    "page": 172,
+    "zh": "习题 5.3.3"
+  },
+  {
+    "uid": "5-0163",
+    "kind": "p",
+    "en": "Let 【1】 be a differentiable function defined on the interval 【2】, and assume that 【3】, and 【4】.",
+    "math": [
+      [
+        "<i>h</i>"
+      ],
+      [
+        "[0, 3]"
+      ],
+      [
+        "<i>h</i>",
+        "(0) = 1, ",
+        "<i>h</i>",
+        "(1) = 2"
+      ],
+      [
+        "<i>h</i>",
+        "(3) = 2"
+      ]
+    ],
+    "page": 172,
+    "zh": "设【1】在区间【2】上可导，且【3】，【4】。"
+  },
+  {
+    "uid": "5-0164",
+    "kind": "p",
+    "en": "Argue that there exists a point 【1】 where 【2】.",
+    "math": [
+      [
+        "<i>d</i>",
+        " ∈ [0, 3]"
+      ],
+      [
+        "<i>h</i>",
+        "(",
+        "<i>d</i>",
+        ") = ",
+        "<i>d</i>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 172,
+    "zh": "说明存在一点【1】使得【2】。"
+  },
+  {
+    "uid": "5-0165",
+    "kind": "p",
+    "en": "Argue that at some point 【1】 we have 【2】.",
+    "math": [
+      [
+        "<i>c</i>"
+      ],
+      [
+        "<i>h</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>c</i>",
+        ") = 1∕3"
+      ]
+    ],
+    "label": "(b)",
+    "page": 172,
+    "zh": "说明在某一点【1】处有【2】。"
+  },
+  {
+    "uid": "5-0166",
+    "kind": "p",
+    "en": "Argue that 【1】 at some point in the domain.",
+    "math": [
+      [
+        "<i>h</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>x</i>",
+        ") = 1∕4"
+      ]
+    ],
+    "label": "(c)",
+    "page": 172,
+    "zh": "说明定义域内存在一点使得【1】。"
+  },
+  {
+    "uid": "5-0167",
+    "kind": "head",
+    "en": "Exercise 5.3.4.",
+    "id": "c5-FPar31",
+    "page": 172,
+    "zh": "习题 5.3.4"
+  },
+  {
+    "uid": "5-0168",
+    "kind": "p",
+    "en": "Let 【1】 be differentiable on an interval 【2】 containing zero, and assume 【3】 is a sequence in 【4】 with 【5】 and 【6】.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "<i>A</i>"
+      ],
+      [
+        {
+          "tex": "(x_{n}) \\rightarrow 0"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " ≠ 0"
+      ]
+    ],
+    "page": 172,
+    "zh": "设【1】在包含零点的区间【2】上可导，【3】是【4】中的一个数列，满足【5】且【6】。"
+  },
+  {
+    "uid": "5-0169",
+    "kind": "p",
+    "en": "If 【1】 for all 【2】, show 【3】 and 【4】.",
+    "math": [
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ") = 0"
+      ],
+      [
+        "<i>n</i>",
+        " ∈ ",
+        "<i>N</i>"
+      ],
+      [
+        "<i>f</i>",
+        "(0) = 0"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(0) = 0"
+      ]
+    ],
+    "label": "(a)",
+    "page": 172,
+    "zh": "若对所有【2】都有【1】，证明【3】且【4】。"
+  },
+  {
+    "uid": "5-0170",
+    "kind": "p",
+    "en": "Add the assumption that 【1】 is twice-differentiable at zero and show that 【2】 as well.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′′</sup>",
+        "(0) = 0"
+      ]
+    ],
+    "label": "(b)",
+    "page": 172,
+    "zh": "再假设【1】在零点二阶可导，证明此时还有【2】。"
+  },
+  {
+    "uid": "5-0171",
+    "kind": "head",
+    "en": "Exercise 5.3.5.",
+    "id": "c5-FPar32",
+    "page": 172,
+    "zh": "习题 5.3.5"
+  },
+  {
+    "uid": "5-0172",
+    "kind": "p",
+    "en": "Supply the details for the proof of Cauchy’s Generalized Mean Value Theorem (Theorem 【1】).",
+    "math": [
+      [
+        "<a href=\"#c5-FPar24\">5.3.5</a>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 172,
+    "zh": "补全柯西广义中值定理（定理【1】）的证明。"
+  },
+  {
+    "uid": "5-0173",
+    "kind": "p",
+    "en": "Give a graphical interpretation of the Generalized Mean Value Theorem analogous to the one given for the Mean Value Theorem at the beginning of Section 【1】. (Consider 【2】 and 【3】 as parametric equations for a curve.)",
+    "math": [
+      [
+        "<a href=\"#c5-Sec6\">5.3</a>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 172,
+    "zh": "仿照第【1】节开头对中值定理的几何解释，给出广义中值定理的几何解释。（把【2】和【3】看作一条参数曲线的两个坐标函数。）"
+  },
+  {
+    "uid": "5-0174",
+    "kind": "head",
+    "en": "Exercise 5.3.6.",
+    "id": "c5-FPar33",
+    "page": 172,
+    "zh": "习题 5.3.6"
+  },
+  {
+    "uid": "5-0175",
+    "kind": "p",
+    "en": "Let 【1】 be differentiable, 【2】, and 【3】 for all 【4】. Show 【5】 for all 【6】.",
+    "math": [
+      [
+        {
+          "tex": "g: [0,a] \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>g</i>",
+        "(0) = 0"
+      ],
+      [
+        "| ",
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>x</i>",
+        ") | ≤ ",
+        "<i>M</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ [0, ",
+        "<i>a</i>",
+        "]"
+      ],
+      [
+        "| ",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") | ≤ ",
+        "<i>Mx</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ [0, ",
+        "<i>a</i>",
+        "]"
+      ]
+    ],
+    "label": "(a)",
+    "page": 172,
+    "zh": "设【1】可导，【2】，且对所有【4】都有【3】。证明对所有【6】都有【5】。"
+  },
+  {
+    "uid": "5-0176",
+    "kind": "p",
+    "en": "Let 【1】 be twice differentiable, 【2】 and 【3】 for all 【4】. Show 【5】 for all 【6】.",
+    "math": [
+      [
+        {
+          "tex": "h: [0,a] \\rightarrow \\mathbf{R}"
+        }
+      ],
+      [
+        "<i>h</i>",
+        " ",
+        "<sup>′</sup>",
+        "(0) = ",
+        "<i>h</i>",
+        "(0) = 0"
+      ],
+      [
+        "| ",
+        "<i>h</i>",
+        " ",
+        "<sup>′′</sup>",
+        "(",
+        "<i>x</i>",
+        ") | ≤ ",
+        "<i>M</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ [0, ",
+        "<i>a</i>",
+        "]"
+      ],
+      [
+        "| ",
+        "<i>h</i>",
+        "(",
+        "<i>x</i>",
+        ") | ≤ ",
+        "<i>Mx</i>",
+        " ",
+        "<sup>2</sup>",
+        "∕2"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ [0, ",
+        "<i>a</i>",
+        "]"
+      ]
+    ],
+    "label": "(b)",
+    "page": 172,
+    "zh": "设【1】二阶可导，【2】，且对所有【4】都有【3】。证明对所有【6】都有【5】。"
+  },
+  {
+    "uid": "5-0177",
+    "kind": "p",
+    "en": "Conjecture and prove an analogous result for a function that is differentiable three times on 【1】.",
+    "math": [
+      [
+        "[0, ",
+        "<i>a</i>",
+        "]"
+      ]
+    ],
+    "label": "(c)",
+    "page": 172,
+    "zh": "对于在【1】上三阶可导的函数，提出并证明一个类似的结论。"
+  },
+  {
+    "uid": "5-0178",
+    "kind": "head",
+    "en": "Exercise 5.3.7.",
+    "id": "c5-FPar34",
+    "page": 172,
+    "zh": "习题 5.3.7"
+  },
+  {
+    "uid": "5-0179",
+    "kind": "p",
+    "en": "A fixed point of a function 【1】 is a value 【2】 where 【3】. Show that if 【4】 is differentiable on an interval with 【5】, then 【6】 can have at most one fixed point.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>x</i>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>x</i>",
+        ") ≠ 1"
+      ],
+      [
+        "<i>f</i>"
+      ]
+    ],
+    "page": 172,
+    "zh": "函数【1】的不动点是满足【3】的数【2】。证明，若【4】在某个区间上可导，且处处有【5】，那么【6】在该区间内至多有一个不动点。"
+  },
+  {
+    "uid": "5-0180",
+    "kind": "head",
+    "en": "Exercise 5.3.8.",
+    "id": "c5-FPar35",
+    "page": 172,
+    "zh": "习题 5.3.8"
+  },
+  {
+    "uid": "5-0181",
+    "kind": "p",
+    "en": "Assume 【1】 is continuous on an interval containing zero and differentiable for all 【2】. If 【3】, show 【4】 exists and equals 【5】.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>x</i>",
+        " ≠ 0"
+      ],
+      [
+        {
+          "tex": "\\lim _{x\\rightarrow 0}f^{{\\prime}}(x) = L"
+        }
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>",
+        "(0)"
+      ],
+      [
+        "<i>L</i>"
+      ]
+    ],
+    "page": 172,
+    "zh": "设【1】在包含零的某个区间上连续，且在该区间内所有满足【2】的点都可导。若【3】，证明【4】存在且等于【5】。"
+  },
+  {
+    "uid": "5-0182",
+    "kind": "head",
+    "en": "Exercise 5.3.9.",
+    "id": "c5-FPar36",
+    "page": 172,
+    "zh": "习题 5.3.9"
+  },
+  {
+    "uid": "5-0183",
+    "kind": "p",
+    "en": "Assume 【1】 and 【2】 are as described in Theorem 【3】, but now add the assumption that 【4】 and 【5】 are differentiable at 【6】, and 【7】 and 【8】 are continuous at 【9】 with 【10】. Find a short proof for the 【11】 case of L’Hospital’s Rule under this stronger hypothesis.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<a href=\"#c5-FPar25\">5.3.6</a>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>g</i>",
+        "′(",
+        "<i>a</i>",
+        ") ≠ 0"
+      ],
+      [
+        "0∕0"
+      ]
+    ],
+    "page": 172,
+    "zh": "设【1】和【2】满足定理【3】的假设。再假定【4】与【5】在【6】处可导，【7】与【8】在【9】处连续，且【10】。在这些更强的假设下，给出洛必达法则【11】型的一个简短证明。"
+  },
+  {
+    "uid": "5-0184",
+    "kind": "head",
+    "en": "Exercise 5.3.10.",
+    "id": "c5-FPar37",
+    "page": 173,
+    "zh": "习题 5.3.10"
+  },
+  {
+    "uid": "5-0185",
+    "kind": "p",
+    "en": "Let 【1】 and 【2】. Using the familiar properties of these functions, compute the limit as 【3】 approaches zero of 【4】, and 【5】. Explain why the results are surprising but not in conflict with the content of Theorem 【6】.【7】",
+    "math": [
+      [
+        {
+          "tex": "f(x) = x\\sin (1/x^{4})e^{-1/x^{2} }"
+        }
+      ],
+      [
+        {
+          "tex": "g(x) = e^{-1/x^{2} }"
+        }
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        "), ",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        "), ",
+        "<i>f</i>",
+        "(",
+        "<i>x</i>",
+        ")∕",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime}}(x)/g^{{\\prime}}(x)"
+        }
+      ],
+      [
+        "<a href=\"#c5-FPar25\">5.3.6</a>"
+      ],
+      [
+        "<a href=\"#c5-Fn1\"><sup>1</sup></a>"
+      ]
+    ],
+    "page": 173,
+    "zh": "令【1】，【2】。利用这两个函数的熟知性质，计算【3】趋于零时【4】以及【5】的极限。解释为什么这些结果虽令人意外，却并不违背定理【6】。【7】"
+  },
+  {
+    "uid": "5-0234",
+    "kind": "note",
+    "en": "A large class of “counterexamples” of this sort to L’Hospital’s Rule are explored in 【1】.",
+    "math": [
+      [
+        "[",
+        "<a href=\"#ref4\">4</a>",
+        "]"
+      ]
+    ],
+    "label": "注 1",
+    "id": "c5-Fn1",
+    "page": 173,
+    "zh": "文献【1】探讨了许多这类洛必达法则的“反例”。"
+  },
+  {
+    "uid": "5-0186",
+    "kind": "head",
+    "en": "Exercise 5.3.11.",
+    "id": "c5-FPar38",
+    "page": 173,
+    "zh": "习题 5.3.11"
+  },
+  {
+    "uid": "5-0187",
+    "kind": "p",
+    "en": "Use the Generalized Mean Value Theorem to furnish a proof of the 【1】 case of L’Hospital’s Rule (Theorem 【2】).",
+    "math": [
+      [
+        "0∕0"
+      ],
+      [
+        "<a href=\"#c5-FPar25\">5.3.6</a>"
+      ]
+    ],
+    "label": "(a)",
+    "page": 173,
+    "zh": "用广义中值定理证明【1】型洛必达法则（定理【2】）。"
+  },
+  {
+    "uid": "5-0188",
+    "kind": "p",
+    "en": "If we keep the first part of the hypothesis of Theorem 【1】 the same but we assume that 【2】 does it necessarily follow that 【3】",
+    "math": [
+      [
+        "<a href=\"#c5-FPar25\">5.3.6</a>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\lim _{x\\rightarrow a}\\frac{f^{{\\prime}}(x)} {g^{{\\prime}}(x)} = \\infty,}",
+          "id": "c5-Equas",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\lim _{x\\rightarrow a}\\frac{f(x)} {g(x)} = \\infty?}",
+          "id": "c5-Equat",
+          "num": ""
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 173,
+    "zh": "保持定理【1】中前半部分的假设不变，另假设【2】是否一定能推出【3】"
+  },
+  {
+    "uid": "5-0189",
+    "kind": "head",
+    "en": "Exercise 5.3.12.",
+    "id": "c5-FPar39",
+    "page": 173,
+    "zh": "习题 5.3.12"
+  },
+  {
+    "uid": "5-0190",
+    "kind": "p",
+    "en": "If 【1】 is twice differentiable on an open interval containing 【2】 and 【3】 is continuous at 【4】, show 【5】 (Compare this to Exercise 【6】.)",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        {
+          "tex": "f^{{\\prime\\prime}}"
+        }
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\lim _{h\\rightarrow 0}\\frac{f(a + h) - 2f(a) + f(a - h)} {h^{2}} = f^{{\\prime\\prime}}(a).}",
+          "id": "c5-Equau",
+          "num": ""
+        }
+      ],
+      [
+        "<a href=\"#c5-FPar13\">5.2.6</a>",
+        "(b)"
+      ]
+    ],
+    "page": 173,
+    "zh": "若【1】在包含【2】的某个开区间上二阶可导，且【3】在【4】处连续，证明【5】（与习题【6】比较。）"
+  },
+  {
+    "uid": "5-0191",
+    "kind": "h2",
+    "en": "5.4 A Continuous Nowhere-Differentiable Function",
+    "id": "s5.4",
+    "source_id": "Sec9",
+    "page": 173,
+    "zh": "一个处处连续却处处不可导的函数"
+  },
+  {
+    "uid": "5-0192",
+    "kind": "p",
+    "en": "Exploring the relationship between continuity and differentiability has led to both fruitful results and pathological counterexamples. The bulk of discussion to this point has focused on the continuity of derivatives, but historically a significant amount of debate revolved around the question of whether continuous functions were necessarily differentiable. Early in the chapter, we saw that continuity was a requirement for differentiability, but, as the absolute value function demonstrates, the converse of this proposition is not true. A function can be continuous but not differentiable at some point. But just how nondifferentiable can a continuous function be? Given a finite set of points, it is not difficult to imagine how to construct a graph with corners at each of these points, so that the corresponding function fails to be differentiable on this finite set. The trick gets more difficult, however, when the set becomes infinite. For instance, is it possible to construct a function that is continuous on all of 【1】 but fails to be differentiable at every rational point? Not only is this possible, but the situation is even more disconcerting. In 1872, Karl Weierstrass presented an example of a continuous function that was not differentiable at any point. (It seems to be the case that Bernhard Bolzano had his own example of such a beast as early as 1830, but it was not published until much later.)",
+    "math": [
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 173,
+    "zh": "对连续性与可导性之间关系的探索，既带来了丰硕的成果，也产生了一些病态的反例。到目前为止，我们主要讨论的是导函数的连续性。不过在历史上，连续函数是否一定可导也曾引起许多争论。本章开头我们已经知道，连续性是可导性的必要条件，但绝对值函数表明逆命题不成立。一个函数可以连续，却在某点不可导。那么，一个连续函数究竟能在多大范围内不可导呢？给定有限多个点，不难想象怎样画一条曲线，使它恰好在这些点出现折角。这样，相应的函数就在这有限多个点上不可导。可是，点集一旦变成无穷集，问题就棘手得多。例如，能否构造一个在【1】上连续、在每个有理点都不可导的函数？这当然可以，而实际情形甚至更令人惊讶。1872 年，卡尔·魏尔斯特拉斯给出了一个处处连续却处处不可导的函数。看来，伯恩哈德·波尔查诺早在 1830 年就已找到了这样的怪例，只是直到很久以后才发表出来。"
+  },
+  {
+    "uid": "5-0193",
+    "kind": "p",
+    "en": "Weierstrass actually discovered a class of nowhere-differentiable functions of the form 【1】 where the values of 【2】 and 【3】 are carefully chosen. Such functions are specific examples of Fourier series discussed in Section 【4】 The details of Weierstrass’ argument are simplified if we replace the cosine function with a piecewise linear function that has oscillations qualitatively like 【5】.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{f(x) =\\sum _{ n=0}^{\\infty }a^{n}\\cos (b^{n}x)}",
+          "id": "c5-Equav",
+          "num": ""
+        }
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>b</i>"
+      ],
+      [
+        "<a href=\"#c8-Sec25\">8.5</a>"
+      ],
+      [
+        "cos(",
+        "<i>x</i>",
+        ")"
+      ]
+    ],
+    "page": 174,
+    "zh": "魏尔斯特拉斯实际上发现了一整类处处不可导的函数，形如【1】其中【2】和【3】的值须仔细选取。这样的函数是傅里叶级数的具体例子，我们将在第【4】节讨论这类级数。如果把余弦函数换成一个振荡方式与【5】相似的分段线性函数，就能简化魏尔斯特拉斯的论证。"
+  },
+  {
+    "uid": "5-0194",
+    "kind": "p",
+    "en": "Define 【1】 on the interval 【2】 and extend the definition of 【3】 to all of 【4】 by requiring that 【5】. The result is a periodic “sawtooth” function (Fig. 【6】).",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{h(x) = \\vert x\\vert }",
+          "id": "c5-Equaw",
+          "num": ""
+        }
+      ],
+      [
+        "[−1, 1]"
+      ],
+      [
+        "<i>h</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ],
+      [
+        "<i>h</i>",
+        "(",
+        "<i>x</i>",
+        " + 2) = ",
+        "<i>h</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#c5-Fig6\">5.6</a>"
+      ]
+    ],
+    "page": 174,
+    "zh": "在区间【2】上定义【1】再要求【5】，把【3】延拓到整个【4】。所得函数是一个周期性的“锯齿”函数（图【6】）。"
+  },
+  {
+    "uid": "5-0195",
+    "kind": "figure",
+    "en": "Figure 5.6 The function h(x).",
+    "key": "5_Fig6",
+    "id": "c5-Fig6",
+    "page": 174,
+    "figure": {
+      "page": 174,
+      "box": [
+        35,
+        55,
+        405,
+        188
+      ],
+      "src": "assets/figures/fig-5-6.png",
+      "html": "图 5.6　函数 <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mo>(</mo><mi>x</mi><mo>)</mo></math>。",
+      "epub": "5_Fig6",
+      "width": 293.0
+    }
+  },
+  {
+    "uid": "5-0196",
+    "kind": "head",
+    "en": "Exercise 5.4.1.",
+    "id": "c5-FPar40",
+    "page": 174,
+    "zh": "习题 5.4.1"
+  },
+  {
+    "uid": "5-0197",
+    "kind": "p",
+    "en": "Sketch a graph of 【1】 on 【2】. Give a qualitative description of the functions 【3】 as 【4】 gets larger.",
+    "math": [
+      [
+        "(1∕2)",
+        "<i>h</i>",
+        "(2",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "[−2, 3]"
+      ],
+      [
+        {
+          "display": "\\displaystyle{h_{n}(x) = \\frac{1} {2^{n}}h(2^{n}x)}",
+          "id": "c5-Equax",
+          "num": ""
+        }
+      ],
+      [
+        "<i>n</i>"
+      ]
+    ],
+    "page": 174,
+    "zh": "画出【1】在【2】上的图像。定性描述下列函数的图像如何随【4】的增大而变化。【3】"
+  },
+  {
+    "uid": "5-0198",
+    "kind": "p",
+    "en": "Now, define 【1】 The claim is that 【2】 is continuous on all of 【3】 but fails to be differentiable at any point.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{g(x) =\\sum _{ n=0}^{\\infty }h_{ n}(x) =\\sum _{ n=0}^{\\infty } \\frac{1} {2^{n}}h(2^{n}x).}",
+          "id": "c5-Equay",
+          "num": ""
+        }
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 174,
+    "zh": "现在定义【1】我们断言，【2】在整个【3】上连续，却在任何一点都不可导。"
+  },
+  {
+    "uid": "5-0199",
+    "kind": "h3",
+    "en": "Infinite Series of Functions and Continuity",
+    "id": "c5-Sec10",
+    "page": 174,
+    "zh": "函数项级数与连续性"
+  },
+  {
+    "uid": "5-0200",
+    "kind": "p",
+    "en": "The definition of 【1】 is a significant departure from the way we usually define functions. For each 【2】, 【3】 is defined to be the value of an infinite series.",
+    "math": [
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>x</i>",
+        " ∈ ",
+        "<b>R</b>"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ]
+    ],
+    "page": 174,
+    "zh": "【1】的定义与我们平时定义函数的方式颇为不同。对每个【2】，我们都把【3】定义为一个无穷级数的和。"
+  },
+  {
+    "uid": "5-0201",
+    "kind": "head",
+    "en": "Exercise 5.4.2.",
+    "id": "c5-FPar41",
+    "page": 175,
+    "zh": "习题 5.4.2"
+  },
+  {
+    "uid": "5-0202",
+    "kind": "p",
+    "en": "Fix 【1】. Argue that the series 【2】 converges and thus 【3】 is properly defined.",
+    "math": [
+      [
+        {
+          "tex": "x \\in \\mathbf{R}"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\sum _{n=0}^{\\infty } \\frac{1} {2^{n}}h(2^{n}x)}",
+          "id": "c5-Equaz",
+          "num": ""
+        }
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ]
+    ],
+    "page": 175,
+    "zh": "固定【1】。说明级数【2】收敛，因而【3】确有定义。"
+  },
+  {
+    "uid": "5-0203",
+    "kind": "head",
+    "en": "Exercise 5.4.3.",
+    "id": "c5-FPar42",
+    "page": 175,
+    "zh": "习题 5.4.3"
+  },
+  {
+    "uid": "5-0204",
+    "kind": "p",
+    "en": "Taking the continuity of 【1】 as given, reference the proper theorems from Chapter 【2】 that imply that the finite sum 【3】 is continuous on 【4】.",
+    "math": [
+      [
+        "<i>h</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#ch4\">4</a>"
+      ],
+      [
+        {
+          "display": "\\displaystyle{g_{m}(x) =\\sum _{ n=0}^{m} \\frac{1} {2^{n}}h(2^{n}x)}",
+          "id": "c5-Equba",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 175,
+    "zh": "已知【1】连续。请指出第【2】章的哪些定理可以用来推出有限和【3】在【4】上连续。"
+  },
+  {
+    "uid": "5-0205",
+    "kind": "p",
+    "en": "This brings us to an archetypical question in analysis: When do conclusions that are valid in finite settings extend to infinite ones? A finite sum of continuous functions is certainly continuous, but does this necessarily hold for an infinite sum of continuous functions? In general, we will see that this is not always the case. For this particular sum, however, the continuity of the limit function 【1】 can be proved. Deciphering when results about finite sums of functions extend to infinite sums is one of the fundamental themes of Chapter 【2】 Although a self-contained argument for the continuity of 【3】 is not beyond our means at this point, we will nevertheless postpone the proof (see, for example, Exercise 【4】), leaving it as an enticement for the upcoming study of uniform convergence.",
+    "math": [
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<a href=\"#ch6\">6</a>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<a href=\"#c6-FPar39\">6.4.3</a>"
+      ]
+    ],
+    "page": 175,
+    "zh": "这就引出了分析学中一个典型的问题。在有限情形下成立的结论，什么时候能推广到无穷情形？有限个连续函数的和当然连续，可无穷多个连续函数的和也一定连续吗？我们将看到，一般说来，答案是否定的。不过，对于这里这个特殊的和，可以证明极限函数【1】连续。弄清楚关于函数有限和的结果何时能推广到无穷和，是第【2】章的基本主题之一。以我们目前的知识，要独立证明【3】连续也并非做不到。不过，还是暂且把证明留到后面（类似的例子见习题【4】），给即将开始的一致收敛性研究留一点悬念。"
+  },
+  {
+    "uid": "5-0206",
+    "kind": "head",
+    "en": "Exercise 5.4.4.",
+    "id": "c5-FPar43",
+    "page": 175,
+    "zh": "习题 5.4.4"
+  },
+  {
+    "uid": "5-0207",
+    "kind": "p",
+    "en": "As the graph in Figure 【1】 suggests, the structure of 【2】 is quite intricate. Answer the following questions, assuming that 【3】 is indeed continuous.",
+    "math": [
+      [
+        "<a href=\"#c5-Fig7\">5.7</a>"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ]
+    ],
+    "page": 175,
+    "zh": "从图【1】可以看出，【2】的结构相当复杂。假设【3】确实连续，回答下列问题。"
+  },
+  {
+    "uid": "5-0208",
+    "kind": "figure",
+    "en": "Figure 5.7 A sketch of 【$$g(x) =\\sum _{ n=0}^{\\infty }(1/2^{n})h(2^{n}x).$$】",
+    "key": "5_Fig7",
+    "id": "c5-Fig7",
+    "page": 175,
+    "figure": {
+      "page": 175,
+      "box": [
+        35,
+        55,
+        405,
+        230
+      ],
+      "src": "assets/figures/fig-5-7.png",
+      "html": "图 5.7　<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msubsup><mo>∑</mo><mrow><mi>n</mi><mo>=</mo><mn>0</mn></mrow><mi>∞</mi></msubsup><mo>(</mo><mn>1</mn><mo>/</mo><msup><mn>2</mn><mi>n</mi></msup><mo>)</mo><mi>h</mi><mo>(</mo><msup><mn>2</mn><mi>n</mi></msup><mi>x</mi><mo>)</mo></math> 的示意图。",
+      "epub": "5_Fig7",
+      "width": 294.33
+    }
+  },
+  {
+    "uid": "5-0209",
+    "kind": "p",
+    "en": "How do we know 【1】 attains a maximum value 【2】 on 【3】? What is this value?",
+    "math": [
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>M</i>"
+      ],
+      [
+        "[0, 2]"
+      ]
+    ],
+    "label": "(a)",
+    "page": 175,
+    "zh": "为什么【1】一定能在【3】上取到最大值【2】？这个最大值是多少？"
+  },
+  {
+    "uid": "5-0210",
+    "kind": "p",
+    "en": "Let 【1】 be the set of points in 【2】 where 【3】 attains its maximum. That is 【4】. Find one point in 【5】.",
+    "math": [
+      [
+        "<i>D</i>"
+      ],
+      [
+        "[0, 2]"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>D</i>",
+        " = { ",
+        "<i>x</i>",
+        " ∈ [0, 2]: ",
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ") = ",
+        "<i>M</i>",
+        "}"
+      ],
+      [
+        "<i>D</i>"
+      ]
+    ],
+    "label": "(b)",
+    "page": 176,
+    "zh": "记【1】为【2】中使【3】取到最大值的点所成的集合，即【4】。找出【5】中的一个点。"
+  },
+  {
+    "uid": "5-0211",
+    "kind": "p",
+    "en": "Is 【1】 finite, countable, or uncountable?",
+    "math": [
+      [
+        "<i>D</i>"
+      ]
+    ],
+    "label": "(c)",
+    "page": 176,
+    "zh": "【1】是有限集、可数无穷集，还是不可数集？"
+  },
+  {
+    "uid": "5-0212",
+    "kind": "h3",
+    "en": "Nondifferentiability",
+    "id": "c5-Sec11",
+    "page": 176,
+    "zh": "不可导性"
+  },
+  {
+    "uid": "5-0213",
+    "kind": "p",
+    "en": "When the proper tools are in place, the proof that 【1】 is continuous is quite straightforward. The more difficult task is to show that 【2】 is not differentiable at any point in 【3】.",
+    "math": [
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        {
+          "tex": "\\mathbf{R}"
+        }
+      ]
+    ],
+    "page": 176,
+    "zh": "有了合适的工具，证明【1】连续相当容易。困难得多的是证明【2】在【3】中任何一点都不可导。"
+  },
+  {
+    "uid": "5-0214",
+    "kind": "p",
+    "en": "Let’s first look at the point 【1】. Our function 【2】 does not appear to be differentiable here, and a rigorous proof is not too difficult. Consider the sequence 【3】, where 【4】.",
+    "math": [
+      [
+        "<i>x</i>",
+        " = 0"
+      ],
+      [
+        "<i>g</i>"
+      ],
+      [
+        {
+          "tex": "x_{m} = 1/2^{m}"
+        }
+      ],
+      [
+        "<i>m</i>",
+        " = 0, 1, 2, …"
+      ]
+    ],
+    "page": 176,
+    "zh": "先来看【1】。函数【2】在这里似乎不可导，严格证明这一点也不难。考虑数列【3】，其中【4】。"
+  },
+  {
+    "uid": "5-0215",
+    "kind": "head",
+    "en": "Exercise 5.4.5.",
+    "id": "c5-FPar44",
+    "page": 176,
+    "zh": "习题 5.4.5"
+  },
+  {
+    "uid": "5-0216",
+    "kind": "p",
+    "en": "Show that 【1】 and use this to prove that 【2】 does not exist.",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{\\frac{g(x_{m}) - g(0)} {x_{m} - 0} = m + 1,}",
+          "id": "c5-Equbb",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "g^{{\\prime}}(0)"
+        }
+      ]
+    ],
+    "page": 176,
+    "zh": "证明【1】并由此说明【2】不存在。"
+  },
+  {
+    "uid": "5-0217",
+    "kind": "p",
+    "en": "Any temptation to say something like 【1】 should be resisted. Setting 【2】 in the previous argument produces difference quotients heading toward 【3】. The geometric manifestation of this is the “cusp” that appears at 【4】 in the graph of 【5】.",
+    "math": [
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>",
+        "(0) = ∞"
+      ],
+      [
+        "<i>x</i>",
+        " ",
+        "<sub><i>m</i></sub>",
+        " = −(1∕2",
+        "<sup><i>m</i></sup>",
+        ")"
+      ],
+      [
+        "−∞"
+      ],
+      [
+        "<i>x</i>",
+        " = 0"
+      ],
+      [
+        "<i>g</i>"
+      ]
+    ],
+    "page": 176,
+    "zh": "切莫因此写出【1】这样的等式。在刚才的论证中若改取【2】，得到的差商就趋于【3】。这在几何上表现为【5】的图像在【4】处出现的“尖点”。"
+  },
+  {
+    "uid": "5-0218",
+    "kind": "head",
+    "en": "Exercise 5.4.6.",
+    "id": "c5-FPar45",
+    "page": 176,
+    "zh": "习题 5.4.6"
+  },
+  {
+    "uid": "5-0219",
+    "kind": "p",
+    "en": "Modify the previous argument to show that 【1】 does not exist. Show that 【2】 does not exist.",
+    "math": [
+      [
+        {
+          "tex": "g^{{\\prime}}(1)"
+        }
+      ],
+      [
+        {
+          "tex": "g^{{\\prime}}(1/2)"
+        }
+      ]
+    ],
+    "label": "(a)",
+    "page": 176,
+    "zh": "修改前面的论证，证明【1】不存在。再证明【2】也不存在。"
+  },
+  {
+    "uid": "5-0220",
+    "kind": "p",
+    "en": "Show that 【1】 does not exist for any rational number of the form 【2】 where 【3】 and 【4】.",
+    "math": [
+      [
+        {
+          "tex": "g^{{\\prime}}(x)"
+        }
+      ],
+      [
+        "<i>x</i>",
+        " = ",
+        "<i>p</i>",
+        "∕2",
+        "<sup><i>k</i></sup>"
+      ],
+      [
+        {
+          "tex": "p \\in \\mathbf{Z}"
+        }
+      ],
+      [
+        {
+          "tex": "k \\in \\mathbf{N} \\cup \\{ 0\\}"
+        }
+      ]
+    ],
+    "label": "(b)",
+    "page": 176,
+    "zh": "证明，对于任意形如【2】的有理数，其中【3】且【4】，【1】都不存在。"
+  },
+  {
+    "uid": "5-0221",
+    "kind": "p",
+    "en": "The points described in Exercise 【1】 are called dyadic points. If 【2】 is a dyadic rational number, then the function 【3】 has a corner at 【4】 as long as 【5】. Thus, it should not be too surprising that 【6】 fails to be differentiable at points of this form. The argument is more delicate at points between the dyadic points.",
+    "math": [
+      [
+        "<a href=\"#c5-FPar45\">5.4.6</a>",
+        " (b)"
+      ],
+      [
+        "<i>x</i>",
+        " = ",
+        "<i>p</i>",
+        "∕2",
+        "<sup><i>k</i></sup>"
+      ],
+      [
+        "<i>h</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "<i>n</i>",
+        " ≥ ",
+        "<i>k</i>"
+      ],
+      [
+        "<i>g</i>"
+      ]
+    ],
+    "page": 176,
+    "zh": "习题【1】中的点称为二进有理点。若【2】是二进有理数，那么只要【5】，函数【3】的图像就在【4】处有一个折角。因此，【6】在这样的点不可导并不奇怪。至于那些不是二进有理数的点，情况就复杂些了。"
+  },
+  {
+    "uid": "5-0222",
+    "kind": "p",
+    "en": "Assume 【1】 is not a dyadic number. For a fixed value of 【2】, 【10】 falls between two adjacent dyadic points with denominator 【11】, 【3】 Set 【4】 and 【5】. Repeating this for each 【6】 yields two sequences 【7】 and 【8】 satisfying 【9】",
+    "math": [
+      [
+        "<i>x</i>"
+      ],
+      [
+        {
+          "tex": "m \\in \\mathbf{N} \\cup \\{ 0\\}"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\frac{p_{m}} {2^{m}} < x < \\frac{p_{m} + 1} {2^{m}}.}",
+          "id": "c5-Equbc",
+          "num": ""
+        }
+      ],
+      [
+        {
+          "tex": "x_{m} = p_{m}/2^{m}"
+        }
+      ],
+      [
+        {
+          "tex": "y_{m} = (p_{m} + 1)/2^{m}"
+        }
+      ],
+      [
+        "<i>m</i>"
+      ],
+      [
+        "(",
+        "<i>x</i>",
+        " ",
+        "<sub><i>m</i></sub>",
+        ")"
+      ],
+      [
+        "(",
+        "<i>y</i>",
+        " ",
+        "<sub><i>m</i></sub>",
+        ")"
+      ],
+      [
+        {
+          "display": "\\displaystyle{\\lim x_{m} =\\lim y_{m} = x\\quad \\text{ 且 }\\quad x_{m} < x < y_{m}.}",
+          "id": "c5-Equbd",
+          "num": ""
+        }
+      ],
+      [
+        "<i>x</i>"
+      ],
+      [
+        "2<sup><i>m</i></sup>"
+      ]
+    ],
+    "page": 176,
+    "zh": "假定【1】不是二进有理数。任取【2】，则【10】必落在以【11】为公分母的两个相邻二进有理点之间，即【3】令【4】，【5】。对每个【6】都这样做，就得到两个数列【7】和【8】，满足【9】"
+  },
+  {
+    "uid": "5-0223",
+    "kind": "head",
+    "en": "Exercise 5.4.7.",
+    "id": "c5-FPar46",
+    "page": 177,
+    "zh": "习题 5.4.7"
+  },
+  {
+    "uid": "5-0224",
+    "kind": "p",
+    "en": "First prove the following general lemma: Let 【1】 be defined on an open interval 【2】 and assume 【3】 is differentiable at 【4】. If 【5】 and 【6】 are sequences satisfying 【7】 and 【8】, show 【9】",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>J</i>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>a</i>",
+        " ∈ ",
+        "<i>J</i>"
+      ],
+      [
+        "(",
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "(",
+        "<i>b</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        ")"
+      ],
+      [
+        "<i>a</i>",
+        " ",
+        "<sub><i>n</i></sub>",
+        " &lt; ",
+        "<i>a</i>",
+        " &lt; ",
+        "<i>b</i>",
+        " ",
+        "<sub><i>n</i></sub>"
+      ],
+      [
+        {
+          "tex": "\\lim a_{n} =\\lim b_{n} = a"
+        }
+      ],
+      [
+        {
+          "display": "\\displaystyle{f^{{\\prime}}(a) =\\lim _{ n\\rightarrow \\infty }\\frac{f(b_{n}) - f(a_{n})} {b_{n} - a_{n}}.}",
+          "id": "c5-Eqube",
+          "num": ""
+        }
+      ]
+    ],
+    "page": 177,
+    "zh": "先证明下面这个一般性的引理。设【1】定义在开区间【2】上，且【3】在【4】处可导。若数列【5】和【6】满足【7】且【8】，证明【9】",
+    "label": "(a)"
+  },
+  {
+    "uid": "5-0225",
+    "kind": "p",
+    "en": "Now use this lemma to show that 【1】 does not exist.",
+    "math": [
+      [
+        "<i>g</i>",
+        " ",
+        "<sup>′</sup>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ]
+    ],
+    "page": 177,
+    "zh": "再用这个引理证明【1】不存在。",
+    "label": "(b)"
+  },
+  {
+    "uid": "5-0226",
+    "kind": "p",
+    "en": "Weierstrass’s original 1872 paper contained a demonstration that the infinite sum 【1】 defined a continuous nowhere-differentiable function provided 【2】 and 【3】 was an odd integer satisfying 【4】. The condition on 【5】 is easy to understand. If 【6】, then 【7】 is a convergent geometric series, and the forthcoming Weierstrass 【8】-Test (Theorem 【9】) can be used to conclude that 【10】 is continuous. The restriction on 【11】 is more mysterious. In 【12】. Hardy extended Weierstrass’ result to include any value of 【13】 for which 【14】. Without looking at the details of either of these arguments, we nevertheless get a sense that the lack of a derivative is intricately tied to the relationship between the compression factor (the parameter 【15】) and the rate at which the frequency of the oscillations increases (the parameter 【16】).",
+    "math": [
+      [
+        {
+          "display": "\\displaystyle{f(x) =\\sum _{ n=0}^{\\infty }a^{n}\\cos (b^{n}x)}",
+          "id": "c5-Equbf",
+          "num": ""
+        }
+      ],
+      [
+        "0 &lt; ",
+        "<i>a</i>",
+        " &lt; 1"
+      ],
+      [
+        "<i>b</i>"
+      ],
+      [
+        "<i>ab</i>",
+        " &gt; 1 + 3",
+        "<i>π</i>",
+        "∕2"
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "0 &lt; ",
+        "<i>a</i>",
+        " &lt; 1"
+      ],
+      [
+        {
+          "tex": "\\sum _{n=0}^{\\infty }a^{n}"
+        }
+      ],
+      [
+        "M"
+      ],
+      [
+        "6.4.5"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>b</i>"
+      ],
+      [
+        "1916"
+      ],
+      [
+        "<i>b</i>"
+      ],
+      [
+        "<i>ab</i>",
+        " ≥ 1"
+      ],
+      [
+        "<i>a</i>"
+      ],
+      [
+        "<i>b</i>"
+      ]
+    ],
+    "page": 177,
+    "zh": "魏尔斯特拉斯在 1872 年的原始论文中证明，无穷和【1】定义了一个处处连续却处处不可导的函数，条件是【2】，而且【3】是满足【4】的奇整数。对【5】的限制很容易理解。如果【6】，那么【7】是收敛的几何级数，由后面将介绍的魏尔斯特拉斯【8】判别法（推论【9】）就能推出【10】连续。对【11】的限制却令人费解。【12】 年，G. H. 哈代将魏尔斯特拉斯的结果推广到满足【14】的任意【13】。即使不去细看这两个证明，我们也能感觉到，导数之所以不存在，与振幅的压缩因子（参数【15】）和振荡频率增大的速率（参数【16】）之间的关系密切相关。"
+  },
+  {
+    "uid": "5-0227",
+    "kind": "head",
+    "en": "Exercise 5.4.8.",
+    "id": "c5-FPar47",
+    "page": 177,
+    "zh": "习题 5.4.8"
+  },
+  {
+    "uid": "5-0228",
+    "kind": "p",
+    "en": "Review the argument for the nondifferentiability of 【1】 at nondyadic points. Does the argument still work if we replace 【2】 with the summation 【3】? Does the argument work for the function 【4】?",
+    "math": [
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        "<i>g</i>",
+        "(",
+        "<i>x</i>",
+        ")"
+      ],
+      [
+        {
+          "tex": "\\sum _{n=0}^{\\infty }(1/2^{n})h(3^{n}x)"
+        }
+      ],
+      [
+        {
+          "tex": "\\sum _{n=0}^{\\infty }(1/3^{n})h(2^{n}x)"
+        }
+      ]
+    ],
+    "page": 177,
+    "zh": "回顾证明【1】在非二进有理点处不可导的论证。如果把【2】换成级数【3】，这个论证还成立吗？对于函数【4】呢？"
+  },
+  {
+    "uid": "5-0229",
+    "kind": "h2",
+    "en": "5.5 Epilogue",
+    "id": "s5.5",
+    "source_id": "Sec12",
+    "page": 177,
+    "zh": "尾声"
+  },
+  {
+    "uid": "5-0230",
+    "kind": "p",
+    "en": "Far from being an anomaly to be relegated to the margins of our understanding of continuous functions, Weierstrass’s example and those like it should actually serve as a guide to our intuition. The image of continuity as a smooth curve in our mind’s eye severely misrepresents the situation and is the result of a bias stemming from an overexposure to the much smaller class of differentiable functions. The lesson here is that continuity is a strictly weaker notion than differentiability. In Section 【1】, we alluded to a corollary of the Baire Category Theorem, which asserts that Weierstrass’s construction is actually typical of continuous functions. We will see that most continuous functions are nowhere-differentiable, so that it is really the differentiable functions that are the exceptions rather than the rule. The details of how to phrase this observation more rigorously are spelled out in Section 【2】",
+    "math": [
+      [
+        "<a href=\"#c3-Sec16\">3.6</a>"
+      ],
+      [
+        "<a href=\"#c8-Sec6\">8.2</a>"
+      ]
+    ],
+    "page": 177,
+    "zh": "要理解连续函数，可别把魏尔斯特拉斯的例子以及其他类似的例子当作特例搁在一边。我们应当借助它们来培养直觉。提到连续函数，脑海中便浮现一条光滑的曲线，这种想象和实际情形相去甚远。之所以会有这样的偏见，是因为我们平时接触的多半是可导函数，而它们在连续函数中只占很小的一部分。我们从中学到的一点是，连续性严格弱于可导性。在第【1】节，我们提到过贝尔纲定理的一个推论。按照这个推论，魏尔斯特拉斯所构造的函数其实很有代表性。我们将看到，大多数连续函数都处处不可导，可导函数才是例外。第【2】节将详细说明怎样给这句话一个更严谨的表述。"
+  },
+  {
+    "uid": "5-0231",
+    "kind": "p",
+    "en": "To say that the nowhere-differentiable function 【1】 constructed in the previous section has “corners” at every point of its domain misses the mark. Weierstrass’s original class of nowhere-differentiable functions was constructed from infinite sums of smooth trigonometric functions. It is the densely nested oscillating structure that makes the definition of a tangent line impossible. So what happens when we restrict our attention to monotone functions? How nondifferentiable can an increasing function be? Given a finite set of points, it is not difficult to piece together a monotone function which has actual corners—and thus is not differentiable—at each point in the given set. A natural question is whether there exists a continuous, monotone function that is nowhere-differentiable. Weierstrass suspected that such a function existed but only managed to produce an example of a continuous, increasing function which failed to be differentiable on a countable dense set (Exercise 【2】). In 1903, the French mathematician Henri Lebesgue 【3】 demonstrated that Weierstrass’s intuition had failed on this account. Lebesgue proved that a continuous, monotone function would have to be differentiable at “almost” every point in its domain. To be specific, Lebesgue showed that, for every 【4】, the set of points where such a function fails to be differentiable can be covered by a countable union of intervals whose lengths sum to less than 【5】. This notion of “zero length,” or “measure zero” as it is called, was encountered in our discussion of the Cantor set and is explored more fully in Section 【6】, where Lebesgue’s substantial contribution to the theory of integration is discussed.",
+    "math": [
+      [
+        "<i>g</i>"
+      ],
+      [
+        "<a href=\"#c7-FPar55\">7.5.11</a>"
+      ],
+      [
+        "(1875–1941)"
+      ],
+      [
+        "<i>ε</i>",
+        " &gt; 0"
+      ],
+      [
+        "<i>ε</i>"
+      ],
+      [
+        "<a href=\"#c7-Sec14\">7.6</a>"
+      ]
+    ],
+    "page": 177,
+    "zh": "如果说上一节构造的处处不可导函数【1】在定义域的每一点都有“折角”，那就没抓住要害。魏尔斯特拉斯最初构造的那一类处处不可导函数，是光滑三角函数的无穷和。正是层层嵌套、密密交织的振荡使得切线无从定义。那么，如果只考虑单调函数，会怎样呢？递增函数能在多大范围内不可导？任给有限多个点，不难拼出一个单调函数，让它在每个指定点都有真正的折角，因而不可导。一个自然的问题是，有没有连续、单调却处处不可导的函数？魏尔斯特拉斯猜想这样的函数存在，但他只构造出了一个在可数稠密集上不可导的连续递增函数（习题【2】）。1903 年，法国数学家亨利·勒贝格【3】证明，魏尔斯特拉斯在这一点上的直觉错了。勒贝格证明，一个连续单调函数在定义域内“几乎”处处可导。具体地说，对每个【4】，这种函数的不可导点集都能用可数多个区间覆盖，且这些区间的长度之和小于【5】。我们在讨论康托尔集时已经遇到过这种“长度为零”的概念，通常称为“测度为零”。第【6】节将作更充分的探讨，并介绍勒贝格对积分理论作出的重大贡献。"
+  },
+  {
+    "uid": "5-0232",
+    "kind": "p",
+    "en": "With the relationship between the continuity of 【1】 and the existence of 【2】 somewhat in hand, we once more return to the question of characterizing the set of all derivatives. Not every function is a derivative. Darboux’s Theorem forces us to conclude that there are some functions—those with jump discontinuities in particular—that cannot appear as the derivative of some other function. Another way to phrase Darboux’s Theorem is to say that all derivatives must satisfy the intermediate value property. Continuous functions do possess the intermediate value property, and it is natural to ask whether every continuous function is necessarily a derivative. For this smaller class of functions, the answer is yes. The Fundamental Theorem of Calculus, treated in Chapter 【3】, states that, given a continuous function 【4】, the function 【5】 satisfies 【6】. This does the trick. The collection of derivatives at least contains the continuous functions. The search for a concise characterization of all possible derivatives, however, remains largely unsuccessful.",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>f</i>",
+        " ",
+        "<sup>′</sup>"
+      ],
+      [
+        "<a href=\"#ch7\">7</a>"
+      ],
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>F</i>",
+        "(",
+        "<i>x</i>",
+        ") = ∫ ",
+        "<sub><i>a</i></sub>",
+        " ",
+        "<sup><i>x</i></sup>",
+        " ",
+        "<i>f</i>"
+      ],
+      [
+        "<i>F</i>",
+        " ",
+        "<sup>′</sup>",
+        " = ",
+        "<i>f</i>"
+      ]
+    ],
+    "page": 178,
+    "zh": "对【1】的连续性与【2】的存在性之间的关系有了一定了解之后，我们再次回到如何刻画全体导函数的问题上。并非每个函数都是某个函数的导函数。达布定理告诉我们，有些函数，特别是有跳跃间断点的函数，不可能是另一个函数的导函数。换句话说，所有导函数都必须具有介值性。连续函数确实具有介值性，于是自然要问，每个连续函数是否一定都是某个函数的导函数？对于连续函数这个较小的类，答案是肯定的。第【3】章介绍的微积分基本定理指出，给定连续函数【4】，函数【5】就满足【6】。问题由此解决了。全体导函数至少包含所有连续函数。不过，要简洁地刻画全体导函数，至今仍没有取得多少进展。"
+  },
+  {
+    "uid": "5-0233",
+    "kind": "p",
+    "en": "As a final remark, we will see that by cleverly choosing 【1】, this technique of defining 【2】 via 【3】 can be used to produce examples of continuous functions which fail to be differentiable on interesting sets, provided we can show that 【4】 is defined. The question of just how to define integration became a central theme in analysis in the latter half of the 【5】th century and has continued on to the present. Much of this story is discussed in detail in Chapter 【6】 and Section 【7】",
+    "math": [
+      [
+        "<i>f</i>"
+      ],
+      [
+        "<i>F</i>"
+      ],
+      [
+        {
+          "tex": "F(x) =\\int _{ a}^{x}f"
+        }
+      ],
+      [
+        {
+          "tex": "\\int _{a}^{x}f"
+        }
+      ],
+      [
+        "19"
+      ],
+      [
+        "<a href=\"#ch7\">7</a>"
+      ],
+      [
+        "<a href=\"#c8-Sec1\">8.1</a>"
+      ]
+    ],
+    "page": 178,
+    "zh": "最后再提一点。我们将看到，只要能证明积分【4】存在，就可以用【3】来定义【2】。巧妙地选取【1】，便能用这种方法构造出在某些有趣的集合上不可导的连续函数。究竟该如何定义积分？这个问题从【5】世纪下半叶起就成了分析学的核心课题之一，直至今日依然如此。第【6】章和第【7】节将详细介绍其中的许多内容。"
+  }
+]

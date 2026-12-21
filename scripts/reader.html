@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="author" content="Stephen Abbott">
+<title>理解分析 · 第二版 — 斯蒂芬·阿博特</title>
+<style>@@STYLE@@</style>
+<noscript><style>
+header,#go,.nav-head button,#scrim,.figzoom+button{display:none}
+:root{--bar:0px}button.figzoom{cursor:default}main .im{overflow-x:auto;vertical-align:middle}
+.math-source math{font-size:1.04em}
+</style></noscript>
+</head><body>
+<header>
+<button id="menu" aria-label="切换目录" title="目录"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+<a class="brand" href="#cover">理解分析</a><span class="divider"></span><span id="where">第二版</span>
+<div class="grow"></div>
+<button id="smaller" aria-label="缩小字号" title="缩小字号">A−</button><button id="bigger" aria-label="放大字号" title="放大字号">A+</button>
+<button id="theme" aria-label="切换夜间模式" title="切换夜间模式"><svg viewBox="0 0 24 24"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg></button>
+<div id="progress"></div>
+</header>
+<nav id="nav" aria-label="全书目录">
+<div class="nav-head"><span>目录</span><button id="expand">全部展开</button></div>
+<form id="go"><input id="page" aria-label="输入原书页码" type="number" min="1" max="312" placeholder="原书页码 1–312" required><button aria-label="跳至页码">前往</button></form>
+@@NAV@@
+<div class="nav-end">斯蒂芬·阿博特　著<br>Understanding Analysis · 2e</div>
+</nav>
+<button id="scrim" aria-label="收起目录"></button>
+<div id="paper"><main id="book">
+@@BODY@@
+<footer>《理解分析》第二版　·　全书完<br><a href="#cover">返回书首 ↑</a></footer>
+</main></div>
+<dialog id="zoom" aria-label="放大查看"><button aria-label="关闭" autofocus>×</button><img alt="放大图"></dialog>
+<script>@@KATEX@@</script>
+<script>
+@@SCRIPT@@</script>
+</body></html>
