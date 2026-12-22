@@ -113,66 +113,138 @@ async function scrollToEdge(p,from,dir){
  assert((dir>0?s.remain:s.y)<3,'not at boundary before gesture '+JSON.stringify(s));
  return s;
 }
-async function edgeWheel(p,from,to,dir){
- const s=await scrollToEdge(p,from,dir);
- await pause(700); // Separate this gesture from the previous turn.
- await p.mouse.move(s.vw*.62,s.vh*.59);
- await p.mouse.wheel(0,dir*165);
- await active(p,to);
+// Wheel and trackpad input must stay native, including at chapter boundaries.
+// Record cancelled events and brief previews that could disappear before idle.
+async function checkWheel(p,n,dir,fromMiddle=true){
+ const start=fromMiddle?await active(p,n):await scrollToEdge(p,n,dir);
+ await p.mouse.move(start.vw*.62,start.vh*.59);
+ const audit=await p.evaluateHandle(()=>{
+  const cue=document.querySelector('#turn'),article=document.querySelector('#book article');
+  const events=[];
+  const record=e=>events.push(e);
+  window.addEventListener('wheel',record,{capture:true,passive:true});
+  let preview=!cue.hidden;
+  const observer=new MutationObserver(changes=>{
+   if(!cue.hidden||changes.some(change=>change.oldValue===null))preview=true;
+  });
+  observer.observe(cue,{attributeFilter:['hidden'],attributeOldValue:true});
+  return ()=>{
+   window.removeEventListener('wheel',record,true);
+   observer.disconnect();
+   return {preview,blocked:events.filter(e=>e.defaultPrevented).length,
+    native:events.some(e=>e.isTrusted),sameArticle:article===document.querySelector('#book article')};
+  };
+ });
+ if(fromMiddle){
+  await p.evaluate(()=>scrollTo(0,(document.documentElement.scrollHeight-innerHeight)/2));
+  await settled(p);
+  const middle=await state(p);
+  assert(Math.min(middle.y,middle.remain)>500,'expected a position within the chapter');
+  await p.mouse.wheel(0,dir*300);
+  await p.waitForFunction(({y,dir})=>(scrollY-y)*dir>25,{y:middle.y,dir});
+  await p.mouse.wheel(0,dir*(Math.max(middle.y,middle.remain)+2000));
+  for(const delta of [135,135,240,95,175])await p.mouse.wheel(0,dir*delta);
+ }
+ // Repeat after a pause at the boundary, including large individual notches.
+ for(const steps of [[65,65,65,65],[10000],[110,12,77,7,360,15,170,4,210]]){
+  await pause(250);
+  const edge=await state(p);
+  assert((dir>0?edge.remain:edge.y)<3,'wheel did not reach the edge '+JSON.stringify(edge));
+  for(const delta of steps)await p.mouse.wheel(0,dir*delta);
+ }
+ // Also test cancelable trackpad samples and line/page wheel units, even on
+ // browsers that deliver non-cancelable wheel events during native scrolling.
  await pause(250);
- const end=await active(p,to);
- assert((dir>0?end.y:end.remain)<end.vh*.45,'wrong end after crossing '+JSON.stringify(end));
+ await p.evaluate(async dir=>{
+  const article=document.querySelector('#book article');
+  for(const [deltaMode,steps] of [[0,[90,70,58,41,29,17,8,3,1,.5]],[1,[3,3,3]],[2,[1,2,1]]]){
+   for(const step of steps){
+    const e=new WheelEvent('wheel',{deltaMode,deltaY:dir*step,bubbles:true,cancelable:true});
+    if(!article.dispatchEvent(e))throw Error('wheel default prevented in mode '+deltaMode);
+    await new Promise(requestAnimationFrame);
+   }
+  }
+ },dir);
+ await pause(300);
+ const end=await active(p,n);
+ assert.equal(end.hash,start.hash,'wheel changed the current anchor');
+ assert((dir>0?end.remain:end.y)<3,'wheel left the boundary');
+ const report=await audit.evaluate(finish=>finish());
+ await audit.dispose();
+ assert.deepEqual(report,{preview:false,blocked:0,native:true,sameArticle:true});
+}
+async function desktopTurns(p){
+ await direct(p,1,'ch1');
+ await scrollToEdge(p,1,1);
+ assert(!await p.locator('.turn-hint').isVisible(),'pull prompt shown on desktop');
+ // Dragging the desktop footer never switches chapters.
+ const b=await p.locator('footer').boundingBox();
+ await p.mouse.move(b.x+b.width/2,b.y+5);
+ await p.mouse.down();
+ await p.mouse.move(b.x+b.width/2,b.y+b.height-5,{steps:6});
+ await p.mouse.up();
+ await active(p,1);
+ assert(!await p.locator('#turn').isVisible());
+ await p.locator('footer .next').click();
+ await active(p,2,'ch2');
+ await p.waitForTimeout(600);
+ await p.goBack();
+ assert((await active(p,1)).remain<3);
 }
 async function mobileTurns(p){
  await direct(p,1,'ch1');
  await scrollToEdge(p,1,1);
+ const cue=p.locator('#turn'),hint=p.locator('.turn-hint');
+ assert.equal(await hint.innerText(),'下拉进入下一章');
+ assert(await hint.isVisible());
  const cdp=await p.context().newCDPSession(p);
- // Drive actual browser input so uncancelled movement also scrolls the document.
- const fire=(type,y)=>cdp.send('Input.dispatchTouchEvent',{
+ const finger=(type,y)=>cdp.send('Input.dispatchTouchEvent',{
   type,touchPoints:y===undefined?[]:[{x:181,y}]
  });
  async function drag(start,delta){
-  await fire('touchStart',start);
-  await pause(20);
-  for(let step=1;step<=5;step++){
-   await fire('touchMove',start+delta*step/5);
-   await pause(24);
-  }
+  await finger('touchStart',start);
+  for(let i=1;i<=5;i++)await finger('touchMove',start+delta*i/5);
  }
- const cue=p.locator('#turn');
- const transform=()=>p.locator('#book').evaluate(e=>getComputedStyle(e).transform);
- await drag(558,-50);
- assert(await cue.isVisible(),'short pull did not show a hint');
- assert.equal(await p.locator('#turn.ready').count(),0,'short pull armed a turn');
- assert.notEqual(await transform(),'none','short pull did not move the text');
- await fire('touchEnd');
- await cue.waitFor({state:'hidden'});
- await p.waitForFunction(()=>!document.querySelector('#book').getAnimations().length);
- assert.equal(await transform(),'none','text stayed displaced after release');
- assert((await active(p,1)).remain<3,'short pull moved away from the end');
-
- await drag(558,-125);
+ async function cancelled(){
+  await cue.waitFor({state:'hidden'});
+  await p.waitForFunction(()=>!document.querySelector('#book').getAnimations().length);
+  assert((await active(p,1)).remain<3);
+  assert.equal(await p.locator('#book').evaluate(e=>getComputedStyle(e).transform),'none');
+ }
+ // Pull anywhere in the reading area, without looking for a control.
+ await drag(480,-43);
+ assert(await cue.isVisible());
+ assert.equal(await p.locator('#turn.ready').count(),0);
+ assert.notEqual(await p.locator('#book').evaluate(e=>getComputedStyle(e).transform),'none');
+ await finger('touchEnd');await cancelled();
+ await drag(480,-125);
  await p.locator('#turn.ready').waitFor({state:'visible'});
- await active(p,1); // Crossing the threshold must wait for release.
- await fire('touchEnd');
- await active(p,2);
- await pause(650); // Finish the spring and let the next gesture start separately.
- assert((await active(p,2)).y<3,'swipe up missed chapter start');
- assert(!await cue.isVisible(),'turn hint remained visible');
- await drag(242,125);
- await fire('touchEnd');
+ await finger('touchMove',460);
+ await p.locator('#turn.ready').waitFor({state:'hidden'});
+ await finger('touchEnd');await cancelled();
+ await drag(480,-125);
+ await p.locator('#turn.ready').waitFor({state:'visible'});
+ await finger('touchCancel');await cancelled();
+ await drag(480,-125);await pause(420);
+ assert.match(await cue.innerText(),/松开进入.*数列与级数/);
  await active(p,1);
- await pause(650);
- assert((await active(p,1)).remain<3,'swipe down missed previous chapter end');
-
+ await finger('touchEnd');await active(p,2);await pause(650);
+ assert((await active(p,2)).y<3,'release missed the start of the next chapter');
+ await drag(570,-200);await finger('touchEnd');
+ await p.waitForFunction(()=>scrollY>50);
+ await active(p,2);
+ assert(!await cue.isVisible(),'ordinary in-chapter scrolling showed a cue');
+ await pause(600);
+ await scrollToEdge(p,2,1);
+ const b=await hint.boundingBox();
+ assert(b.y+110<p.viewportSize().height);
+ await drag(b.y+10,95);
+ await p.locator('#turn.ready').waitFor({state:'visible'});
+ await active(p,2);
+ await finger('touchEnd');await active(p,3);await pause(600);
  await p.locator('#menu').tap();
  await p.locator('#nav a[href="#ch2"]').tap();
  await active(p,2,'ch2');
- await drag(560,-205);
- await fire('touchEnd');
- await p.waitForFunction(()=>scrollY>50);
- await active(p,2);
- assert(!await cue.isVisible(),'ordinary in-chapter scroll triggered a turn');
 }
 async function searchBook(p){
  await direct(p,1,'ch1');
@@ -270,33 +342,18 @@ async function test(name,fn,options={}){
    await active(p,1,'p14');
    await p.goBack();await active(p,6,'p212');
   });
-  await test('wheel forward and reverse',async p=>{
-   await direct(p,1,'ch1');
-   await edgeWheel(p,1,2,1);await edgeWheel(p,2,1,-1);
-  });
-  await test('trackpad momentum at chapter end',async p=>{
-   await direct(p,1,'ch1');
-   const resting=await p.evaluate(()=>{
-    const wheel=deltaY=>document.querySelector('article').dispatchEvent(
-     new WheelEvent('wheel',{deltaY,bubbles:true,cancelable:true}));
-    const bottom=document.documentElement.scrollHeight-innerHeight;
-    scrollTo(0,bottom-50);
-    wheel(90);
-    scrollTo(0,bottom);
-    for(const dy of [70,58,41,29,17,8,3,1])wheel(dy);
-    return [location.hash,document.querySelector('#turn').hidden];
-   });
-   assert.deepEqual(resting,['#ch1',true]);
-   await p.mouse.move(860,500);
-   await p.mouse.wheel(0,120);
-   await active(p,2);
+  await test('wheel and trackpad stay in the chapter',async p=>{
+   await direct(p,2,'ch2');
+   await checkWheel(p,2,1);
+   await checkWheel(p,2,-1);
   });
   await test('book endpoints',async p=>{
    await direct(p,0);
-   await p.mouse.move(840,440);await p.mouse.wheel(0,-240);await pause(450);await active(p,0);
-   await nav(p,9);await edgeWheel(p,9,10,1);
-   await p.evaluate(()=>scrollTo(0,document.documentElement.scrollHeight));
-   await pause(650);await p.mouse.wheel(0,220);await pause(450);await active(p,10);
+   await checkWheel(p,0,-1,false);
+   await nav(p,9);
+   await checkWheel(p,9,1,false);
+   await nav(p,10);
+   await checkWheel(p,10,1,false);
   });
   await test('index to page',async p=>{
    await direct(p,10,'index');
@@ -321,6 +378,7 @@ async function test(name,fn,options={}){
    assert(!(await state(p)).dark,'night mode did not turn off');
    await active(p,8);
   },{viewport:narrow});
+  await test('desktop click without pull prompts',desktopTurns);
   await test('mobile touch and rebound',mobileTurns,{
    viewport:{width:390,height:844},hasTouch:true,isMobile:true,deviceScaleFactor:1,reducedMotion:'no-preference'
   });

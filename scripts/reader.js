@@ -253,19 +253,16 @@ document.addEventListener('click',e=>{
   navigate(id,{turn});
  }
 });
-window.addEventListener('scroll',queue,{passive:true});
 window.addEventListener('resize',queue);
 new ResizeObserver(()=>{fitMath();queue()}).observe(book);
 let reopen=false;
 window.addEventListener('beforeprint',()=>{if(publication){reopen=publication.open;publication.open=true}});
 window.addEventListener('afterprint',()=>{if(publication)publication.open=reopen});
 
-// Keep native scrolling inside the chapter. Only an extra outward gesture
-// at an edge engages the spring. Wheel input commits at the threshold,
-// touch input commits on release and can still be pulled back to cancel.
+// Only touch-first devices have a pull gesture. Mouse and trackpad scrolling stay native.
+const touchReader=matchMedia('(hover: none) and (pointer: coarse)');
 const cue=el('turn');
-let pull=0,direction=0,resetTimer,lockUntil=0,touch=null;
-const wheelLimit=96,touchLimit=72;
+let pull=null, lockUntil=0;
 function enabled(dir){
  return units[active+dir]&&!root.classList.contains('navopen')&&!modal.open&&atEdge(dir);
 }
@@ -285,27 +282,30 @@ function spring(from,ms){
 }
 function land(dir){spring(dir*54,500)}
 function cancelPull(bounce=false){
- clearTimeout(resetTimer);
- const y=direction*pull;
- pull=0;direction=0;
+ if(!pull)return;
+ const {offset}=pull;
+ pull=null;
  cue.hidden=true;
+ cue.classList.remove('ready');
+ book.classList.remove('pulling');
  book.style.transform='';
- if(bounce&&y)spring(-y,370);
+ if(bounce&&offset)spring(offset,380);
 }
-function drawPull(dir,amount,limit){
+function drawPull(distance){
  if(animation){animation.cancel();animation=null}
- const ratio=Math.min(1.6,amount/limit);
- direction=dir;
- pull=44*(1-Math.exp(-ratio*1.65));
- if(!motion.matches)book.style.transform='translateY('+(-dir*pull)+'px)';
- cue.hidden=false;
- cue.classList.toggle('back',dir<0);
- cue.classList.toggle('ready',ratio>=1);
- cue.style.setProperty('--fill',Math.min(1,ratio)+'turn');
- el('turn-title').textContent=(ratio>=1?'松开进入　':'')+title(active+dir);
+ const travel=110*(1-Math.exp(-distance/110));
+ pull.offset=pull.sign*travel;
+ pull.ready=distance>=80;
+ if(!motion.matches)book.style.transform='translateY('+pull.offset+'px)';
+ book.classList.toggle('pulling',distance>0);
+ cue.classList.toggle('ready',pull.ready);
+ cue.hidden=!distance;
+ cue.style.setProperty('--fill',Math.min(1,distance/80)+'turn');
+ const text=pull.ready?'松开进入　'+title(active+1):'继续拉动';
+ if(el('turn-title').textContent!==text)el('turn-title').textContent=text;
 }
 function turnPage(dir){
- if(!enabled(dir)){cancelPull(true);return}
+ cancelPull();
  navigate(units[active+dir],{end:dir<0,turn:dir});
  lockUntil=performance.now()+400;
 }
@@ -313,64 +313,54 @@ function ignore(e){
  return e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||modal.open||
   root.classList.contains('navopen')||e.target.closest?.('#nav,header,dialog,input,textarea,select,[contenteditable=true]');
 }
-let wheelSum=0,lastWheel=-Infinity,lastDelta=0;
-window.addEventListener('wheel',e=>{
- if(ignore(e)||!e.deltaY||Math.abs(e.deltaX)>=Math.abs(e.deltaY))return;
- const dir=Math.sign(e.deltaY),now=performance.now();
- const dy=Math.abs(e.deltaY)*(e.deltaMode===1?18:e.deltaMode===2?innerHeight:1);
- if(now<lockUntil){if(e.cancelable)e.preventDefault();return}
- const gap=now-lastWheel,previous=dir*lastDelta;
- lastWheel=now;
- lastDelta=dir*dy;
- if(!enabled(dir)){
-  if(direction)cancelPull(true);
-  wheelSum=0;
-  return;
- }
- if(e.cancelable)e.preventDefault();
- // Ignore the decaying tail of a trackpad flick that reached the boundary.
- // Another push, an ordinary wheel notch or a new gesture can start a turn.
- if(!direction&&gap<90&&previous>0&&dy<previous)return;
- if(direction!==dir||gap>230)wheelSum=0;
- wheelSum+=dy;
- if(wheelSum>=wheelLimit){
-  wheelSum=0;turnPage(dir);return;
- }
- drawPull(dir,wheelSum,wheelLimit);
- clearTimeout(resetTimer);
- resetTimer=setTimeout(()=>cancelPull(true),240);
-},{passive:false});
+window.addEventListener('scroll',queue,{passive:true});
 
-window.addEventListener('touchstart',e=>{
- touch=null;
- if(ignore(e)||e.touches.length!==1||performance.now()<lockUntil)return;
- if(!enabled(1)&&!enabled(-1))return;
+// Only a fresh touch at the end of the chapter can turn it. Pull down
+// from the footer, or pull past the bottom in the direction of reading.
+// An inward swipe on the body must remain available to read back up.
+function startPull(e){
+ cancelPull();
+ if(ignore(e)||e.touches.length!==1||performance.now()<lockUntil||!enabled(1))return;
  const p=e.touches[0];
- touch={x:p.clientX,y:p.clientY,amount:0,dir:0};
-},{passive:true});
-window.addEventListener('touchmove',e=>{
- if(!touch)return;
- const p=e.touches[0],dy=touch.y-p.clientY;
- if(e.touches.length!==1||(!touch.dir&&Math.abs(p.clientX-touch.x)>Math.abs(dy))){
-  touch=null;cancelPull(true);return;
+ pull={x:p.clientX,y:p.clientY,footer:!!e.target.closest('footer'),sign:0,offset:0};
+}
+function movePull(e){
+ if(!pull)return;
+ if(e.touches.length!==1||!e.cancelable||!enabled(1)){
+  cancelPull(true);return;
  }
- const dir=touch.dir||Math.sign(dy);
- if(!dir||!enabled(dir)){touch=null;cancelPull(true);return}
- if(e.cancelable)e.preventDefault();
- touch.dir=dir;
- touch.amount=Math.max(0,dir*dy);
- drawPull(dir,touch.amount,touchLimit);
-},{passive:false});
-window.addEventListener('touchend',()=>{
- if(touch?.amount>=touchLimit)turnPage(touch.dir);
+ const p=e.touches[0],dy=p.clientY-pull.y;
+ if(!pull.sign){
+  if(!dy||Math.abs(p.clientX-pull.x)>Math.abs(dy)||(dy>0&&!pull.footer)){
+   cancelPull();return;
+  }
+  pull.sign=Math.sign(dy);
+ }
+ e.preventDefault();
+ drawPull(Math.max(0,dy*pull.sign));
+}
+function endPull(){
+ if(pull?.ready&&enabled(1))turnPage(1);
  else cancelPull(true);
- touch=null;
-},{passive:true});
-window.addEventListener('touchcancel',()=>{touch=null;cancelPull(true)},{passive:true});
+}
+function stopPull(){cancelPull(true)}
+function syncTouchReader(){
+ cancelPull();
+ const method=touchReader.matches?'addEventListener':'removeEventListener';
+ book[method]('touchstart',startPull,{passive:true});
+ book[method]('touchmove',movePull,{passive:false});
+ book[method]('touchend',endPull,{passive:true});
+ book[method]('touchcancel',stopPull,{passive:true});
+}
+touchReader.addEventListener('change',syncTouchReader);
+syncTouchReader();
+window.addEventListener('blur',()=>cancelPull());
+document.addEventListener('visibilitychange',()=>{if(document.hidden)cancelPull()});
 document.addEventListener('keydown',e=>{
+ if(pull)cancelPull(true);
  if(e.key==='Escape'&&!modal.open)hideMenu();
  if(ignore(e)||e.defaultPrevented||e.target.closest?.('button,a,summary'))return;
- const dir=({PageDown:1,ArrowDown:1,' ':1,PageUp:-1,ArrowUp:-1})[e.key];
+ const dir=({PageDown:1,PageUp:-1})[e.key];
  if(dir&&enabled(dir)&&!e.repeat&&performance.now()>=lockUntil){
   e.preventDefault();
   turnPage(dir);

@@ -158,9 +158,11 @@ for n,rows in enumerate(chapters):
   else:book.append(pflag+paragraph)
   if row.get('erratum'):
    book.append(f'<aside role="note" class="editorial" id="note-{row["uid"]}"><b>校注</b>{esc(row["erratum"])}</aside>')
- hint='<div class="turn-hint" aria-hidden="true">继续向下滚动，进入下一章</div>' if n<8 else ''
- if n in (8,9):hint='<div class="turn-hint" aria-hidden="true">继续向下滚动，阅读下一部分</div>'
- book.append(f'<footer><nav aria-label="章节切换">{chapter_link(n,-1)}{chapter_link(n,1)}</nav>{hint}</footer>')
+ hint=''
+ if n<10:
+  following='下一章' if n<8 else '下一部分'
+  hint=f'<div class="turn-hint" aria-hidden="true">下拉进入{following}</div>'
+ book.append(f'<footer>{hint}<nav aria-label="章节切换">{chapter_link(n,-1)}{chapter_link(n,1)}</nav></footer>')
  book.append('</article></noscript>')
 body='\n'.join(book)
 # The index also points to blank separator pages in the print edition only if present.
