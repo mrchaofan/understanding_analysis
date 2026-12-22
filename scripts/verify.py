@@ -8,6 +8,15 @@ parts = [read(f'chapters/{n:02d}.json') for n in range(11)]
 rows = sum(parts, [])
 text = Path('index.html').read_text()
 book = text.split('<main id="book">')[1].split('</main>')[0]
+units = re.findall(r'<noscript data-unit="([^"]+)">\s*<article class="unit u(\d+)">(.*?)</article></noscript>',book,re.S)
+assert len(units) == len(parts) == book.count('<article ')
+chapter_ids = ['cover'] + [rows[0]['id'] for rows in parts[1:]]
+for n,(anchor,number,contents) in enumerate(units):
+    assert int(number)==n and anchor==chapter_ids[n] and f' id="{anchor}"' in contents
+    links = re.findall(r'href="#([^"]+)"',contents.split('<footer>')[1])
+    assert links == ([chapter_ids[n-1]] if n else []) + [chapter_ids[(n+1)%len(parts)]]
+    assert contents.count('class="figzoom"')==sum('figure' in r for r in parts[n])
+    assert contents.count('class="eq"')==sum('display' in m for r in parts[n] for g in r.get('math',[]) for m in g if isinstance(m,dict))
 ids = re.findall(r' id="([^"]+)"',text)
 assert len(set(ids)) == len(ids)
 targets = re.findall(r'href="#([^"]+)"',text)

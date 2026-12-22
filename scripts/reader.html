@@ -5,9 +5,13 @@
 <title>理解分析 · 第二版 — 斯蒂芬·阿博特</title>
 <style>@@STYLE@@</style>
 <noscript><style>
-header,#go,.nav-head button,#scrim,.figzoom+button{display:none}
+header,#go,.nav-head button,#scrim,.turn-hint{display:none}
 :root{--bar:0px}button.figzoom{cursor:default}main .im{overflow-x:auto;vertical-align:middle}
 .math-source math{font-size:1.04em}
+@supports selector(:has(:target)){
+ #book .unit{display:none}
+ #book:not(:has(:target)) .u0,#book .unit:has(:target){display:block}
+}
 </style></noscript>
 </head><body>
 <header>
@@ -16,19 +20,27 @@ header,#go,.nav-head button,#scrim,.figzoom+button{display:none}
 <div class="grow"></div>
 <button id="smaller" aria-label="缩小字号" title="缩小字号">A−</button><button id="bigger" aria-label="放大字号" title="放大字号">A+</button>
 <button id="theme" aria-label="切换夜间模式" title="切换夜间模式"><svg viewBox="0 0 24 24"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg></button>
-<div id="progress"></div>
+<div id="progress" aria-hidden="true"></div>
 </header>
 <nav id="nav" aria-label="全书目录">
 <div class="nav-head"><span>目录</span><button id="expand">全部展开</button></div>
 <form id="go"><input id="page" aria-label="输入原书页码" type="number" min="1" max="312" placeholder="原书页码 1–312" required><button aria-label="跳至页码">前往</button></form>
+<div id="bookSearch" hidden>
+  <form role="search"><input id="bookQuery" type="search" aria-label="搜索全书" placeholder="全书关键词" autocomplete="off" maxlength="80"><button>搜索</button></form>
+  <div id="searchPanel" hidden>
+    <div class="searchBar"><span id="searchCount" role="status"></span><button id="searchPrev" aria-label="上一页结果">‹</button><button id="searchNext" aria-label="下一页结果">›</button><button id="searchClose">收起</button></div>
+    <div id="searchHits"></div>
+  </div>
+</div>
 @@NAV@@
 <div class="nav-end">斯蒂芬·阿博特　著<br>Understanding Analysis · 2e</div>
 </nav>
 <button id="scrim" aria-label="收起目录"></button>
 <div id="paper"><main id="book">
 @@BODY@@
-<footer>《理解分析》第二版　·　全书完<br><a href="#cover">返回书首 ↑</a></footer>
 </main></div>
+<div id="turn" hidden aria-hidden="true"><span class="turn-icon"><svg viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></svg></span><span id="turn-title"></span></div>
+<span id="announce" class="visually-hidden" role="status"></span>
 <dialog id="zoom" aria-label="放大查看"><button aria-label="关闭" autofocus>×</button><img alt="放大图"></dialog>
 <script>@@KATEX@@</script>
 <script>
